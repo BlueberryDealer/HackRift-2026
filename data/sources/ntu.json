@@ -1,0 +1,69 @@
+{
+  "institution": "NTU",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://www.ntu.edu.sg/robots.txt",
+    "status": "allowed",
+    "note": "User-agent: * ; Disallow: /CustomWebForms, /Sitefinity/* only"
+  },
+  "allowed_path_prefixes": [
+    "/admissions/undergraduate/fees-and-funding/financial-aid/"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid",
+      "kind": "overview",
+      "item_count": null,
+      "notes": null
+    },
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries",
+      "kind": "scheme_category",
+      "item_count": 4,
+      "notes": "single application 15 Apr - 30 Jun 2026 at apps.ntu.edu.sg/FINAID covers government + NTU-administered bursaries"
+    },
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-donated-bursaries",
+      "kind": "list_only_names",
+      "item_count": 248,
+      "notes": "248 donated bursary names, plain text, no individual pages"
+    },
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+      "kind": "list_only_names",
+      "item_count": null,
+      "notes": "not yet fetched"
+    },
+    {
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/government-bursaries",
+      "kind": "award_page",
+      "item_count": 2,
+      "notes": "HECB/HEB thresholds only in images"
+    }
+  ],
+  "award_pages": [
+    {
+      "name": "NTU Opportunity Grant (NOG)",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/ntu-opportunity-grant-(nog)"
+    },
+    {
+      "name": "Government Bursaries (HECB/HEB, NTU page)",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/government-bursaries"
+    },
+    {
+      "name": "NTU Enhanced Financial Aid Scheme (on bursaries page)",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries"
+    },
+    {
+      "name": "Mendaki Tertiary Tuition Fee Subsidy (NTU page)",
+      "url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/mendaki-tertiary-tuition-fee-subsidy"
+    }
+  ],
+  "excluded_loans": [
+    "Higher Education Student Loan (HESL)"
+  ],
+  "counts": {
+    "award_pages": 4,
+    "list_only_names": 248
+  }
+}

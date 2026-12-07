@@ -1,0 +1,1661 @@
+{
+  "institution": "SIT",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://www.singaporetech.edu.sg/robots.txt",
+    "status": "allowed",
+    "note": "User-agent: * ; blocks admin/search/user paths, /sitlearn/courses?* and any URL with ?year= . Award paths are allowed"
+  },
+  "allowed_path_prefixes": [
+    "/admissions/scholarships/",
+    "/admissions/financial-aid/",
+    "/sit-scholarship"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarships",
+      "kind": "award_directory",
+      "item_count": 70,
+      "notes": "70 bond-free donor scholarships, each with its own page; no listing-level criteria; page says applications open July 2025 (stale)"
+    },
+    {
+      "url": "https://singaporetech.edu.sg/bursaries-and-study-grants",
+      "kind": "award_directory",
+      "item_count": 246,
+      "notes": "243 undergraduate + 3 postgraduate donor bursaries/grants; single window 1 Jul-31 Aug 2026 (closed)"
+    },
+    {
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid",
+      "kind": "overview",
+      "item_count": null,
+      "notes": "links to public bursaries, SIT Bursary, Forward SITizen Initiative, MENDAKI, loans, emergency funds"
+    },
+    {
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/public-bursaries",
+      "kind": "award_page",
+      "item_count": 2,
+      "notes": "HECB/HEB AY2026 tiers + CSM-pathway HEB variant; SIT allows SIT-administered bursaries alongside"
+    }
+  ],
+  "shared_terms": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+  "award_pages": [
+    {
+      "name": "SIT Scholarship",
+      "url": "https://www.singaporetech.edu.sg/sit-scholarship",
+      "category": "sit_scholarship"
+    },
+    {
+      "name": "Forward SITizen Initiative",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative",
+      "category": "sit_scheme"
+    },
+    {
+      "name": "Emergency Funds and Grants",
+      "url": "https://www.singaporetech.edu.sg/admissions/undergraduate/financial-aid/emergency-funds-grants",
+      "category": "sit_scheme"
+    },
+    {
+      "name": "MENDAKI TTFS (SIT page)",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/other-assistance-schemes/mendaki-tertiary-tuition-fee-subsidy-ttfs",
+      "category": "cross_uni"
+    },
+    {
+      "name": "SYNthesize Bursary (page live but NOT in the current listing)",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
+      "category": "bursary_unlisted"
+    },
+    {
+      "name": "Abbvie Talent Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/abbvie-talent-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Abeo Consulting Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/abeo-consulting-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Applied Materials Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/applied-materials-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Bestim Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/bestim-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Bo Rui Foundation Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/bo-rui-foundation-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Boc Aviation Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/boc-aviation-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Br Metals Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/br-metals-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Cdl Millennium Copthorne Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/cdl-millennium-copthorne-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Choo Lim Allied Health Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/choo-lim-allied-health-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Choo Lim Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/choo-lim-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Cla Global Ts Public Accounting Corporation Financial Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/cla-global-ts-public-accounting-corporation-financial-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Dr Tsoi Wing Foo Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/dr-tsoi-wing-foo-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Engro Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/engro-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Foo Kon Tan Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/foo-kon-tan-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Gong Hao Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/gong-hao-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Henry Hl Kwee Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/henry-hl-kwee-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Ho Bee Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ho-bee-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Igg Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/igg-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Interactive Media And Game Development Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/interactive-media-and-game-development-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Irene Tan Liang Kheng Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/irene-tan-liang-kheng-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Isparkle Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/isparkle-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Kampung Spirit Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kampung-spirit-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Kewalram Chanrai Group Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kewalram-chanrai-group-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Kilowatts Engineering And Construction Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kilowatts-engineering-and-construction-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Kkh Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kkh-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Ksf Beverage Singapore Scholarship Fund",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ksf-beverage-singapore-scholarship-fund",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Kwek Leng Beng Hospitality Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kwek-leng-beng-hospitality-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Lim Doa Hin Allied Health Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/lim-doa-hin-allied-health-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Lim Doa Hin Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/lim-doa-hin-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Lim Siah Mong Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/lim-siah-mong-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Madam Peggy Shaw Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/madam-peggy-shaw-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Mei Kun Charity Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/mei-kun-charity-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Mr Mrs Ko Seng Gie Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/mr-mrs-ko-seng-gie-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Mr And Mrs David Poon Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/mr-and-mrs-david-poon-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Obayashi Singapore Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/obayashi-singapore-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Ocbc Sit Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ocbc-sit-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Oue Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/oue-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Play Lam Family Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/play-lam-family-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Peter Lim Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/peter-lim-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Phua Foundation Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/phua-foundation-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Prima Group Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/prima-group-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Real Time Interactive Simulation Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/real-time-interactive-simulation-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Rotary Club Bugis Junction Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/rotary-club-bugis-junction-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Rotary Club Tanglin Alvin Goh Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/rotary-club-tanglin-alvin-goh-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Rotary Club Tanglin Tong Kok Chiang Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/rotary-club-tanglin-tong-kok-chiang-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Rsm Singapore Financial Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/rsm-singapore-financial-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Sang Nila Utama Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/sang-nila-utama-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Scatech Philanthropy Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/scatech-philanthropy-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Scccf Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/scccf-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Seagift Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/seagift-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Select Group Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/select-group-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Shu Yuqiang Charity Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/shu-yuqiang-charity-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Shu Yuran Charity Fund Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/shu-yuran-charity-fund-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Sing Lun Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/sing-lun-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Singapore Chemical Industry Council Financial Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/singapore-chemical-industry-council-financial-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Sodexo Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/sodexo-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Tan Sri Dr Tan Chin Tuan Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/tan-sri-dr-tan-chin-tuan-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Td Family Foundation Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/td-family-foundation-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Temasek Foundation G Muthukumarasamy Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/temasek-foundation-g-muthukumarasamy-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Temasek Foundation Nithiah Nandan Arumugam Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/temasek-foundation-nithiah-nandan-arumugam-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Temasek Foundation Sunburst Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/temasek-foundation-sunburst-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Temasek Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/temasek-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Ngee Ann Kongsi Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ngee-ann-kongsi-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Tucss Engineering Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/tucss-engineering-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Wilmar Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/wilmar-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Woh Hup Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/woh-hup-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Women Aviation Singapore Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/women-aviation-singapore-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Yap Kim Huay Kidzmonte Child Development Centre Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/yap-kim-huay-kidzmonte-child-development-centre-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Yusof Ishak Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/yusof-ishak-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "Yvon Bock Scholarship",
+      "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/yvon-bock-scholarship",
+      "category": "bond_free_scholarship"
+    },
+    {
+      "name": "2020 Healthcare Heroes Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/2020-healthcare-heroes-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Acclaim Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/acclaim-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Acepak Technology Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/acepak-technology-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Aero Inspection Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/aero-inspection-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Aerospace Consultancy Bursary 0",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/aerospace-consultancy-bursary-0",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Agi Freight Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/agi-freight-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Alfa Tech Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/alfa-tech-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Am Family Capital Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/am-family-capital-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ampxsit Tech Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ampxsit-tech-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ascentis Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ascentis-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Asiah Abdullah Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/asiah-abdullah-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Association Process Industry Aspri Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/association-process-industry-aspri-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Aster Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/aster-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Atek Engineering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/atek-engineering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bellinger Aviation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bellinger-aviation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bestim Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bestim-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bijjala Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bijjala-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bindu And Narinder Singh Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bindu-and-narinder-singh-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Boc Aviation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/boc-aviation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Boeing Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/boeing-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bond Capital Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bond-capital-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bond Capital Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bond-capital-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bray Leino Splash Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bray-leino-splash-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Bridge Hope Family Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/bridge-hope-family-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Buildo Engineering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/buildo-engineering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Capitaland Ascendas Reit Clar Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/capitaland-ascendas-reit-clar-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Captain Goh Choo Keng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/captain-goh-choo-keng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Casy Engineering Consultancy Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/casy-engineering-consultancy-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Catalyst Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/catalyst-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Cdv Holdings Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/cdv-holdings-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Cfam Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/cfam-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Chen Sing Wu Memorial Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/chen-sing-wu-memorial-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Chong Family Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/chong-family-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Choo Lim Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/choo-lim-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Chua Thian Poh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/chua-thian-poh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Cl3 Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/cl3-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Class Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/class-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Compass 8 Bursary Award",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/compass-8-bursary-award",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Crocodile Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/crocodile-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Culinary Arts Support Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/culinary-arts-support-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Daniel Lin Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/daniel-lin-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Dassault Systemes Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/dassault-systemes-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "David Chee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/david-chee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Dca Sit Shaping Future Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/dca-sit-shaping-future-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Desiree Chua Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/desiree-chua-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Dou Yee Enterprises Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/dou-yee-enterprises-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Dr Ang Poon Liat Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/dr-ang-poon-liat-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Dune Asset Management Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/dune-asset-management-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Elk Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/elk-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Emil Tan Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/emil-tan-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Emily Chan Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/emily-chan-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Enviro Gas Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/enviro-gas-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Epic Dialogue Bursary 0",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/epic-dialogue-bursary-0",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Far East Hospitality Trust Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/far-east-hospitality-trust-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Fok Fook Cheong Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/fok-fook-cheong-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Foong Hock Meng And Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/foong-hock-meng-and-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Geraldine Wong Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/geraldine-wong-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Gl Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/gl-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Goh Foundation Allowance",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/goh-foundation-allowance",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Goh Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/goh-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Gratitude Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/gratitude-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Gsk Edb Hrd Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/gsk-edb-hrd-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Gsk Edb Hrd Support Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/gsk-edb-hrd-support-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Gt Group X Sheron Tan Bursary 0",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/gt-group-x-sheron-tan-bursary-0",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Hifsah Begum Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/hifsah-begum-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Hjh Maimunah Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/hjh-maimunah-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Hk Hm Charity Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/hk-hm-charity-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ho Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ho-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ibms Technology Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ibms-technology-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ich Group Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ich-group-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Innovation Service Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/innovation-service-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "James Teo Thuang Siu And Sim Choon Kieng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/james-teo-thuang-siu-and-sim-choon-kieng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Jcs Echigo Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/jcs-echigo-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Jessie Thng Poh Choo Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/jessie-thng-poh-choo-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Johnris System Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/johnris-system-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Jsp Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/jsp-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Julie And George E P Tan Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/julie-and-george-e-p-tan-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Katong Catering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/katong-catering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kee Gen Heng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kee-gen-heng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kenoil Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kenoil-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Keppel Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/keppel-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kewalram Chanrai Group Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kewalram-chanrai-group-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Keystone Cable Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/keystone-cable-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Khoo Chwee Neo Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/khoo-chwee-neo-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Khoo Hock Tin Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/khoo-hock-tin-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Khoo Teck Quee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/khoo-teck-quee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kilowatts Engineering And Construction Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kilowatts-engineering-and-construction-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kimly Construction Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kimly-construction-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kkh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kkh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kleen Pak Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kleen-pak-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Koh Tong Ho Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/koh-tong-ho-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kuang Yong Auto Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kuang-yong-auto-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kwai Fong Raymond Goh Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kwai-fong-raymond-goh-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kwee Poo Lien And Ong Kiem Kiok Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kwee-poo-lien-and-ong-kiem-kiok-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kwek Hong Png Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kwek-hong-png-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Kwek Leng Beng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/kwek-leng-beng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "L Qube Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/l-qube-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lee Foundation Advancement Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lee-foundation-advancement-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lee Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lee-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lek Lim Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lek-lim-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lew Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lew-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lew Foundation Global Mobility Award",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lew-foundation-global-mobility-award",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Li Ah Ngor Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/li-ah-ngor-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lian Hin Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lian-hin-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lien Shih Sheng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lien-shih-sheng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Life Planning Associates Lpa Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/life-planning-associates-lpa-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lighthaus Photonics Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lighthaus-photonics-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lighthouse Club Singapore Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lighthouse-club-singapore-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lih Ming Construction Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lih-ming-construction-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lillyn Teh Endeavour Study Award",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lillyn-teh-endeavour-study-award",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Chew Swee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-chew-swee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Doa Hin Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-doa-hin-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Leng Swan Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-leng-swan-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Pu Leh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-pu-leh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lim Teck Cheng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lim-teck-cheng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lions Community Service Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lions-community-service-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lo Chee Fei Ng Choy Wah Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lo-chee-fei-ng-choy-wah-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Lo Hock Ling Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/lo-hock-ling-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Loo Shaw Chang Tan Hooi Hong Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/loo-shaw-chang-tan-hooi-hong-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Low Geok Cheng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/low-geok-cheng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Low Ming Wah Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/low-ming-wah-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Loyang Tua Pek Kong George Peh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/loyang-tua-pek-kong-george-peh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mtech Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mtech-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Malaysian Community Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/malaysian-community-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Manak Madhubala Maheshwari Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/manak-madhubala-maheshwari-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Marina Bay Sands Bursary 1",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/marina-bay-sands-bursary-1",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Masonic Charitable Fund Endowment Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/masonic-charitable-fund-endowment-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mdm Leow Sik Kee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mdm-leow-sik-kee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Metcore International Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/metcore-international-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mhc Meek Lowly Ode Art Dr Ng Choon Hee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mhc-meek-lowly-ode-art-dr-ng-choon-hee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mingde Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mingde-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mohamed Abdul Jaleel Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mohamed-abdul-jaleel-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mok Hon Yong Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mok-hon-yong-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Moses Sandra Ruth Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/moses-sandra-ruth-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mr And Mrs Jonathan Lee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-and-mrs-jonathan-lee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mr Mrs Victor Khoo Sh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-mrs-victor-khoo-sh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Mr Mrs Victor Khoo Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-mrs-victor-khoo-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Nam Lee Pressed Metal Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nam-lee-pressed-metal-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Nebulas Tree Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nebulas-tree-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Neil Sunshine Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/neil-sunshine-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Netlink Trust Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/netlink-trust-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ng Sheng Poh And Quek Siew Keow Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ng-sheng-poh-and-quek-siew-keow-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Nippon Express Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nippon-express-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Obayashi Singapore Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/obayashi-singapore-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ocean Tankers Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ocean-tankers-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Octava Foundation Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/octava-foundation-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Onemt Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/onemt-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ong Wee Seng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ong-wee-seng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Play Lam Family Fund Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/play-lam-family-fund-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Pascal Industries Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pascal-industries-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Paul Tseng Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/paul-tseng-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Pei Hwa Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pei-hwa-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Peter Wong Tat Tak Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/peter-wong-tat-tak-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Phua Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/phua-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ppc Building Services Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ppc-building-services-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Pung Gek Tiang Memorial Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pung-gek-tiang-memorial-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Quantedge Foundation Forward Sitizen Award",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/quantedge-foundation-forward-sitizen-award",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ramnarayan Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ramnarayan-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Resilience Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/resilience-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Richport Technology Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/richport-technology-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Roger Chia Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/roger-chia-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Rotary Club Bugis Junction Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-bugis-junction-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Rotary Club Garden City Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-garden-city-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Rotary Club Jurong Town Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-jurong-town-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Rotary Engineering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-engineering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Royal Insignia Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/royal-insignia-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ss Jhunjhnuwala Naumi Hotel Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ss-jhunjhnuwala-naumi-hotel-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sampan Aspire Sit Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sampan-aspire-sit-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Samwoh Corporation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/samwoh-corporation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Samwoh Corporation Global Immersion Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/samwoh-corporation-global-immersion-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "San Yuan Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/san-yuan-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sanjeev Namath Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sanjeev-namath-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sarida Binte Sannie Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sarida-binte-sannie-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sc Mohan Pac Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sc-mohan-pac-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Seagift Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/seagift-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Severin Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/severin-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Shen Yuan Pai And Julie Teo Lee Meng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/shen-yuan-pai-and-julie-teo-lee-meng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sheng Siong Group Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sheng-siong-group-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Siew Wei Siew Yen Fund Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/siew-wei-siew-yen-fund-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Silent Minority Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/silent-minority-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sim Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sim-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sing Lun Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sing-lun-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Singapore Concrete Institute Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/singapore-concrete-institute-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Singapore Contractors Association Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/singapore-contractors-association-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Singapore Leong Khay Huay Kuan Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/singapore-leong-khay-huay-kuan-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sit Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sit Opportunity Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-opportunity-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sit Hss Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-hss-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sit Unlv Alumni Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-unlv-alumni-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Snma Overseas Immersion Programme Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/snma-overseas-immersion-programme-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Soh Tian Kiew Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/soh-tian-kiew-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sp Chemicals Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sp-chemicals-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Sp Manufacturing Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sp-manufacturing-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Steelsg Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/steelsg-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Stewardship Alignment Journey Saj Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/stewardship-alignment-journey-saj-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Straits Bunkering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/straits-bunkering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Straits Construction Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/straits-construction-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "T T J Design And Engineering Overseas Immersion Programme Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/t-t-j-design-and-engineering-overseas-immersion-programme-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "T T J Design And Engineering Forward Sitizen Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/t-t-j-design-and-engineering-forward-sitizen-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Te Engineering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/te-engineering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tai Tak Ho Cheow Hin Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tai-tak-ho-cheow-hin-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tak Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tak-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tan Joo Kee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tan-joo-kee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tan Mui Eng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tan-mui-eng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tan Ooi Khoo Family Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tan-ooi-khoo-family-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tanya Sunshine Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tanya-sunshine-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tax Academy Singapore Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tax-academy-singapore-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Te Connectivity Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/te-connectivity-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Teo Hock Chwee Forward Sitizen Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/teo-hock-chwee-forward-sitizen-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "4 Angels And Lu Kee Hong Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/4-angels-and-lu-kee-hong-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Applied Materials Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/applied-materials-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "The Hegen Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/the-hegen-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Hummingbird Health Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/hummingbird-health-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Loke Cheng Kim Foundation Forward Sitizen Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/loke-cheng-kim-foundation-forward-sitizen-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Niigata Fund Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/niigata-fund-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Thomson Shin Min Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/thomson-shin-min-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Thye Hong Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/thye-hong-study-grant",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ti Sui Tsu Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ti-sui-tsu-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tiong Seng Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tiong-seng-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tk Loo Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tk-loo-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tl Whang Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tl-whang-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tokyo Electron Singapore Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tokyo-electron-singapore-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tom Joe Hayes Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tom-joe-hayes-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tractors Singapore Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tractors-singapore-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Treetop Veritas Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/treetop-veritas-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Vgc Technology Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/vgc-technology-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wee Soh Joon Joon Yeo Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wee-soh-joon-joon-yeo-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wee Woon Kwee Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wee-woon-kwee-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wesmech Engineering Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wesmech-engineering-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wilmar Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wilmar-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Woh Hup Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/woh-hup-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wong Kwok Leong Huangguoliang Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wong-kwok-leong-huangguoliang-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wong Sh Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wong-sh-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wong Sooi Loon Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wong-sooi-loon-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Worldwide Hotels Choo Chong Ngen Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/worldwide-hotels-choo-chong-ngen-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Wu Peihui Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wu-peihui-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Xiao De Xiaode Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/xiao-de-xiaode-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Yangzheng Foundation Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/yangzheng-foundation-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Ydr Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ydr-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Yeo Lik Kim Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/yeo-lik-kim-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Yvon Bock Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/yvon-bock-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Zlc Bursary",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/zlc-bursary",
+      "category": "bursary_or_grant_ug"
+    },
+    {
+      "name": "Tak Health Sciences Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tak-health-sciences-study-grant",
+      "category": "bursary_or_grant_pg"
+    },
+    {
+      "name": "Tang Chong Eng Health Sciences Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/tang-chong-eng-health-sciences-study-grant",
+      "category": "bursary_or_grant_pg"
+    },
+    {
+      "name": "Wong Mah Jia Lan Health Sciences Study Grant",
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/wong-mah-jia-lan-health-sciences-study-grant",
+      "category": "bursary_or_grant_pg"
+    }
+  ],
+  "excluded_loans": [
+    "CPF Education Loan Scheme",
+    "Higher Education Student Loan (HESL)",
+    "Post-Secondary Education Account"
+  ],
+  "counts": {
+    "bond_free_scholarships": 70,
+    "bursaries_grants_ug": 243,
+    "bursaries_grants_pg": 3,
+    "other_scheme_pages": 5,
+    "award_pages_total": 321
+  },
+  "notes": "Names are derived from URL slugs; the extractor reads the real name from each page. Many donor bursary pages carry no criteria and defer to the shared terms page."
+}

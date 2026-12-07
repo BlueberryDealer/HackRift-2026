@@ -1,0 +1,279 @@
+[
+  {
+    "id": "smu-smu-access-plus",
+    "name": "SMU Access Plus",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": "Singapore Management University",
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/smu-access-plus",
+    "source_retrieved_at": "2026-12-06",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": "2027-01-15",
+    "application_deadline": "2027-03-02",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "Tier 1 (PCI <= $1,000 / GHI <= $4,000): full tuition + up to $4,000 living allowance a year. Tier 2 (PCI $1,001-1,375 / GHI $4,001-5,500): full tuition. Tier 3 (PCI <= $3,000 / GHI <= $12,000): Global Experience Grant up to $1,000 a year."
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1375
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 5500
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "computed after all scholarships, bursaries and grants received; tops up government bursary"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "dates are for current students; freshmen dates to be announced",
+      "full-fee paying students not eligible",
+      "Global Experience Grant tier (PCI <= $3,000) open to all qualifying students, not only citizens",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Only for Singaporean citizens",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "eligibility": "PCI ($1,001-$1,375 ) Or GHI ($4,001-$5,500)",
+      "amount": "Full Coverage* of Tuition Fees will be covered by SMU",
+      "bond_years": "Bond-free, with no additional interviews required",
+      "stacking": "After taking into account all scholarships, bursaries and other grants received",
+      "application_open": "15 January 2027 – 2 March 2027",
+      "application_deadline": "15 January 2027 – 2 March 2027"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "bond_years": 0.85,
+      "stacking": 0.85,
+      "application_open": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "smu-smu-alumni-infinity-bursary",
+    "name": "SMU Alumni Infinity Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": "Singapore Management University",
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMUAlumniInfinity_Bursary",
+    "source_retrieved_at": "2026-11-02",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10508.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "towards subsidised tuition fee"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary; no other awards of a similar nature without written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income test is 'within prevailing government bursary tiers': not encoded as a number",
+      "no separate application: shortlisted from SMU-administered bursary applicants",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Any nationality",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "amount": "$10,508 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "stacking": "May be in concurrent receipt of a government bursary"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "smu-seristine-endowed-bursary",
+    "name": "Seristine Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": "Singapore Management University",
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/seristine-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 5600.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "towards subsidised tuition fee"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary; no other similar awards without written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income test is 'within prevailing government bursary tiers': not encoded as a number",
+      "no separate application: shortlisted from SMU-administered bursary applicants",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizens",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "amount": "$5,600 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "stacking": "May be in concurrent receipt of a government bursary"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "smu-smu-study-award-tiers-1-2-3a",
+    "name": "SMU Study Award (Tier 1, Tier 2 and Tier 3A)",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": "SMU Centre for Student Financial Assistance",
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMUStudyAward_Tiers-1-2-3A",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "cash allowance for one year: Tier 1 $1,800, Tier 2 $1,500, Tier 3A $1,350"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "Foreigner"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 2500
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 10000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "not eligible if holding an award covering tuition plus living allowance; other awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income tiers on this page (PCI <= $1,100 / $1,875 / $2,500) are pre-AY2026 bands; may be outdated",
+      "must have used loans/subsidies up to 90% of tuition",
+      "apply 1 Jan-31 Mar (matriculated) or by 31 May (prospective); year not stated",
+      "refund if student withdraws",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizen, Permanent Resident, Foreigner",
+      "study_year": "Needy full-time first year undergraduate student",
+      "enrolment_status": "full-time undergraduate students",
+      "eligibility": "Tier 3A PCI between $1,876 and $2,500 or GHI between $7,501 and $10,000",
+      "amount": "SMU Study Award Tier 1: $1,800 (cash allowance), tenable for one year of study",
+      "duration_years": "tenable for one year of study",
+      "stacking": "covering tuition fee and a monthly/annual living allowance is not eligible"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "study_year": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.7,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85
+    }
+  }
+]

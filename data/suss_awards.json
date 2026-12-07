@@ -1,0 +1,527 @@
+[
+  {
+    "id": "suss-suss-study-grants",
+    "name": "SUSS Study Grants",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS",
+    "type": "grant",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": null,
+      "note": "S$1,000 per grant"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "apply 1-30 June (year not stated)",
+      "earlier read of page said cGPA >= 2.0 and per-semester basis: unconfirmed",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "you must be a Singapore Citizen or Permanent Resident with financial needs",
+      "amount": "Each study grant is valued at S$1,000 each"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "amount": 0.85
+    }
+  },
+  {
+    "id": "suss-suss-alumni-cares-study-grants",
+    "name": "SUSS Alumni Cares Study Grants",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Alumni",
+    "type": "grant",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": null,
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<",
+      "value": 2500
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "closing date not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "you must have a monthly household per capita income (PCI) of less than S$2,500",
+      "amount": "The award will support full-time students with a study grants of S$1,000 each",
+      "enrolment_status": "The award will support full-time students with a study grants of S$1,000 each"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "enrolment_status": 0.85
+    }
+  },
+  {
+    "id": "suss-suss-monthly-financial-assistance-scheme",
+    "name": "SUSS Monthly Financial Assistance Scheme",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS",
+    "type": "grant",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 200.0,
+      "currency": "SGD",
+      "basis": "per_month",
+      "note": "for one academic year, paid as a S$2,400 lump sum"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "==",
+      "value": 0
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "apply 1-30 June (year not stated)",
+      "never previously awarded; current SC/PR undergraduates (from page summary)",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household Per Capita Income (PCI) of $0",
+      "amount": "This award is valued at S$200 per month for one academic year",
+      "duration_years": "This award is valued at S$200 per month for one academic year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85
+    }
+  },
+  {
+    "id": "suss-suss-tech-grant",
+    "name": "SUSS Tech Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS",
+    "type": "grant",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "reimbursement up to S$500, once per student; software excluded"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "ANY",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1000
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "windows: 1-28 Feb (Jan semester), 1-31 Aug (Jul semester); year not stated",
+      "PCI cap from page summary, not a verbatim quote",
+      "max 20 grants per semester",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Available to full-time and part-time undergraduate students who are Singapore Citizens (SC)",
+      "enrolment_status": "Available to full-time and part-time undergraduate students who are Singapore Citizens (SC)",
+      "amount": "Reimbursement Amount: Up to S$500",
+      "eligibility": "PCI ≤ S$1,000 (summary)"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "eligibility": 0.65
+    }
+  },
+  {
+    "id": "suss-quantedge-foundation-suss-education-access-award",
+    "name": "Quantedge Foundation – SUSS Education Access Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "Quantedge Foundation",
+    "type": "bursary",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "tuition over 4 years after HECB Tier 1 offset"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 750
+        },
+        {
+          "field": "holds_award",
+          "op": "in",
+          "value": [
+            "Higher Education Community Bursary Tier 1"
+          ]
+        },
+        {
+          "field": "first_degree",
+          "op": "==",
+          "value": true
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "also: HDB flat no larger than 4-room and no private property",
+      "apply 1-30 June (year not stated)",
+      "PCI <= $750 tied to pre-AY2026 HECB Tier 1",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Gross monthly household Per Capita Income (PCI) of not more than $750 and must concurrently hold",
+      "amount": "It will cover costs for the Tuition fees (excluding deferred/repeat course fees, re-sit fees,"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85
+    }
+  },
+  {
+    "id": "suss-simpdf-study-award",
+    "name": "SIM People Development Fund (SIMPDF) Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SIM People Development Fund",
+    "type": "bursary",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 7500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "S$3,750 per semester"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 2500
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "final-year Singapore Citizen first-degree students; interview (from page summary)",
+      "closing date not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household per capita income (PCI) must not exceed S$2,500",
+      "amount": "Study Awards valued at S$7,500 each to students with financial needs"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85
+    }
+  },
+  {
+    "id": "suss-singapore-leong-khay-huay-kuan-bursary",
+    "name": "Singapore Leong Khay Huay Kuan Bursary",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "Singapore Leong Khay Huay Kuan",
+    "type": "bursary",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": null,
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1000
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "applicants must not hold other bursaries, scholarships or study awards (from page summary)"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "priority to the Hokkien dialect group (preference, not a restriction)",
+      "same donor also funds bursaries at SUTD and NUS",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household per capita income (PCI) must not exceed S$1,000",
+      "amount": "Bursary awards valued at S$3,000 each to deserving full-time undergraduates",
+      "enrolment_status": "Bursary awards valued at S$3,000 each to deserving full-time undergraduates",
+      "citizenship": "Singapore Leong Khay Huay Kuan Bursary (for Singapore Citizens only)",
+      "stacking": "no other bursaries, scholarships, or study awards (summary)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "enrolment_status": 0.85,
+      "citizenship": 0.85,
+      "stacking": 0.65
+    }
+  },
+  {
+    "id": "suss-octava-foundation-study-awards",
+    "name": "Octava Foundation Study Awards",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "Octava Foundation",
+    "type": "bursary",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "each academic year for 4 years"
+    },
+    "duration_years": 4.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Social Work"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1100
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "new BSW students in first semester; interview in mid-August (from page summary)",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household per capita income (PCI) must not exceed S$1,100",
+      "amount": "awarded the amount of $3,000 in each academic year throughout the 4 years",
+      "duration_years": "awarded the amount of $3,000 in each academic year throughout the 4 years",
+      "programmes": "New Bachelor of Social Work students (summary)",
+      "study_year": "first semester (summary)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "programmes": 0.7,
+      "study_year": 0.7
+    }
+  },
+  {
+    "id": "suss-catalyst-study-awards",
+    "name": "Catalyst Study Awards",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "Catalyst",
+    "type": "bursary",
+    "source_url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": null,
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Malaysian"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<",
+      "value": 1000
+    },
+    "merit_requirements": [
+      "cGPA >= 3.0 (from page summary)"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
+      "closing date not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household per capita income (PCI) of less than S$1,000",
+      "amount": "Each study award is valued at S$3,000 each",
+      "citizenship": "SC or Malaysian citizens (summary)",
+      "merit_requirements": "cGPA ≥ 3.0 (summary)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "citizenship": 0.65,
+      "merit_requirements": 0.65
+    }
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "id": "sutd-sutd-education-opportunity-grant",
+    "name": "SUTD Education Opportunity Grant (SEOG)",
+    "institution": "SUTD",
+    "institutions": null,
+    "provider": "SUTD",
+    "type": "grant",
+    "source_url": "https://www.sutd.edu.sg/SEOG",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://myportal.sutd.edu.sg/",
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "Tuition quantum (AY2025): Tier 1 S$7,200, Tier 2 S$7,455, Tier 3 S$4,310, Tier 4 S$2,970; hostel fees 100% (Tiers 1-2), 50% (Tier 3), Freshmore terms only"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 12000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no scholarship at the same time unless approved by SUTD"
+    },
+    "required_documents": [
+      "Supporting income documents (yearly re-assessment)"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "quantum table is labelled AY2025",
+      "applied for through the SUTD Financial Aid application; dates not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Are Singapore Citizens (SC);",
+      "enrolment_status": "open to full-time undergraduates",
+      "eligibility": "Monthly household Per Capita Income (PCI) of S$3,000 and below",
+      "amount": "Quantum for Tuition Fees – AY2025",
+      "duration_years": "The grant is tenable for a maximum of four years (8 academic terms)",
+      "bond_years": "There is also no bond attached to the award.",
+      "stacking": "Must not concurrently hold a scholarship, unless approved by SUTD;",
+      "required_documents": "Recipients will be required to provide supporting income documents"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "bond_years": 0.85,
+      "stacking": 0.85,
+      "required_documents": 0.85
+    }
+  },
+  {
+    "id": "sutd-sutd-bursary-i",
+    "name": "SUTD Bursary I",
+    "institution": "SUTD",
+    "institutions": null,
+    "provider": "SUTD",
+    "type": "bursary",
+    "source_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-bursary-award/",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 7500.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "towards tuition and study-related expenses"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 2500
+    },
+    "merit_requirements": [
+      "Good record of active Fifth Row and community involvement"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarships or grants without university approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "listed as 'SUTD Bursary Award' on the directory, titled 'SUTD Bursary I' on its page",
+      "must have taken up the MOE Tuition Grant",
+      "no application dates on page",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizen or Singapore Permanent Resident",
+      "enrolment_status": "Full-time undergraduate students",
+      "eligibility": "monthly household per capita income of S$2,500 and below",
+      "amount": "valued S$7,500 per academic year",
+      "duration_years": "The award is tenable for 1 academic year.",
+      "bond_years": "There is no bond to be fulfilled towards the donor.",
+      "merit_requirements": "Good record of active Fifth Row and community involvement",
+      "stacking": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "bond_years": 0.85,
+      "merit_requirements": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "sutd-lim-pu-leh-sutd-bursary",
+    "name": "Lim Pu Leh – SUTD Bursary",
+    "institution": "SUTD",
+    "institutions": null,
+    "provider": "SUTD (Lim Pu Leh donor)",
+    "type": "bursary",
+    "source_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/lim-pu-leh-sutd-bursary-award/",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "tuition fees only"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Malaysian"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 2500
+    },
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarships or grants without university approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "PCI limit is S$2,500 or the prevailing MOE limit",
+      "must have taken up the MOE Tuition Grant",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Malaysian",
+      "enrolment_status": "Full-time undergraduates",
+      "eligibility": "monthly PCI of S$2500 and below",
+      "amount": "valued at S$10,000 per academic year",
+      "duration_years": "tenable for 1 academic year",
+      "bond_years": "There is no bond to be fulfilled towards the donor.",
+      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "bond_years": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "sutd-the-silent-minority-bursary",
+    "name": "The Silent Minority Bursary",
+    "institution": "SUTD",
+    "institutions": null,
+    "provider": "SUTD (The Silent Foundation)",
+    "type": "bursary",
+    "source_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-silent-minority-bursary/",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 5000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "directory says 'Up to S$5,000'; page says commensurate with need"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": [
+      "Malay",
+      "Indian",
+      "Eurasian"
+    ],
+    "eligibility": null,
+    "merit_requirements": [
+      "Good academic standing"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarships or grants without university approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income limit is 'the latest limit set by MOE': not encoded",
+      "must live in an HDB flat, family owns no private property",
+      "must have taken up the MOE Tuition Grant",
+      "amount is a cap, not a fixed sum",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizen who are either Malay, Indian, or Eurasian, as stated in the identity card",
+      "race": "Singapore Citizen who are either Malay, Indian, or Eurasian, as stated in the identity card",
+      "enrolment_status": "Full-time undergraduates",
+      "amount": "will be commensurate with the recipient’s level of financial need",
+      "duration_years": "The award is tenable for 1 academic year.",
+      "bond_years": "There is no bond to be fulfilled towards the donor.",
+      "merit_requirements": "Good academic standing",
+      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants."
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "race": 0.85,
+      "enrolment_status": 0.85,
+      "amount": 0.7,
+      "duration_years": 0.85,
+      "bond_years": 0.85,
+      "merit_requirements": 0.85,
+      "stacking": 0.85
+    }
+  }
+]

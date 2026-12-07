@@ -1,0 +1,582 @@
+[
+  {
+    "id": "sit-scholarship",
+    "name": "SIT Scholarship",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Singapore Institute of Technology",
+    "type": "scholarship",
+    "source_url": "https://www.singaporetech.edu.sg/sit-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://learner.singaporetech.edu.sg/",
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full tuition after MOE Tuition Grant at the Singapore Citizen rate, plus annual miscellaneous fees"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "Outstanding academic results",
+      "Good CCA record",
+      "Strong leadership potential",
+      "renewal needs CGPA >= 3.5 each academic year (terms page)"
+    ],
+    "bond_years": 0.0,
+    "stacking": null,
+    "required_documents": [
+      "Awards, achievements, co-curricular activities and community service records",
+      "Portfolio or written/technical test for some programmes"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "subjective merit criteria: always needs review",
+      "shortlisted applicants assessed February-April (AY2026 admissions)",
+      "PRs and international students still carry the 3-year MOE Tuition Grant bond",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "All Nationalities",
+      "programmes": "All Undergraduate Degree Programmes",
+      "amount": "Full coverage of tuition fees (after MOE Tuition Grant)",
+      "bond_years": "No bond is attached to the scholarship",
+      "merit_requirements": "Outstanding academic results",
+      "required_documents": "Awards Achievements, Co-curricular Activities and Community Service records"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "programmes": 0.85,
+      "amount": 0.85,
+      "bond_years": 0.85,
+      "merit_requirements": 0.85,
+      "required_documents": 0.85
+    }
+  },
+  {
+    "id": "ocbc-sit-scholarship",
+    "name": "OCBC SIT Scholarship",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "OCBC",
+    "type": "scholarship",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ocbc-sit-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://in4sit.singaporetech.edu.sg/psp/CSSISSTD/?cmd=login&languageCd=ENG&",
+    "amount": {
+      "value": 11000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Science with Honours in Applied Artificial Intelligence",
+      "Bachelor of Science in Applied Computing (via the Competency-based Stackable Micro-credential Pathway)",
+      "Bachelor of Engineering with Honours in Computer Engineering",
+      "Bachelor of Science with Honours in Computing Science",
+      "Bachelor of Engineering with Honours in Information and Communications Technology (Information Security)",
+      "Bachelor of Engineering with Honours in Information and Communications Technology (Software Engineering)"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": null,
+    "required_documents": [
+      "Endorsed Letter of Recommendation",
+      "SIT Record of Achievement (where applicable)"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "detail page says applications commence July 2022: stale",
+      "bond-free comes from the listing/URL, not the body text",
+      "do not equate all Applied Computing pathways",
+      "page has placeholder text",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "amount": "valued at $11,000 per year",
+      "duration_years": "tenable for the entire course of studies for up to four years",
+      "programmes": "Bachelor of Engineering with Honours in Computer Engineering",
+      "bond_years": "bond-free-scholarship/ocbc-sit-scholarship (URL)",
+      "required_documents": "Scholarship applicants are expected to upload an endorsed Letter of Recommendation and their SIT Record"
+    },
+    "confidence_by_field": {
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "programmes": 0.85,
+      "bond_years": 0.7,
+      "required_documents": 0.85
+    }
+  },
+  {
+    "id": "synthesize-bursary",
+    "name": "SYNthesize Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "SYNthesize Pte Ltd",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 5000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "for one academic year"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Bachelor of Engineering with Honours in Information and Communications Technology (Information Security)",
+      "Bachelor of Engineering with Honours in Information and Communications Technology (Software Engineering)"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1000
+    },
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "may accept another bursary concurrently"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page is live but NOT in the current bursaries listing: may be discontinued",
+      "application dates not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Are Singapore Citizens or Singapore Permanent Residents.",
+      "eligibility": "Have a household per capita Income (PCI) less than or equal to $1,000.",
+      "amount": "Each Bursary is valued at S$5,000 and is tenable for one academic year.",
+      "duration_years": "Each Bursary is valued at S$5,000 and is tenable for one academic year.",
+      "bond_years": "No bond is required of the recipient.",
+      "stacking": "Recipients of this Bursary may accept another bursary concurrently.",
+      "enrolment_status": "Full-time students pursuing the Bachelor of Engineering with Honours",
+      "programmes": "Full-time students pursuing the Bachelor of Engineering with Honours"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "bond_years": 0.85,
+      "stacking": 0.85,
+      "enrolment_status": 0.85,
+      "programmes": 0.85
+    }
+  },
+  {
+    "id": "ti-sui-tsu-bursary",
+    "name": "Ti Sui Tsu Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Singapore Institute of Technology",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ti-sui-tsu-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "'selected' full-time degrees, preference for nursing: programme list not given",
+      "bond-free and 1-year tenure come from the shared donated-award terms",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "enrolment_status": "pursuing selected full-time undergraduate degrees at the Singapore Institute of Technology (SIT)",
+      "bond_years": "No bond is required of the recipient. (shared terms)",
+      "duration_years": "tenable for one academic year only (shared terms)",
+      "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)"
+    },
+    "confidence_by_field": {
+      "enrolment_status": 0.85,
+      "bond_years": 0.7,
+      "duration_years": 0.7,
+      "stacking": 0.7
+    }
+  },
+  {
+    "id": "sit-forward-sitizen-initiative",
+    "name": "Forward SITizen Initiative",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Singapore Institute of Technology",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "Year 1 on or after AY2023",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "100% of subsidised tuition fees payable (public bursary + donated awards)"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 750
+        },
+        {
+          "field": "housing_type",
+          "op": "in",
+          "value": [
+            "HDB 1-room",
+            "HDB 2-room",
+            "HDB 3-room",
+            "HDB 4-room"
+          ]
+        },
+        {
+          "field": "first_degree",
+          "op": "==",
+          "value": true
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "built from a public bursary plus donated awards; MENDAKI TTFS recipients not eligible"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "must have entered Year 1 on or after AY2023 and receive the MOE Tuition Grant",
+      "no private property owned by applicant or co-residing family",
+      "apply 1 Jul-31 Aug (year not stated)",
+      "page says 'per capita income' in one place and 'household PCI' in the FAQ",
+      "PCI <= S$750 matches the pre-AY2026 HECB Tier 1",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Is a Singapore Citizen;",
+      "enrolment_status": "full-time undergraduate degree programme",
+      "eligibility": "Has monthly per capita income not exceeding S$750;",
+      "amount": "100% of their subsidised tuition fees payable",
+      "bond_years": "No bond commitment",
+      "stacking": "Students on the Mendaki TTFS will not be eligible for this scheme",
+      "academic_year": "on or after AY2023;"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.75,
+      "amount": 0.85,
+      "bond_years": 0.85,
+      "stacking": 0.85,
+      "academic_year": 0.85
+    }
+  },
+  {
+    "id": "sit-quantedge-foundation-forward-sitizen-award",
+    "name": "Quantedge Foundation-Forward SITizen Award",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Quantedge Foundation",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/quantedge-foundation-forward-sitizen-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "offsets subsidised tuition after all other scholarships, bursaries and grants"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "computed after all other donor and government support"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "part of the Forward SITizen Initiative for the most financially needy",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "amount": "after taking into account all scholarships, bursaries and other grants from all donors and the Singapore Government",
+      "stacking": "after taking into account all scholarships, bursaries and other grants from all donors and the Singapore Government"
+    },
+    "confidence_by_field": {
+      "amount": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "sit-sit-bursary",
+    "name": "SIT Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Singapore Institute of Technology (donor-funded)",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "listing note says the SIT Bursary applies to full-time POSTGRADUATE students; confirm before showing to undergraduates",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)"
+    },
+    "confidence_by_field": {
+      "stacking": 0.7
+    }
+  },
+  {
+    "id": "sit-sit-opportunity-bursary",
+    "name": "SIT Opportunity Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Anonymous donor",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sit-opportunity-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)"
+    },
+    "confidence_by_field": {
+      "stacking": 0.7
+    }
+  },
+  {
+    "id": "sit-silent-minority-bursary",
+    "name": "Silent Minority Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "The Silent Foundation Ltd",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/silent-minority-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "SIT page states no race criterion; SUTD's version of this bursary is for Malay, Indian or Eurasian citizens. Do not copy that across without checking the SIT terms",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "enrolment_status": "pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)",
+      "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)"
+    },
+    "confidence_by_field": {
+      "enrolment_status": 0.85,
+      "stacking": 0.7
+    }
+  },
+  {
+    "id": "sit-malaysian-community-bursary",
+    "name": "Malaysian Community Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": "Anonymous donor",
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/malaysian-community-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Malaysian"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "page gives purpose only; amount, income limit and dates are not stated (see shared terms page)",
+      "apply in the single SIT window (1 Jul-31 Aug 2026, closed); next cycle not announced",
+      "citizenship inferred from 'Malaysian students' wording, not a stated rule",
+      "page has placeholder text",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Malaysian students pursuing their undergraduate studies at SIT",
+      "enrolment_status": "full-time undergraduate degree at the Singapore Institute of Technology (SIT)",
+      "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.65,
+      "enrolment_status": 0.85,
+      "stacking": 0.7
+    }
+  }
+]

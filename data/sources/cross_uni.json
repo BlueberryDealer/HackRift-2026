@@ -1,0 +1,37 @@
+{
+  "institution": "ANY",
+  "checked_at": "2026-12-07",
+  "note": "Government and community schemes open to students of several autonomous universities. Stored once with institution='ANY' (pending team confirmation).",
+  "award_pages": [
+    {
+      "name": "MOE press release 16 Oct 2025 (AY2026 HECB/HEB criteria)",
+      "url": "https://www.moe.gov.sg/news/press-releases/20251016-moe-financial-assistance-schemes-to-benefit-an-additional-31000-students",
+      "robots": "not_checked"
+    },
+    {
+      "name": "Tuition Grant Scheme",
+      "url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme/overview",
+      "robots": "not_checked"
+    },
+    {
+      "name": "Yayasan MENDAKI TTFS",
+      "url": "https://www.mendaki.org.sg/assistance_landing/tertiary-tuition-fee-subsidy-ttfs/",
+      "robots": "not_checked"
+    },
+    {
+      "name": "SINDA-SIET Tertiary Bursary 2026",
+      "url": "https://www.sinda.org.sg/?p=972",
+      "robots": "not_checked"
+    },
+    {
+      "name": "EA University Bursary 2025",
+      "url": "https://forms.eurasians.sg/?p=445",
+      "robots": "not_checked"
+    },
+    {
+      "name": "CDAC Post-Secondary Bursary (NOT for university: JC/poly/ITE only)",
+      "url": "https://cdac.org.sg/cdac-post-secondary-bursary",
+      "robots": "not_checked"
+    }
+  ]
+}

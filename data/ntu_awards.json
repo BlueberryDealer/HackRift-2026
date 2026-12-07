@@ -1,0 +1,204 @@
+[
+  {
+    "id": "ntu-ntu-opportunity-grant",
+    "name": "NTU Opportunity Grant (NOG)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU, supported by UOB and the Wee Foundation",
+    "type": "grant",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/ntu-opportunity-grant-(nog)",
+    "source_retrieved_at": "2026-11-30",
+    "conditions_url": null,
+    "academic_year": "AY2026/2027 onwards",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "other",
+      "note": "up to S$10,000 over up to four years, for approved immersion programmes and/or on-campus housing"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 1000
+            },
+            {
+              "field": "ghi_monthly_sgd",
+              "op": "<=",
+              "value": 4000
+            }
+          ]
+        },
+        {
+          "field": "holds_award",
+          "op": "in",
+          "value": [
+            "Higher Education Community Bursary Tier 1"
+          ]
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "excludes Medicine",
+      "must be assessed eligible for HECB Tier 1",
+      "offers from May for those who applied for bursaries in March; no separate window",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Be a Singapore Citizen",
+      "study_year": "freshmen (Year 1) in AY2026/AY2027 onwards",
+      "enrolment_status": "full-time undergraduate freshmen (Year 1)",
+      "eligibility": "Per Capita Income (PCI) not exceeding S$1,000",
+      "amount": "funding of up to S$10,000 over the course of up to four years of study",
+      "duration_years": "over the course of up to four years of study",
+      "academic_year": "freshmen (Year 1) in AY2026/AY2027 onwards"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "study_year": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "academic_year": 0.85
+    }
+  },
+  {
+    "id": "ntu-ntu-enhanced-financial-aid-scheme",
+    "name": "NTU Enhanced Financial Aid Scheme",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries",
+    "source_retrieved_at": "2026-12-06",
+    "conditions_url": null,
+    "academic_year": "AY2026/27",
+    "application_open": "2026-04-15",
+    "application_deadline": "2026-06-30",
+    "application_url": "https://apps.ntu.edu.sg/FINAID",
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "tops up government bursaries to 100% of tuition; lowest income tier also gets S$3,000 living allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1375
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "AY2026/27 window closed 30 Jun 2026; next cycle not announced",
+      "evidence is a paraphrase from the fetch, not a verbatim quote: confirm on page",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "PCI up to S$1,375, for the two lowest income brackets (paraphrase)",
+      "amount": "NTU tops up government bursaries so that 100% of tuition is covered (paraphrase)",
+      "citizenship": "Singaporean (paraphrase)",
+      "enrolment_status": "full-time (paraphrase)",
+      "application_open": "15 April to 30 June 2026",
+      "application_deadline": "15 April to 30 June 2026"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.65,
+      "amount": 0.65,
+      "citizenship": 0.65,
+      "enrolment_status": 0.65,
+      "application_open": 0.7,
+      "application_deadline": 0.7
+    }
+  },
+  {
+    "id": "ntu-ntu-administered-donated-bursaries",
+    "name": "NTU-administered (donated) bursaries",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU donors (248 named funds)",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries",
+    "source_retrieved_at": "2026-12-06",
+    "conditions_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-donated-bursaries",
+    "academic_year": "AY2026/27",
+    "application_open": "2026-04-15",
+    "application_deadline": "2026-06-30",
+    "application_url": "https://apps.ntu.edu.sg/FINAID",
+    "amount": null,
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarships/bursaries/awards without prior university approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "umbrella record: 248 named donated bursaries, names only, criteria follow each donor's terms",
+      "mostly Singaporeans; a limited number open to PRs and subsidised international students",
+      "NIE trainee teachers drawing salary/stipend not eligible",
+      "AY2026/27 window closed",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "stacking": "Recipients should not hold any other scholarships/bursaries/awards without prior approval from the University.",
+      "enrolment_status": "first full-time undergraduate degree (paraphrase)",
+      "application_open": "15 April to 30 June 2026",
+      "application_deadline": "15 April to 30 June 2026",
+      "duration_years": "bursaries last one academic year (paraphrase)"
+    },
+    "confidence_by_field": {
+      "stacking": 0.85,
+      "enrolment_status": 0.7,
+      "application_open": 0.85,
+      "application_deadline": 0.85,
+      "duration_years": 0.7
+    }
+  }
+]

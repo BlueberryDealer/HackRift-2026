@@ -1,0 +1,88 @@
+{
+  "institution": "SMU",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://admissions.smu.edu.sg/robots.txt",
+    "status": "allowed",
+    "note": "standard Drupal robots: blocks admin/search/user paths only"
+  },
+  "allowed_path_prefixes": [
+    "/financial-aid/",
+    "/financial-matters/financial-aid/"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://admissions.smu.edu.sg/financial-aid/financial-aid-schemes",
+      "kind": "scheme_category",
+      "item_count": 27,
+      "notes": null
+    },
+    {
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid-finder?page=1",
+      "kind": "js_rendered_finder",
+      "item_count": 480,
+      "notes": "search snippets report ~473-493 items; list loads via JavaScript, so plain HTTP fetch sees no items. Needs a headless browser or the finder's JSON endpoint (not yet identified)"
+    }
+  ],
+  "pdfs": [
+    "https://admissions.smu.edu.sg/sites/admissions.smu.edu.sg/files/CSFA/2026_FA%20Brochure.pdf"
+  ],
+  "award_pages": [
+    {
+      "name": "Higher Education Community Bursary (SMU page)",
+      "url": "https://admissions.smu.edu.sg/financial-aid/higher-education-community-bursary"
+    },
+    {
+      "name": "Higher Education Bursary (SMU page)",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/HE_Bursary"
+    },
+    {
+      "name": "SMU Access Plus",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/smu-access-plus"
+    },
+    {
+      "name": "SMU Alumni Infinity Bursary",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMUAlumniInfinity_Bursary"
+    },
+    {
+      "name": "SMU Alumni Community Fund Bursary",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMUAlumniCommunityFund_Bursary"
+    },
+    {
+      "name": "Seristine Endowed Bursary",
+      "url": "https://admissions.smu.edu.sg/financial-aid/seristine-endowed-bursary"
+    },
+    {
+      "name": "SMU Study Award (Tier 1, Tier 2 and Tier 3A)",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMUStudyAward_Tiers-1-2-3A"
+    },
+    {
+      "name": "Mendaki Tertiary Tuition Fee Subsidy (SMU page)",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/mendaki-tertiary-tuition-fee-subsidy"
+    },
+    {
+      "name": "OSEP Subsidy",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/SMU-OSEP_Subsidy"
+    },
+    {
+      "name": "Work Study Grant",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/WSG_Grant"
+    },
+    {
+      "name": "Subsidised Tuition Fee in 5th Year of Study",
+      "url": "https://admissions.smu.edu.sg/financial-matters/financial-aid/tuition-grant-subsidy-candidature"
+    }
+  ],
+  "excluded_loans": [
+    "HESL",
+    "MOE Tuition Fee Loan",
+    "MOE Study Loan",
+    "CPF Education Loan",
+    "MOE Overseas Student Programme Loan",
+    "PSEA"
+  ],
+  "counts": {
+    "award_pages": 11,
+    "finder_items_reported": 480
+  }
+}

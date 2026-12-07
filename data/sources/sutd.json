@@ -1,0 +1,427 @@
+{
+  "institution": "SUTD",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://www.sutd.edu.sg/robots.txt",
+    "status": "allowed",
+    "note": "User-agent: * ; Disallow: (empty). Sitemaps listed"
+  },
+  "allowed_path_prefixes": [
+    "/admissions/undergraduate/financing-options-and-aid/",
+    "/admissions/undergraduate/scholarship/"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://sutd.edu.sg/Admissions/Undergraduate/Financing-Your-Studies/Financial-Aid",
+      "kind": "overview",
+      "item_count": null,
+      "notes": null
+    },
+    {
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/",
+      "kind": "award_directory",
+      "item_count": 62,
+      "notes": "default PCI cap S$3,000 unless an award states otherwise"
+    },
+    {
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/",
+      "kind": "scholarship_index",
+      "item_count": null,
+      "notes": "~48 SC scholarships; per-scholarship pages under /sutd-administered/<slug>/"
+    }
+  ],
+  "award_pages": [
+    {
+      "name": "Aegis Building & Engineering – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/aegis-building-engineering-sutd-bursary",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "AM Family Capital Foundation – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/am-family-capital-foundation-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Anthonia & Leonardo – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/anthonia-leonardo-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Applied Materials – SUTD Study Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/applied-materials-sutd-study-grant/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Bo Rui Foundation – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/bo-rui-foundation-sutd-bursary-award",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Char Yong (Dabu) Association – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/char-yong-dabu-association-sutd-bursary-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Cheng Hong Siang Tng – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/cheng-hong-siang-tng-sutd-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Chong Yee Temple – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/chong-yee-temple-sutd-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Chuan Hup – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/chuan-hup-sutd-bursary-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "CK Than Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/ck-than-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR, ASEAN nation citizens"
+    },
+    {
+      "name": "CSE Global Engineering Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/cse-global-engineering-bursary-award/",
+      "listing_amount": "S$6,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Decision Science Agency – SUTD Study Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/decision-science-agency-sutd-study-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Deutsche Bank Study Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/deutsche-bank-study-award/",
+      "listing_amount": "S$6,000",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "GEA – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/gea-sutd-bursary-award",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Goh Foundation Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/goh-foundation-bursary-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Henry and Hailey Qian Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/henry-and-hailey-qian-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Irene Tan Liang Kheng Empowerment Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/irene-tan-liang-kheng-empowerment-award/",
+      "listing_amount": "S$5,000",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "IWA Gyan Jyoti Study Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/iwa-gyan-jyoti-study-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Kathy Goh – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/kathy-goh-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Keppel Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/keppel-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Lee Foundation – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/lee-foundation-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Lim Pu Leh – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/lim-pu-leh-sutd-bursary-award/",
+      "listing_amount": "S$10,000",
+      "listing_citizenship": "Malaysians only"
+    },
+    {
+      "name": "Linn In Hua Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/linn-in-hua-bursary-award/",
+      "listing_amount": "S$6,000",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Lions Community Service Foundation Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/lions-community-service-foundation-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Lockheed Martin – SUTD Study Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/lockheed-martin-sutd-study-grant/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Loo Geok Eng Foundation – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/financial-aid-loo-geok-eng-foundation-sutd-bursary-award/",
+      "listing_amount": "S$6,000",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Mapletree Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mapletree-bursary-award/",
+      "listing_amount": "S$7,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Mapletree – Paul Ma Kah Woh Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mapletree-paul-ma-kah-woh-bursary/",
+      "listing_amount": "S$7,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Mapletree – Tsang Yam Pui Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mapletree-tsang-yam-pui-bursary/",
+      "listing_amount": "S$7,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "MFI – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mfi-sutd-bursary",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Natalie Agus – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/natalie-agus-sutd-bursary",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Nels R. Friets – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/nels-r-friets-sutd-bursary",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Poh Say Lam Family (傅世南家族) – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/poh-say-lam-family-sutd-bursary/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR"
+    },
+    {
+      "name": "Poh Tiong Choon Logistics Limited – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/poh-tiong-choon-logistics-limited-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Regent Group – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/regent-group-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "RQAM Study Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/rqam-study-grant/",
+      "listing_amount": "S$5,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Samir Arora – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/samir-arora-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Shree Lakshminarayan Temple – SUTD Bursary Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/shree-lakshminarayan-temple-sutd-bursary-grant",
+      "listing_amount": "S$3,000",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Sing Lun – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sing-lun-sutd-bursary/",
+      "listing_amount": "S$6,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Singapore Leong Khay Huay Kuan Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/singapore-leong-khay-huay-kuan-bursary/",
+      "listing_amount": "S$3,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Singapore Pawnbrokers' Association – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/singapore-pawnbrokers-association-sutd-bursary/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "SM Jaleel Foundation – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sm-jaleel-foundation-sutd-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Soh Bin Seng – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/soh-bin-seng-sutd-bursary/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Sri Gnanananda Giri Peetam – SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sri-gnanananda-giri-peetam-sutd-bursary-award/",
+      "listing_amount": "S$4,000",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "SUTD – Malaysian Community Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-malaysian-community-bursary",
+      "listing_amount": "Variable",
+      "listing_citizenship": "Malaysians"
+    },
+    {
+      "name": "SUTD Alumni Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-alumni-bursary/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "SUTD Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "SUTD Bursary III",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-bursary-iii/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "SUTD Study Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sutd-study-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "TAK Bursary Programme",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tak-bursary-programme/",
+      "listing_amount": "S$7,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Tan Kay Guan – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tan-kay-guan-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Tan Kong Piat – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tan-kong-piat-sutd-bursary/",
+      "listing_amount": "S$5,000",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Tan Wu Hao – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tan-wu-hao-sutd-bursary/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "The MCF – L Solomon Lodge Wandailan Hardship Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-mcf-l-solomon-lodge-wandailan-hardship-grant/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "The Ngee Ann Kongsi Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-ngee-ann-kongsi-bursary-award/",
+      "listing_amount": "S$6,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "The Silent Minority Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-silent-minority-bursary/",
+      "listing_amount": "Up to S$5,000",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Thekchen Choling Singapore – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/thekchen-choling-singapore-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Tian Kong & Kancanarama Buddhist Temple – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tian-kong-kancanarama-buddhist-temple-sutd-bursary-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Tony Lui Wing Kwong – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/tony-lui-wing-kwong-sutd-bursary/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC, SPR & IS"
+    },
+    {
+      "name": "Von Lee Yong Miang – SUTD Bursary",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/von-lee-yong-miang-sutd-bursary-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC"
+    },
+    {
+      "name": "Worldwide Hotels Choo Chong Ngen Bursary Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/worldwide-hotels-choo-chong-ngen-bursary-award/",
+      "listing_amount": "Variable",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "Yangzheng Foundation Study Award",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/yangzheng-foundation-study-award/",
+      "listing_amount": "S$7,500",
+      "listing_citizenship": "SC & SPR"
+    },
+    {
+      "name": "SUTD Education Opportunity Grant (SEOG)",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/sutd-education-opportunity-grant/"
+    },
+    {
+      "name": "Government Bursaries (SUTD page)",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/government-bursaries/"
+    },
+    {
+      "name": "SUTD Special Programme/Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/special-programme-grant"
+    },
+    {
+      "name": "SUTD Community Grant",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/sutd-community-grant/"
+    }
+  ],
+  "counts": {
+    "award_pages": 66,
+    "study_bursary_awards": 62
+  }
+}

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "nus-nus-donated-faculty-bursary",
+    "name": "NUS Donated/Faculty Bursary",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS and donors",
+    "type": "bursary",
+    "source_url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/nus-donated-faculty-bursary",
+    "source_retrieved_at": "2026-10-08",
+    "conditions_url": "https://nus.edu.sg/oam/financial-aid/overview-eligibility/full-time-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://myaces.nus.edu.sg/applicantPortal/app/login",
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "need-assessed; NUS overview lists 'from S$1,500'"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "all": [
+            {
+              "field": "citizenship",
+              "op": "in",
+              "value": [
+                "Singapore Citizen",
+                "Singapore Permanent Resident"
+              ]
+            },
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 3500
+            }
+          ],
+          "any": null
+        },
+        {
+          "all": [
+            {
+              "field": "citizenship",
+              "op": "in",
+              "value": [
+                "International Student"
+              ]
+            },
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 1875
+            }
+          ],
+          "any": null
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarships, bursaries or free aid without prior university approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "umbrella for 126 named donated bursaries (list only, no individual pages); one central NUS Financial Aid application",
+      "offered from late July onwards; year not stated",
+      "income caps come from the NUS financial aid overview page, not this page",
+      "Concurrent Degree Programme students not eligible",
+      "must be offered (and not have rejected) the MOE Tuition Grant",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "enrolment_status": "Financially needy full-time undergraduates",
+      "amount": "The bursary quantum is assessed based on the financial needs of the applicant.",
+      "duration_years": "A bursary is tenable for up to one year.",
+      "stacking": "Recipient must not hold any other scholarships, bursaries or free aid without prior approval from the University.",
+      "eligibility": "Undergraduate students who are offered and have not rejected the Ministry of Education (MOE) Tuition Grant"
+    },
+    "confidence_by_field": {
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85,
+      "eligibility": 0.75
+    }
+  },
+  {
+    "id": "nus-opportunity-enhancement-grant",
+    "name": "Opportunity Enhancement Grant",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Financial Aid",
+    "type": "grant",
+    "source_url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/opportunity-enhancement-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://myaces.nus.edu.sg/applicantPortal/app/login",
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "other",
+      "note": "S$10,000 over the normal candidature, for on-campus housing (room and meals) and overseas exposure"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 750
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "can be held with all university-administered scholarships/bursaries/grants, adjusted so aid does not exceed expenses"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "PCI <= S$750 matches the pre-AY2026 HECB Tier 1; may be updated for AY2026",
+      "unused funds lapse on graduation",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Needy full-time Singapore Citizen undergraduate students",
+      "enrolment_status": "Needy full-time Singapore Citizen undergraduate students",
+      "eligibility": "monthly household per capita income (PCI) is not more than S$750",
+      "amount": "provides S$10,000 to top up existing financial aid schemes",
+      "stacking": "Recipients are allowed to concurrently hold the Opportunity Enhancement Grant with all University-administered"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "enrolment_status": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "nus-residential-college-bursaries",
+    "name": "Residential College Bursaries",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS and donors",
+    "type": "bursary",
+    "source_url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/residential-college-bursaries",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://myaces.nus.edu.sg/applicantPortal/app/login",
+    "amount": {
+      "value": 3950.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "at least S$3,950 a year, half each semester"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other bursary/scholarship/grant/free aid in the same year without prior approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "only for students reading the College Programme and living at NUSC Residences, CAPT, RC4, Ridge View RC, Acacia College or Tembusu College",
+      "income threshold not stated (need-assessed)",
+      "offered from July onwards; year not stated",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "enrolment_status": "Financially needy full-time undergraduates",
+      "amount": "The value of each bursary is at least S$3,950 per annum.",
+      "duration_years": "The award is tenable for one year and a fresh application is required each academic year.",
+      "stacking": "The recipient must not concurrently hold the Residential College Bursary with any other bursary"
+    },
+    "confidence_by_field": {
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85
+    }
+  },
+  {
+    "id": "nus-wee-cho-yaw-future-leaders-award",
+    "name": "Wee Cho Yaw Future Leaders Award",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "United Overseas Bank Limited",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/wee-cho-yaw-future-leaders-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://www.nus.edu.sg/oam/scholarships/important-dates-and-application",
+    "amount": {
+      "value": 6000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "S$6,000 living allowance a year, plus subsidised tuition after MOE TG, S$2,000 one-time computer allowance, SEP placement, priority housing for 2 years"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "renewal needs GPA >= 3.50 each semester (top 80% of cohort for Dentistry, Law, Medicine) and good conduct",
+      "CCA record and referee recommendation"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "no other scholarship, bursary, grant, award or allowance without prior approval"
+    },
+    "required_documents": [
+      "Co-curricular activities record",
+      "One online Referee Recommendation Form",
+      "Financial aid application with supporting documents"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "application dates are on a separate page",
+      "income threshold not stated, but a financial aid application is required",
+      "for incoming freshmen only",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizens",
+      "study_year": "Matriculating in the year of application",
+      "enrolment_status": "full-time undergraduate programme at NUS",
+      "amount": "S$6,000 annual living allowance",
+      "bond_years": "Bond-free scholarship",
+      "merit_requirements": "maintains a Grade Point Average (GPA) of at least 3.50",
+      "stacking": "may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance",
+      "required_documents": "Submit one Referee Recommendation Form online",
+      "provider": "funded by United Overseas Bank Limited"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "study_year": 0.85,
+      "enrolment_status": 0.85,
+      "amount": 0.85,
+      "bond_years": 0.85,
+      "merit_requirements": 0.85,
+      "stacking": 0.85,
+      "required_documents": 0.85,
+      "provider": 0.85
+    }
+  }
+]

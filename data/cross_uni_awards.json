@@ -1,0 +1,476 @@
+[
+  {
+    "id": "any-higher-education-community-bursary",
+    "name": "Higher Education Community Bursary",
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Government, CDC and CCC (co-funded)",
+    "type": "bursary",
+    "source_url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/higher-education-community-bursary",
+    "source_retrieved_at": "2026-10-27",
+    "conditions_url": "https://www.moe.gov.sg/news/press-releases/20251016-moe-financial-assistance-schemes-to-benefit-an-additional-31000-students",
+    "academic_year": "AY2026/2027 onwards",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "General UG: Tier 1 (PCI <= S$1,000 or GHI <= S$4,000) S$6,300; Tier 2 (PCI S$1,001-1,375 or GHI S$4,001-5,500) S$5,100. Medicine/Dentistry up to S$23,200 / S$22,750 (Tier 1)."
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "first_degree",
+          "op": "==",
+          "value": true
+        },
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 1375
+            },
+            {
+              "field": "ghi_monthly_sgd",
+              "op": "<=",
+              "value": 5500
+            }
+          ]
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "Cannot be held with the Higher Education Bursary. Other scholarships/bursaries need prior university approval; NUS allows tuition-only, hostel and exchange awards alongside."
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tiered amount: value left null, see note",
+      "apply through each university's financial aid application; windows differ (NTU 15 Apr-30 Jun 2026; SMU current students 15 Jan-2 Mar 2027)",
+      "SUSS full-time page still shows pre-AY2026 tiers (PCI <= S$750 / S$1,100); MOE and NUS/SMU pages show AY2026 tiers",
+      "NTU lets part-time students apply for HEB only",
+      "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "academic_year": "From Academic Year 2026/2027 onwards",
+      "citizenship": "Singapore Citizen undergraduates enrolled in full-time undergraduate programmes",
+      "eligibility": "GHI ≤ $4,000 or PCI ≤ $1,000",
+      "amount": "S$6,300",
+      "duration_years": "Award is tenable for one year. A fresh application is required each academic year.",
+      "stacking": "Recipient must not concurrently hold the Higher Education Bursary with the Higher Education Community Bursary",
+      "enrolment_status": "Singapore Citizen undergraduates enrolled in full-time undergraduate programmes",
+      "provider": "co-funded by the Government, Community Development Council (CDC) and Citizens' Consultative Committee (CCC)"
+    },
+    "confidence_by_field": {
+      "academic_year": 0.85,
+      "citizenship": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85,
+      "enrolment_status": 0.85,
+      "provider": 0.85
+    }
+  },
+  {
+    "id": "any-higher-education-bursary",
+    "name": "Higher Education Bursary",
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Singapore Government",
+    "type": "bursary",
+    "source_url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/higher-education-bursary",
+    "source_retrieved_at": "2026-10-14",
+    "conditions_url": "https://www.moe.gov.sg/news/press-releases/20251016-moe-financial-assistance-schemes-to-benefit-an-additional-31000-students",
+    "academic_year": "AY2026/2027 onwards",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "Full-time general UG: PCI S$1,376-2,250 (GHI S$5,501-9,000) S$3,250; PCI S$2,251-3,000 (GHI S$9,001-12,000) S$1,350. Part-time: S$1,800 / S$750. Medicine/Dentistry higher."
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "ANY",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "first_degree",
+          "op": "==",
+          "value": true
+        },
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 3000
+            },
+            {
+              "field": "ghi_monthly_sgd",
+              "op": "<=",
+              "value": 12000
+            }
+          ]
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "Cannot be held with HECB (households under PCI S$1,376 / GHI S$5,501 get HECB instead). Other awards need prior university approval."
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tiered amount: value left null, see note",
+      "lower-income students are routed to HECB; the matcher should not show both",
+      "SMU page frames these as Tier 1/2 while MOE calls them Tier 3/4; numbers agree",
+      "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "eligibility": "monthly household per capita income* (PCI) is S$3,000 and below",
+      "amount": "S$3,250",
+      "citizenship": "to provide financial assistance to Singapore Citizen undergraduates from lower to middle income groups.",
+      "academic_year": "From Academic Year 2026/2027 onwards",
+      "duration_years": "Award is tenable for one year.",
+      "stacking": "Recipient must not concurrently hold the Higher Education Bursary with the",
+      "enrolment_status": "enrolled in full-time undergraduate programmes",
+      "provider": "The Higher Education Bursary is funded by the Singapore government"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "citizenship": 0.85,
+      "academic_year": 0.85,
+      "duration_years": 0.85,
+      "stacking": 0.85,
+      "enrolment_status": 0.85,
+      "provider": 0.85
+    }
+  },
+  {
+    "id": "any-moe-tuition-grant",
+    "name": "MOE Tuition Grant",
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Ministry of Education",
+    "type": "grant",
+    "source_url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme/overview",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "Tiers A/B/C; varies by citizenship and course"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "International Student"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "bond/service obligation applies to some students but years are not on the overview page (check bond-matters page)",
+      "near-universal subsidy: show as context, not as a top-5 pick",
+      "degree holders cannot receive TG for another degree",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Eligible Singapore Citizens (SC), Singapore Permanent Residents (PR) and international students (IS)",
+      "amount": "The grant amount varies by citizenship status and course of study.",
+      "enrolment_status": "enrolled in selected full-time diploma or undergraduate courses at the following Institutes of Higher Learning (IHL)",
+      "provider": "provided by the Singapore Government to help students manage the costs of full-time tertiary education"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "amount": 0.85,
+      "enrolment_status": 0.85,
+      "provider": 0.85
+    }
+  },
+  {
+    "id": "any-mendaki-tertiary-tuition-fee-subsidy",
+    "name": "MENDAKI Tertiary Tuition Fee Subsidy",
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Yayasan MENDAKI",
+    "type": "grant",
+    "source_url": "https://www.nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/mendaki-tertiary-tuition-fee-subsidy",
+    "source_retrieved_at": "2026-10-19",
+    "conditions_url": null,
+    "academic_year": "AY2026/2027",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://www.mendaki.org.sg/assistance_landing/tertiary-tuition-fee-subsidy-ttfs/",
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "100% of tuition (PCI <= S$1,700), 75% (S$1,701-2,000), 50% (S$2,001-2,200), 25% (S$2,201-2,400)"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": [
+      "Malay"
+    ],
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 2400
+        },
+        {
+          "field": "first_degree",
+          "op": "==",
+          "value": true
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS windows: 13 May-15 Jul 2026 and 14 Oct-18 Nov 2026 (both closed as of 7 Dec 2026)",
+      "bona fide residents with a Singapore Citizen parent also qualify",
+      "SUSS page shows older cap (PCI <= S$2,000, 3 tiers); NUS page shows AY2026/27 cap S$2,400",
+      "must be receiving MOE Tuition Grant",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "race": "Race or the first component of the double-barrelled race stated in the student's NRIC is MALAY",
+      "eligibility": "the monthly PCI of the undergraduate does not exceed S$2,400",
+      "amount": "100% subsidy of tuition fees if PCI is S$1,700 and below;",
+      "enrolment_status": "Students pursuing their first degree on a full-time basis",
+      "citizenship": "Singapore Citizens or bona fide residents of Singapore with one parent",
+      "provider": "Yayasan MENDAKI will release the application results"
+    },
+    "confidence_by_field": {
+      "race": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "enrolment_status": 0.85,
+      "citizenship": 0.85,
+      "provider": 0.85
+    }
+  },
+  {
+    "id": "any-sinda-siet-tertiary-bursary",
+    "name": "SINDA-SIET Tertiary Bursary",
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "SINDA / SIET",
+    "type": "bursary",
+    "source_url": "https://www.sinda.org.sg/?p=972",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 250.0,
+      "currency": "SGD",
+      "basis": "per_month",
+      "note": "University rate, up to 9 months; quantum applicable till December 2026"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": [
+      "Indian",
+      "Other South Asian"
+    ],
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1600
+    },
+    "merit_requirements": [
+      "attend at least 1 SINDA programme a year",
+      "online interview"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "PCI is net, not gross; the form collects gross income",
+      "eligible institutions are in Annexe A (PDF), not checked",
+      "must have applied for MOE/HECB-type assistance first",
+      "university closing date not stated",
+      "application portal srm.siet.sg (not verified)",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Singapore Citizen or Permanent Resident of Indian/other South Asian origins",
+      "race": "Singapore Citizen or Permanent Resident of Indian/other South Asian origins",
+      "eligibility": "$1,600 per month or below",
+      "amount": "$250/month up to 9 months",
+      "enrolment_status": "Full-time student in a post-secondary educational institution.",
+      "merit_requirements": "Applicants are required to attend at least 1 SINDA programme in a year."
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "race": 0.85,
+      "eligibility": 0.85,
+      "amount": 0.85,
+      "enrolment_status": 0.85,
+      "merit_requirements": 0.85
+    }
+  },
+  {
+    "id": "any-ea-university-bursary",
+    "name": "EA University Bursary 2025",
+    "institution": "ANY",
+    "institutions": [
+      "NUS",
+      "NTU",
+      "SMU",
+      "SUSS",
+      "SIT",
+      "SUTD"
+    ],
+    "provider": "Eurasian Association, Singapore",
+    "type": "bursary",
+    "source_url": "https://forms.eurasians.sg/?p=445",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "2025",
+    "application_open": null,
+    "application_deadline": "2025-05-31",
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "capped at S$10,000 a year, S$30,000 over 3 years; 4-year courses case by case"
+    },
+    "duration_years": 3.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1600
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": false,
+      "note": "Recipients of other scholarships are not eligible; NUS Financial Aid Package holders may apply"
+    },
+    "required_documents": [
+      "Birth certificate and NRIC of applicant",
+      "Previous exam results and school testimonials",
+      "Parents' NRIC",
+      "Payslips and CPF contribution history of all working and non-working adults in the household",
+      "NRIC of all household members"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "2025 cycle: deadline 31 May 2025 has passed; do not assume the 2026 cycle",
+      "race requirement not stated on the form page; the scheme is run by the Eurasian Association",
+      "income test wording is ambiguous (household income vs PCI): stored as OR, confirm",
+      "applicants must have completed Polytechnic or JC",
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Applicants must be Singapore Citizens.",
+      "eligibility": "per capita income of S$1,600 and below",
+      "amount": "capped at S$10,000 per year, thus S$30,000 in total for 3 years",
+      "application_deadline": "The closing date for submission is 31st May 2025.",
+      "stacking": "Recipients of other Scholarships are NOT eligible to apply.",
+      "required_documents": "Birth Certificate and NRIC of applicant",
+      "duration_years": "capped at S$10,000 per year, thus S$30,000 in total for 3 years"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "eligibility": 0.6,
+      "amount": 0.85,
+      "application_deadline": 0.85,
+      "stacking": 0.85,
+      "required_documents": 0.85,
+      "duration_years": 0.85
+    }
+  }
+]

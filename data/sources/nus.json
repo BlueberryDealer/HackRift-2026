@@ -1,0 +1,114 @@
+{
+  "institution": "NUS",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://www.nus.edu.sg/robots.txt",
+    "status": "not_verified",
+    "note": "robots.txt returned a 404 page via our fetch route; re-check from your own machine before crawling"
+  },
+  "allowed_path_prefixes": [
+    "/oam/financial-aid/",
+    "/oam/scholarships/"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://nus.edu.sg/oam/financial-aid/overview-eligibility/full-time-undergraduates",
+      "kind": "eligibility_overview",
+      "item_count": null,
+      "notes": "general caps: SC/PR PCI <= S$3,500; IS PCI <= S$1,875; AY2026/27"
+    },
+    {
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs",
+      "kind": "scheme_category",
+      "item_count": 9,
+      "notes": null
+    },
+    {
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees",
+      "kind": "scheme_category",
+      "item_count": 4,
+      "notes": null
+    },
+    {
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-overseas-exposure-programmes",
+      "kind": "scheme_category",
+      "item_count": 3,
+      "notes": null
+    },
+    {
+      "url": "https://nus.edu.sg/oam/financial-aid/donors",
+      "kind": "list_only_names",
+      "item_count": 126,
+      "notes": "126 donated bursary names, no individual pages; covered by one central NUS Financial Aid application"
+    },
+    {
+      "url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+      "kind": "list_only_names",
+      "item_count": 41,
+      "notes": "41 named scholarships for current undergraduates, no individual pages"
+    }
+  ],
+  "pdfs": [
+    "https://nus.edu.sg/oam/docs/default-source/bursary/named_bursaries.pdf?sfvrsn=5a3aa779_13",
+    "https://nus.edu.sg/oam/docs/default-source/bursary/named_bursaries_(mcb).pdf?sfvrsn=9e0c328c_6"
+  ],
+  "award_pages": [
+    {
+      "name": "NUS Donated/Faculty Bursary",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/nus-donated-faculty-bursary"
+    },
+    {
+      "name": "Higher Education Community Bursary (NUS page)",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/higher-education-community-bursary"
+    },
+    {
+      "name": "Higher Education Bursary (NUS page)",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/higher-education-bursary"
+    },
+    {
+      "name": "MENDAKI Tertiary Tuition Fee Subsidy (NUS page)",
+      "url": "https://www.nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/mendaki-tertiary-tuition-fee-subsidy"
+    },
+    {
+      "name": "Work Study Assistance Scheme",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-tuition-fees-and-or-living-costs/work-study-assistance-scheme"
+    },
+    {
+      "name": "Residential Programme Bursaries",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/residential-programme-bursaries"
+    },
+    {
+      "name": "Residential College Bursaries",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/residential-college-bursaries"
+    },
+    {
+      "name": "Opportunity Enhancement Grant (hostel)",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/opportunity-enhancement-grant"
+    },
+    {
+      "name": "Bursaries (overseas exposure)",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-overseas-exposure-programmes/bursaries"
+    },
+    {
+      "name": "Opportunity Enhancement Grant (overseas exposure)",
+      "url": "https://nus.edu.sg/oam/financial-aid/schemes-for-overseas-exposure-programmes/opportunity-enhancement-grant"
+    },
+    {
+      "name": "Wee Cho Yaw Future Leaders Award",
+      "url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/wee-cho-yaw-future-leaders-award"
+    }
+  ],
+  "excluded_loans": [
+    "Higher Education Student Loan",
+    "CPF Education Loan Scheme",
+    "NUS Notebook Loan",
+    "NUS Student Assistance Loan",
+    "Loans (overseas exposure)",
+    "Post-Secondary Education Account"
+  ],
+  "counts": {
+    "award_pages": 11,
+    "list_only_names": 167,
+    "excluded_loans": 6
+  }
+}

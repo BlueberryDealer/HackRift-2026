@@ -1,0 +1,38 @@
+{
+  "institution": "SUSS",
+  "checked_at": "2026-12-07",
+  "robots": {
+    "url": "https://www.suss.edu.sg/robots.txt",
+    "status": "not_verified",
+    "note": "robots.txt fetch failed (client error) from our route; re-check locally before crawling"
+  },
+  "allowed_path_prefixes": [
+    "/full-time-undergraduate/admissions/",
+    "/part-time-undergraduate/admissions/financial-aid"
+  ],
+  "listing_pages": [
+    {
+      "url": "https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid",
+      "kind": "single_page_directory",
+      "item_count": 42,
+      "notes": "all FT schemes on one long page: 7 government loans/bursaries/PSEA, 8 SUSS grants, 23 donor awards, 4 overseas/industry; HECB/HEB criteria on page are pre-AY2026 (stale, AY2024 table)"
+    },
+    {
+      "url": "https://www.suss.edu.sg/part-time-undergraduate/admissions/financial-aid",
+      "kind": "single_page_directory",
+      "item_count": null,
+      "notes": "not yet fetched"
+    },
+    {
+      "url": "https://suss.edu.sg/full-time-undergraduate/admissions/awards-bursaries-scholarships/scholarships",
+      "kind": "list_only_names",
+      "item_count": 48,
+      "notes": "48 external scholarships/sponsorships, names + programme only"
+    }
+  ],
+  "award_pages": [],
+  "counts": {
+    "schemes_on_ft_page": 42,
+    "external_scholarships_list_only": 48
+  }
+}

@@ -1,0 +1,3064 @@
+[
+  {
+    "id": "smu-soss-study-award",
+    "name": "SOSS Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/soss-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13733.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "Social Sciences"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,733 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens and Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates from the School of Social Sciences",
+      "enrolment_status": "Full-time undergraduates from the School of Social Sciences",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrated evidence of family financial hardships (gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-yong-pung-how-law-access-award",
+    "name": "Yong Pung How Law Access Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/yong-pung-how-law-access-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13350.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "Bachelor of Laws"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,350 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to four years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Full-time first year undergraduates from the Yong Pung How School of Law enrolled in the Bachelor of Laws programme",
+      "enrolment_status": "Full-time first year undergraduates from the Yong Pung How School of Law enrolled in the Bachelor of Laws programme",
+      "study_year": "Full-time first year undergraduates from the Yong Pung How School of Law enrolled in the Bachelor of Laws programme",
+      "eligibility": "With demonstrated family financial difficulties (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-chew-kim-yong-endowed-bursary",
+    "name": "Chew Kim Yong Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/chew-kim-yong-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13333.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = prevailing Higher Education Community Bursary Tier 2 PCI limit (not a number on this page)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,333 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens and Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "Demonstrated family financial hardships (with gross monthly household per capita income in accordance with prevailing Higher Education Community Bursary Tier 2 guidelines)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-de-suantio-bursary",
+    "name": "de Suantio Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/de-suantio-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13333.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good character and conduct"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,333 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to four years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time first year undergraduates in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates in any degree programme",
+      "study_year": "Full-time first year undergraduates in any degree programme",
+      "merit_requirements": "Must be of good character and conduct",
+      "eligibility": "with gross monthly household per capita income not exceeding the prevailing limit to qualify for government bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-justice-mercy-humility-study-award",
+    "name": "Justice, Mercy, Humility Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/justice-mercy-humility-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13333.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,333 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time undergraduates from the Yong Pung How School of Law",
+      "enrolment_status": "Full-time undergraduates from the Yong Pung How School of Law",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "Demonstrated evidence of financial need (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-thio-kok-foe-and-choo-kim-beng-bursary-grant",
+    "name": "Thio Kok Foe and Choo Kim Beng Bursary Grant",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/thio-kok-foe-and-choo-kim-beng-bursary-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13333.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good character and conduct"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,333 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to four years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time first year undergraduates in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates in any degree programme",
+      "study_year": "Full-time first year undergraduates in any degree programme",
+      "merit_requirements": "Must be of good character and conduct",
+      "eligibility": "with gross monthly household per capita income not exceeding the prevailing limit to qualify for government bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-subhas-anandan-bursary",
+    "name": "Subhas Anandan Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/subhas-anandan-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 13000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": null,
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "preference for students involved or interested in pro bono work or access to justice"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary income tiers, stated as gross household income (not a number on this page)",
+      "'Priority for Singapore Citizens': not restricted to SC, so citizenship is left null",
+      "income test is household income (not per capita) per the page",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$13,000 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies and subject to continued observance of the eligibility criteria",
+      "programmes": "Full-time first year undergraduates from the Yong Pung How School of Law",
+      "enrolment_status": "Full-time first year undergraduates from the Yong Pung How School of Law",
+      "study_year": "Full-time first year undergraduates from the Yong Pung How School of Law",
+      "merit_requirements": "With preference for students who demonstrate involvement and/or interest in pro bono work or improving access to justice.",
+      "eligibility": "With demonstrated financial needs (gross monthly household income not exceeding the prevailing income tiers to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-arunachalam-alamelu-bursary",
+    "name": "Arunachalam Alamelu Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/arunachalam-alamelu-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 12000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "restricted to 'Singapore Citizens from minority groups'; the page does not define which groups, so race is left null and must be set by hand",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$12,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for up to 4 years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens from minority groups",
+      "programmes": "Full-time first year undergraduates in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates in any degree programme",
+      "study_year": "Full-time first year undergraduates in any degree programme",
+      "eligibility": "with gross monthly household per capita income in accordance with prevailing limit to qualify for government bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-hope-study-award",
+    "name": "Hope Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/hope-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 12000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$12,000 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time first year undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates enrolled in any degree programme",
+      "study_year": "Full-time first year undergraduates enrolled in any degree programme",
+      "eligibility": "With demonstrated evidence of family financial hardships (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-jonathon-lee-study-award",
+    "name": "Jonathon Lee Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/jonathon-lee-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 12000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "Business",
+      "Computer Science",
+      "Computing & Law",
+      "Information Systems",
+      "Software Engineering",
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "programmes expanded from the three schools named on the page using the finder's programme column",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$12,000 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to four years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time first year undergraduates enrolled in Lee Kong Chian School of Business, School of Information Systems & Computing and Yong Pung How School of Law",
+      "enrolment_status": "Full-time first year undergraduates enrolled in Lee Kong Chian School of Business, School of Information Systems & Computing and Yong Pung How School of Law",
+      "study_year": "Full-time first year undergraduates enrolled in Lee Kong Chian School of Business, School of Information Systems & Computing and Yong Pung How School of Law",
+      "eligibility": "With demonstrated evidence of family financial hardships (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-yong-pung-how-bursary",
+    "name": "Yong Pung How Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/yong-pung-how-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 11500.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary income tiers, stated as gross household income (not a number on this page)",
+      "page does not say 'per year' for the S$11,500; treated as per year because the award is tenable for 4 years",
+      "income test is household income (not per capita) per the page",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$11,500 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for 4 year of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens and Singapore Permanent Residents",
+      "programmes": "Full-time first year undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates enrolled in any degree programme",
+      "study_year": "Full-time first year undergraduates enrolled in any degree programme",
+      "eligibility": "With demonstrated financial needs (with gross monthly household income not exceeding the prevailing income tiers to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lee-hong-khim-justin-endowed-bursary",
+    "name": "Lee Hong Khim Justin Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lee-hong-khim-justin-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10800.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,800 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Full-time Singaporean undergraduates in any degree programme",
+      "programmes": "Full-time Singaporean undergraduates in any degree programme",
+      "enrolment_status": "Full-time Singaporean undergraduates in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "Experienced financial hardships in the family (with gross monthly household per capita income in accordance with prevailing limit to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lim-pu-leh-endowed-bursary",
+    "name": "Lim Pu Leh Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lim-pu-leh-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10800.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "International Student (Malaysian citizen)",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary income tiers, stated as gross household income (not a number on this page)",
+      "Malaysian citizens only (SPR may be considered); the form needs a nationality field to match this",
+      "income test is household income (not per capita) per the page",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,800 per annum (towards subsidised tuition fee and study-related expenses)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "With Malaysian citizenship (those with SPR status may also be considered)",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrated financial needs (with gross monthly household income not exceeding the prevailing income tiers to qualify for government bursaries)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-patrick-wu-margaret-koh-endowed-bursary",
+    "name": "Patrick Wu & Margaret Koh Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/patrick-wu-margaret-koh-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10800.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,800 (towards subsidised tuition fee and study-related expenses)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "with gross monthly household per capita income not exceeding the prevailing limit to qualify for government bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-worldwide-hotels-choo-chong-ngen-bursary",
+    "name": "Worldwide Hotels-Choo Chong Ngen Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/worldwide-hotels-choo-chong-ngen-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10667.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good CCA and/or community service involvement"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = prevailing Higher Education Bursary Tier 1 PCI limit (not a number on this page)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,667 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "merit_requirements": "Good CCA and/or community service involvement",
+      "eligibility": "With demonstrated financial needs (gross monthly household per capita income in accordance with prevailing Higher Education Bursary Tier 1 guidelines)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-big-fish-endowed-study-award",
+    "name": "Big Fish Endowed Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/big-fish-endowed-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per year (towards annual subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrated evidence of family financial hardships (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-james-lim-and-may-ling-endowed-study-award",
+    "name": "James Lim and May Ling Endowed Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/james-lim-and-may-ling-endowed-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "International Student (Malaysian citizen)"
+    ],
+    "programmes": [
+      "Economics"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "open to Singapore or Malaysian citizens; the form needs a nationality field to match Malaysians",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens or Malaysian Citizens",
+      "programmes": "Full-time undergraduates enrolled in School of Economics",
+      "enrolment_status": "Full-time undergraduates enrolled in School of Economics",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "with gross monthly household per capita income in accordance with the prevailing guidelines to qualify for government bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-jumabhoy-study-award",
+    "name": "Jumabhoy Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/jumabhoy-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellence in student life and community involvement"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "merit_requirements": "Should demonstrate excellence in areas of student life and community involvement",
+      "eligibility": "With demonstrable financial needs (with gross monthly household per capita income in accordance with prevailing limit to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-keeve-tan-endowed-study-award",
+    "name": "Keeve Tan Endowed Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/keeve-tan-endowed-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrable financial needs (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-kwa-geok-choo-bursary",
+    "name": "Kwa Geok Choo Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/kwa-geok-choo-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time undergraduates from the Yong Pung How School of Law",
+      "enrolment_status": "Full-time undergraduates from the Yong Pung How School of Law",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrated evidence of family financial hardships (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lew-foundation-study-award",
+    "name": "Lew Foundation Study Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lew-foundation-study-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = prevailing Higher Education Community Bursary Tier 1 PCI limit (not a number on this page)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per year (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to four years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time first year undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time first year undergraduates enrolled in any degree programme",
+      "study_year": "Full-time first year undergraduates enrolled in any degree programme",
+      "eligibility": "Demonstrated financial needs with gross monthly household per capita income in accordance with prevailing Higher Education Community Bursary Tier 1 guidelines",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lim-siah-mong-endowed-bursary",
+    "name": "Lim Siah Mong Endowed Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lim-siah-mong-endowed-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good character and conduct"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing university bursary PCI guideline (not a number on this page)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Full-time Singaporean undergraduates in any degree programme",
+      "programmes": "Full-time Singaporean undergraduates in any degree programme",
+      "enrolment_status": "Full-time Singaporean undergraduates in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "merit_requirements": "Must be of good character and conduct",
+      "eligibility": "with gross monthly household per capita income in accordance with prevailing guidelines to qualify for university bursaries",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-michael-livingston-bursary",
+    "name": "Michael Livingston Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/michael-livingston-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "With demonstrated evidence of financial neediness (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-smu-warriors-bursary",
+    "name": "SMU Warriors Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/smu-warriors-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "completed National Service with good performance (NS Certification of Service)"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": [
+      "NS Certification of Service"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "requires completed National Service: the schema has no NS field, so this is a hard criterion stored only in merit_requirements",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "merit_requirements": "Completed National Service with good performance  (to be substantiated with NS Certification of Service)",
+      "eligibility": "With demonstrated financial needs (gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University",
+      "required_documents": "Completed National Service with good performance  (to be substantiated with NS Certification of Service)"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9,
+      "required_documents": 0.8
+    }
+  },
+  {
+    "id": "smu-tan-boon-teik-bursary",
+    "name": "Tan Boon Teik Bursary",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/tan-boon-teik-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "preference for performing arts involvement, especially classical music"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$10,666 (towards subsidised tuition fee)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality",
+      "programmes": "Full-time undergraduates from the Yong Pung How School of Law",
+      "enrolment_status": "Full-time undergraduates from the Yong Pung How School of Law",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "merit_requirements": "Preference for students with demonstrated performing arts involvement, especially in the area of classical music.",
+      "eligibility": "Demonstrated evidence of financial need (with gross monthly household per capita income in accordance with prevailing guidelines to qualify for government bursaries)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-ian-r-taylor-asia-scholarship",
+    "name": "Ian R. Taylor Asia Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/ian-r-taylor-asia-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 51750.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "up to S$51,750 a year per the SMU finder; page says total value up to S$207,000 over up to 4 years; covers subsidised tuition, study expenses and approved overseas programmes"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.4
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.40",
+      "active involvement in co-curricular and/or community service activities",
+      "interview for shortlisted applicants"
+    ],
+    "bond_years": 3.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "only citizens of listed South Asian / Emerging Asian countries; the form needs a nationality field",
+      "'up to' value",
+      "3-year bond comes from the compulsory MOE Tuition Grant, not the scholarship itself",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Total value up to $207,000 (towards subsidised tuition fees, study-related expenses and provisions for University-approved overseas student programmes). / finder: Up to $51,750",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies, subject to continued observance of the eligibility criteria",
+      "citizenship": "Singapore PRs and International Students who are citizens of South Asia (Afghanistan, India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan and Maldives) or Emerging Asia",
+      "programmes": "Full-time incoming freshmen enrolled in any degree programmes",
+      "enrolment_status": "Full-time incoming freshmen enrolled in any degree programmes",
+      "study_year": "Full-time incoming freshmen enrolled in any degree programmes",
+      "eligibility": "Good academic results (minimum cumulative GPA of 3.40)",
+      "merit_requirements": "Good academic results (minimum cumulative GPA of 3.40)",
+      "bond_years": "Recipient must take up tuition grant for subsidised tuition fees offered by Singapore’s Ministry of Education",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lee-kong-chian-scholars-programme",
+    "name": "Lee Kong Chian Scholars' Programme",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lee-kong-chian-scholars-programme",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "waiver of subsidised tuition for up to 4 years, S$16,000 Global Opportunities grant, S$5,000 annual living allowance, S$1,800 computer allowance (finder lists $22,150-$38,750)"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "leadership and communication skills",
+      "substantial co-curricular and/or community service record",
+      "second major or double degree with the business school (see page)",
+      "scholarship personal essay"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": [
+      "Scholarship personal essay",
+      "Recommendation letters (optional)"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "non-Singaporeans (incl. PRs) still carry the 3-year MOE Tuition Grant work obligation",
+      "programme rules require a business second major or specific double degrees",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Waiver of annual subsidised tuition fees for regular terms (i.e. semesters 1 and 2), for up to four years. / A S$5,000 annual living allowance.",
+      "duration_years": "Waiver of annual subsidised tuition fees for regular terms (i.e. semesters 1 and 2), for up to four years.",
+      "citizenship": "Full-time SMU first year undergraduate student of any nationality",
+      "programmes": "Full-time SMU first year undergraduate student of any nationality",
+      "enrolment_status": "Full-time SMU first year undergraduate student of any nationality",
+      "study_year": "Full-time SMU first year undergraduate student of any nationality",
+      "merit_requirements": "Demonstrates leadership and communications skills",
+      "bond_years": "This scholarship is bond-free. However, non-Singaporean students (including Singapore Permanent Residents) are required to sign a Tuition Grant agreement",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University",
+      "required_documents": "Demonstrates leadership and communications skills"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "required_documents": 0.8
+    }
+  },
+  {
+    "id": "smu-smu-global-impact-scholarship-award",
+    "name": "SMU Global Impact Scholarship Award",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/smu-global-impact-scholarship-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "waiver of subsidised tuition for up to 4 years from AY2028-29, S$14,000 GLOW grant, S$5,000 annual living allowance, S$1,800 computer allowance, S$9,000 Enhanced Flexibility Grant (finder lists $32,700-$33,900)"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level, polytechnic diploma, IB, NUS High or equivalent results",
+      "strong leadership capabilities and potential",
+      "excellent co-curricular and/or community record"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "benefits stated 'starting from Academic Year 2028-29'",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Waiver of annual subsidized tuition fees for regular terms, (i.e. semesters 1 and 2), for up to 4  years, starting from Academic Year 2028-29.",
+      "duration_years": "for up to 4  years, starting from Academic Year 2028-29",
+      "citizenship": "Be Singapore Citizens",
+      "programmes": "Be applying for admission to a full-time undergraduate degree programme at SMU",
+      "enrolment_status": "Be applying for admission to a full-time undergraduate degree programme at SMU",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE ‘A’ level, local Polytechnic Diploma, International Baccalaureate Diploma",
+      "bond_years": "This scholarship is bond-free.",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-prima-ceylon-scholarship",
+    "name": "Prima Ceylon Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/prima-ceylon-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 30000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student (Sri Lankan national)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "high standards of personal conduct",
+      "active community service and CCA"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "Sri Lankan nationals only (PR or international); the form needs a nationality field",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$30,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for up to 4 years of study, subject to the recipient’s continued observance of the eligibility criteria",
+      "citizenship": "Singapore Permanent Residents and International Students (Sri Lankan nationals)",
+      "programmes": "Full-time incoming freshmen enrolled in any degree programme",
+      "enrolment_status": "Full-time incoming freshmen enrolled in any degree programme",
+      "study_year": "Full-time incoming freshmen enrolled in any degree programme",
+      "eligibility": "Good academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Good academic results (minimum cumulative GPA of 3.00)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-hiew-yoon-khong-and-lee-su-chin-scholarship",
+    "name": "Hiew Yoon Khong and Lee Su Chin Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/hiew-yoon-khong-and-lee-su-chin-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full annual subsidised tuition fee"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "International Student (Malaysian citizen)",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "current students apply annually 15 Jan-14 Feb via OASIS (from the page; year not stated)",
+      "Malaysian citizens only (incl. Malaysian SPRs); the form needs a nationality field",
+      "tenable to the final year of study",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Full annual subsidised tuition fee",
+      "citizenship": "Malaysian Citizen (including those who are Singapore Permanent Resident)",
+      "programmes": "Full-time undergraduate students from any year of study and enrolled in any degree programme, including both current students and incoming freshmen",
+      "enrolment_status": "Full-time undergraduate students from any year of study and enrolled in any degree programme, including both current students and incoming freshmen",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1, Year 2, Year 3, Year 4",
+      "eligibility": "Good academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Good academic results (minimum cumulative GPA of 3.00)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-karim-family-foundation-scholarship",
+    "name": "Karim Family Foundation Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/karim-family-foundation-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 26666.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student (Indonesian citizen or ethnicity)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good academic achievements"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "Indonesian citizens or people of Indonesian ethnicity only; the form needs nationality/ethnicity fields",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$26,666 per annum (towards subsidised tuition fee)",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies, subject to continued observance of the eligibility criteria",
+      "citizenship": "Singapore Permanent Residents and International Students (Indonesian Citizen or of Indonesian ethnicity)",
+      "programmes": "Full-time incoming freshmen enrolled in any degree programme",
+      "enrolment_status": "Full-time incoming freshmen enrolled in any degree programme",
+      "study_year": "Full-time incoming freshmen enrolled in any degree programme",
+      "merit_requirements": "Possess good academic achievements",
+      "eligibility": "not exceeding the gross monthly household per capita income in accordance with the prevailing income level for government-funded bursaries",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-tanoto-scholarship-beacon-programme",
+    "name": "Tanoto Scholarship (BEACON Programme)",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/tanoto-scholarship-beacon-programme",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 26000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student (Indonesian or Chinese citizen)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "proficient in English",
+      "active CCA and/or community service",
+      "good leadership skills and character"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "financial need is a preference, not a requirement",
+      "Indonesian or Chinese citizens only; the form needs a nationality field",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$26,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies, subject to continued observance of the eligibility criteria",
+      "citizenship": "Full-time incoming freshmen of Indonesia or Chinese Citizenship or Singapore Permanent Resident of Indonesia or Chinese Citizenship",
+      "programmes": "Full-time incoming freshmen of Indonesia or Chinese Citizenship",
+      "enrolment_status": "Full-time incoming freshmen of Indonesia or Chinese Citizenship",
+      "study_year": "Full-time incoming freshmen of Indonesia or Chinese Citizenship",
+      "eligibility": "Outstanding academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Outstanding academic results (minimum cumulative GPA of 3.00)",
+      "bond_years": "No bond is required under the terms of this Scholarship",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lillyn-teh-endeavour-scholarship-wealth-management",
+    "name": "Lillyn Teh Endeavour Scholarship (Wealth Management)",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lillyn-teh-endeavour-scholarship-wealth-management",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 25000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "S$12,500/yr tuition + S$5,000/yr living allowance + one-time S$15,000 Global Exposure Grant (total S$50,000 over 2 years)"
+    },
+    "duration_years": 2.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Business (Finance major, Wealth Management Track)"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.4
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.40",
+      "leadership and communication skills via CCA and/or community service"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "SPRs and international students may be considered at the university's discretion with a reviewed quantum",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Scholarship Value: S$25,000 per annum (total value of S$50,000 over 2 years)",
+      "duration_years": "Tenable for 2 years",
+      "citizenship": "Singapore Citizen",
+      "programmes": "Full-time undergraduate student enrolled at the Lee Kong Chian School of Business (LKCSB) majoring in Finance and enrolled in the Wealth Management Track.",
+      "enrolment_status": "Full-time undergraduate student enrolled at the Lee Kong Chian School of Business (LKCSB) majoring in Finance and enrolled in the Wealth Management Track.",
+      "study_year": "Proceeding to year 3 of study in the year of award",
+      "eligibility": "Possessed good academic results (minimum cumulative GPA of 3.40)",
+      "merit_requirements": "Possessed good academic results (minimum cumulative GPA of 3.40)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-mahendra-misra-scholarship",
+    "name": "Mahendra Misra Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/mahendra-misra-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 25000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 2.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "leadership in sports, CCA and community involvement",
+      "keen interest in spending time in India (exchange, internship or community work)",
+      "interview for shortlisted applicants"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "financial need is a preference, not a requirement",
+      "apply annually 15 Jan-14 Feb via OASIS (from the page; year not stated)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$25,000 per annum (towards subsidised tuition fees, study-related expenses and provisions for University-approved overseas student programmes).",
+      "duration_years": "Tenable for up to two (2) years of the recipient’s course of studies",
+      "citizenship": "Singapore Citizen",
+      "programmes": "Full-time undergraduates proceeding to their third year of study in the year of award",
+      "enrolment_status": "Full-time undergraduates proceeding to their third year of study in the year of award",
+      "study_year": "Full-time undergraduates proceeding to their third year of study in the year of award",
+      "eligibility": "Excellent academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Excellent academic results (minimum cumulative GPA of 3.00)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-singapore-academy-law-undergraduate-scholarship",
+    "name": "Singapore Academy of Law Undergraduate Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/singapore-academy-law-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "annual subsidised tuition fee + S$10,000 a year towards living expenses (finder lists $22,700); internship opportunity with the donor"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Bachelor of Laws"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good academic achievements and admissions test/interview performance",
+      "panel interview for shortlisted applicants"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "The Scholarship will fund the recipient’s annual subsidised tuition fee and an additional $10,000 towards living expenses per annum",
+      "duration_years": "The Scholarship is tenable for up to 4 years of the recipient’s academic studies",
+      "citizenship": "Singapore Citizen",
+      "programmes": "Offered admission to or enrolled in the four-year Bachelor of Laws programme at SMU",
+      "merit_requirements": "Possess good academic achievements and have performed well during the University’s admissions tests and interviews.",
+      "eligibility": "Demonstrated financial need (not exceeding the gross monthly household per capita income in accordance with the prevailing income level for government-funded bursaries)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "merit_requirements": 0.85,
+      "eligibility": 0.6,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-ian-r-taylor-scholarship",
+    "name": "Ian R. Taylor Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/ian-r-taylor-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 21900.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "up to S$21,900 a year per the SMU finder; page says total value up to S$87,600 over up to 4 years"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.4
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.40",
+      "active co-curricular and/or community service involvement",
+      "interview for shortlisted applicants"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "'up to' value",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Total value up to $87,600 (towards subsidised tuition fees, study-related expenses and provisions for University-approved overseas student programmes) / finder: Up to $21,900",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies, subject to continued observance of the eligibility criteria",
+      "citizenship": "Singapore Citizen",
+      "programmes": "Full-time incoming freshmen enrolled in any degree programmes",
+      "enrolment_status": "Full-time incoming freshmen enrolled in any degree programmes",
+      "study_year": "Full-time incoming freshmen enrolled in any degree programmes",
+      "eligibility": "Outstanding academic results (minimum cumulative GPA of 3.40)",
+      "merit_requirements": "Outstanding academic results (minimum cumulative GPA of 3.40)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-dato-kho-hui-meng-scholarship",
+    "name": "Dato' Kho Hui Meng Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/dato-kho-hui-meng-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 21900.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "up to S$21,900 a year per the SMU finder; page says total value up to S$87,600 over up to 4 years"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results at admission",
+      "leadership qualities and social skills",
+      "active in sports and community service",
+      "must keep CGPA 3.6+ from Year 2",
+      "interview for shortlisted applicants"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "'up to' value",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Total value up to $87,600 (towards subsidised tuition fees, study-related expenses and provisions for University-approved overseas student programmes). / finder: Up to $21,900",
+      "duration_years": "Tenable for up to 4 years of the recipient’s academic studies, subject to continued observance of the eligibility criteria",
+      "citizenship": "Any nationality with priority for Singaporeans, Malaysians and Singapore Permanent Residents",
+      "programmes": "Full-time incoming freshman enrolled in any degree programme",
+      "enrolment_status": "Full-time incoming freshman enrolled in any degree programme",
+      "study_year": "Full-time incoming freshman enrolled in any degree programme",
+      "merit_requirements": "Must maintain CGPA of 3.6 and above from Year 2 onwards",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-lillyn-teh-endeavour-scholarship",
+    "name": "Lillyn Teh Endeavour Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/lillyn-teh-endeavour-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full tuition after MOE Tuition Grant, plus study missions, internships and mentorship (finder lists $21,500)"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Computer Science",
+      "Computing & Law",
+      "Information Systems",
+      "Software Engineering",
+      "Business"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "strong academic results",
+      "leadership and communication skills with CCA and/or community service",
+      "second major in the other school (SCIS/LKCSB)"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "PRs or international students may be considered in exceptional cases with donor approval",
+      "tenure not stated on the page",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Full coverage of tuition fees (after MOE Tuition Grant subsidy)",
+      "citizenship": "Primarily open to Singapore Citizens",
+      "programmes": "Either the School of Computing and Information Systems (SCIS), or the Lee Kong Chian School of Business (LKCSB), with a second major in the other school.",
+      "enrolment_status": "Either the School of Computing and Information Systems (SCIS), or the Lee Kong Chian School of Business (LKCSB), with a second major in the other school.",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 1",
+      "merit_requirements": "Strong academic results"
+    },
+    "confidence_by_field": {
+      "amount": 0.8,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "merit_requirements": 0.85
+    }
+  },
+  {
+    "id": "smu-glencore-scholarship",
+    "name": "Glencore Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/glencore-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 20000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "Business",
+      "Accountancy",
+      "Economics",
+      "Computer Science",
+      "Computing & Law",
+      "Information Systems",
+      "Software Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "leadership skills and character",
+      "active CCA and community involvement",
+      "interview for shortlisted applicants"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "financial need is a preference, not a requirement",
+      "apply annually 15 Jan-14 Feb via OASIS (from the page; year not stated)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$20,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Students of any nationality, with preference for Singaporean/Permanent Resident",
+      "programmes": "Full-time undergraduates enrolled at the Lee Kong Chian School of Business, School of Accountancy, School of Economics, or School of Computing and Information Systems",
+      "enrolment_status": "Full-time undergraduates enrolled at the Lee Kong Chian School of Business, School of Accountancy, School of Economics, or School of Computing and Information Systems",
+      "study_year": "Proceeding to third year of study in the year of award",
+      "eligibility": "Good academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Good academic results (minimum cumulative GPA of 3.00)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.85,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-mochtar-riady-scholarship",
+    "name": "Mochtar Riady Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/mochtar-riady-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 20000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "leadership skills and character",
+      "active community service"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "financial need is a preference, not a requirement",
+      "apply annually 15 Jan-14 Feb via OASIS (from the page; year not stated)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$20,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Any nationality (Priority will be given to undergraduates from China and Indonesia)",
+      "programmes": "Full-time undergraduates in any programme of study",
+      "enrolment_status": "Full-time undergraduates in any programme of study",
+      "study_year": "SMU Financial Aid Finder, Year of Study column: Year 2, Year 3, Year 4",
+      "eligibility": "Good academic achievements (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Good academic achievements (minimum cumulative GPA of 3.00)",
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.7,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "smu-geok-eng-scholarship",
+    "name": "GEOK-ENG Scholarship",
+    "institution": "SMU",
+    "institutions": null,
+    "provider": null,
+    "type": "scholarship",
+    "source_url": "https://admissions.smu.edu.sg/financial-aid/geok-eng-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 18000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "minimum cumulative GPA of 3.00",
+      "active in CCA and community involvement"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "may be held with a government bursary (HECB/HEB) if eligible; no other award of a similar nature without SMU's prior written approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
+      "apply annually 15 Jan-14 Feb via OASIS (from the page; year not stated)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "$18,000 per annum (towards subsidised tuition fees)",
+      "duration_years": "Tenable for one year of study",
+      "citizenship": "Singapore Citizen",
+      "programmes": "Full-time undergraduates enrolled in any degree programme",
+      "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
+      "study_year": "Proceeding to second, third or final year of study in the year of award",
+      "eligibility": "Possess good academic results (minimum cumulative GPA of 3.00)",
+      "merit_requirements": "Possess good academic results (minimum cumulative GPA of 3.00)",
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.95,
+      "duration_years": 0.9,
+      "citizenship": 0.9,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9,
+      "eligibility": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  }
+]

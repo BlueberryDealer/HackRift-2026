@@ -289,5 +289,912 @@
       "required_documents": 0.85,
       "provider": 0.85
     }
+  },
+  {
+    "id": "nus-nus-global-merit-scholarship",
+    "name": "NUS Global Merit Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-global-merit-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$5,550-S$7,350 annual accommodation allowance + S$2,000 computer allowance + SEP/NOC allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 4.0+ each semester (Law: top 35%)"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": [
+      "Co-curricular activities record",
+      "Referee Recommendation Form (from JC/Polytechnic/High School Principal or Tutor)"
+    ],
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "programme exclusion: excludes Dentistry, Medicine and Music",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant)S$6,000 annual living allowanceS$2,000 one-time computer allowance upon enrolment",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE A Level, local Polytechnic Diploma, International Baccalaureate Diploma, NUS High School Diploma or equivalent qualifications",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "required_documents": "Upload supporting documents such as co-curricular activities record at the Applicant Portal. Submit one Referee Recommendation Form online",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "required_documents": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-nus-merit-scholarship",
+    "name": "NUS Merit Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-merit-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$2,000 computer allowance + guaranteed SEP placement"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester (Dentistry/Law/Medicine: top 80%)"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": [
+      "Co-curricular activities record",
+      "Referee Recommendation Form (from JC/Polytechnic/High School Principal or Tutor)"
+    ],
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant subsidy)S$6,000 annual living allowanceS$2,000 one-time computer allowance upon enrolment",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships are available for Dentistry, Medicine and Music",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships are available for Dentistry, Medicine and Music",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships are available for Dentistry, Medicine and Music",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE A Level, local Polytechnic Diploma, International Baccalaureate Diploma, NUS High School Diploma or equivalent qualifications",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "required_documents": "Upload supporting documents such as co-curricular activities record at the Applicant Portal. Submit one Referee Recommendation Form online",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "required_documents": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-nus-undergraduate-scholarship",
+    "name": "NUS Undergraduate Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + guaranteed SEP placement; no living allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester (Dentistry/Law/Medicine: top 80%)"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": [
+      "Co-curricular activities record",
+      "Referee Recommendation Form (from JC/Polytechnic/High School Principal or Tutor)"
+    ],
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant subsidy)Guaranteed Student Exchange Programme (SEP) placement",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS. Transfer applicants from local or overseas universities are not eligible",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS. Transfer applicants from local or overseas universities are not eligible",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS. Transfer applicants from local or overseas universities are not eligible",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE A Level, local Polytechnic Diploma, International Baccalaureate Diploma, NUS High School Diploma or equivalent qualifications",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "required_documents": "Upload supporting documents such as co-curricular activities record at the Applicant Portal. Submit one Referee Recommendation Form online",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "required_documents": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-nus-ai-talent-scholarship",
+    "name": "NUS AI Talent Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-ai-talent-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$5,550-S$7,350 annual accommodation allowance + S$2,000 computer allowance + SEP/NOC allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Artificial Intelligence",
+      "Computer Science",
+      "Business Artificial Intelligence Systems",
+      "Robotics and Machine Intelligence",
+      "Geospatial Intelligence"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "bond, renewal GPA and stacking terms were not in the captured text; check the page's Terms and Conditions",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant)S$6,000 annual living allowanceS$2,000 one-time computer allowance upon enrolment",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "full-time undergraduate degree programme in Artificial Intelligence, Computer Science, Business Artificial Intelligence Systems, Robotics and Machine Intelligence, or Geospatial Intelligence",
+      "enrolment_status": "full-time undergraduate degree programme in Artificial Intelligence, Computer Science, Business Artificial Intelligence Systems, Robotics and Machine Intelligence, or Geospatial Intelligence",
+      "study_year": "freshmen scholarship: full-time undergraduate degree programme in Artificial Intelligence, Computer Science, Business Artificial Intelligence Systems, Robotics and Machine Intelligence, or Geospatial Intelligence",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE A Level, local Polytechnic Diploma, International Baccalaureate Diploma, NUS High School Diploma or equivalent qualifications",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-stephen-riady-young-entrepreneur-scholarship",
+    "name": "Stephen Riady Young Entrepreneur Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/stephen-riady-young-entrepreneur-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$2,000 computer allowance + guaranteed SEP and NOC placement + eligibility for up to S$50,000 venture seed funding"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester (Law: top 80%)"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "programme exclusion: excludes Dentistry, Medicine and Music",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant subsidy)S$6,000 annual living allowanceS$2,000 one-time computer allowance upon enrolment",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS, excluding Dentistry, Medicine and Music",
+      "merit_requirements": "Possess outstanding Singapore-Cambridge GCE A Level, local Polytechnic Diploma, International Baccalaureate Diploma, NUS High School Diploma or equivalent qualifications",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-temasek-foundation-union-scholarship",
+    "name": "Temasek Foundation - Union Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/temasek-foundation---union-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": 5000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "S$5,000 a year to the student plus S$2,000 a year to a nominated family member/guardian"
+    },
+    "duration_years": 4.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / polytechnic / IB / NUS High results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester (Dentistry/Law/Medicine: top 80%)",
+      "must also submit an NUS Financial Aid application"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": [
+      "Co-curricular activities record",
+      "Referee Recommendation Form",
+      "NUS financial aid application with supporting documents"
+    ],
+    "review_status": "needs_review",
+    "warnings": [
+      "requires an NUS Financial Aid application, so it is likely need-based, but the page states no income cap",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "S$5,000 per year to the scholarship recipient S$2,000 per year to a family member/guardian nominated by the scholarship recipient",
+      "duration_years": "is tenable for four years",
+      "citizenship": "Eligibility Criteria Singapore Citizens",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS Matriculating in the year of application",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS Matriculating in the year of application",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS Matriculating in the year of application",
+      "merit_requirements": "Only applicants who submitted complete applications for NUS Scholarships and NUS Financial Aid will be considered for the Scholarship.",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "required_documents": "Applicants are required to submit a financial aid application and upload all relevant supporting documents via the Applicant Portal within two weeks of the online application.",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "duration_years": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "required_documents": 0.85,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-asean-undergraduate-scholarship",
+    "name": "ASEAN Undergraduate Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/asean-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "100% of subsidised tuition (after MOE Tuition Grant) + S$5,800 annual living allowance + S$3,000 annual accommodation allowance + S$1,750 computer allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student (ASEAN citizen)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding high school results",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester"
+    ],
+    "bond_years": 3.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "AY2027 window not confirmed on this page; the SC freshmen page gives 1 Feb-19 Mar 2027 for NUS scholarships",
+      "ASEAN citizens (non-Singaporean) only; the form needs a nationality field",
+      "3-year bond comes from the compulsory MOE Tuition Grant; Dentistry/Medicine carry 5/6-year MOH bonds",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "100% coverage of subsidised undergraduate tuition fees (after MOE Tuition Grant - scholarship recipients must take up the MOE Tuition Grant) S$5,800 annual living allowance",
+      "citizenship": "Citizens of an ASEAN* member country, excluding Singapore",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS",
+      "merit_requirements": "Possess outstanding high school results",
+      "bond_years": "students are required to take up the MOE Tuition Grant ... bonded under the terms of the Tuition Grant – to work for a Singapore-registered company for three years",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award or allowance, without prior approval"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "nus-science-technology-undergraduate-scholarship",
+    "name": "Science & Technology Undergraduate Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/science-technology-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "100% of subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + accommodation allowance + S$1,750 computer allowance + S$200 settling-in + travel allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student (Asian citizen)"
+    ],
+    "programmes": [
+      "Computing",
+      "Engineering (excluding Infrastructure and Project Management)",
+      "Science (excluding Environmental Studies and Pharmacy)"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding high school results",
+      "strong leadership qualities",
+      "excellent CCA record"
+    ],
+    "bond_years": 6.0,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "AY2027 window not confirmed on this page; the SC freshmen page gives 1 Feb-19 Mar 2027 for NUS scholarships",
+      "citizens of Asian countries (non-Singaporean) only; the form needs a nationality field",
+      "6-year bond",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "100% coverage of subsidised undergraduate tuition fees (after MOE Tuition Grant - scholarship recipients must take up the MOE Tuition Grant) S$6,000 annual living allowance",
+      "citizenship": "Citizens of an Asian country or region, excluding Singapore",
+      "programmes": "full-time undergraduate degree programme in Computing, Engineering (excluding Infrastructure and Project Management) or Science (excluding Environmental Studies and Pharmacy) at NUS",
+      "enrolment_status": "full-time undergraduate degree programme in Computing, Engineering (excluding Infrastructure and Project Management) or Science (excluding Environmental Studies and Pharmacy) at NUS",
+      "study_year": "freshmen scholarship: full-time undergraduate degree programme in Computing, Engineering (excluding Infrastructure and Project Management) or Science (excluding Environmental Studies and Pharmacy) at NUS",
+      "merit_requirements": "Possess outstanding high school results",
+      "bond_years": "Scholarship recipients are required to serve a six-year bond with a Singapore-registered company immediately after gradu[ation]"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9
+    }
+  },
+  {
+    "id": "nus-nus-international-undergraduate-scholarship",
+    "name": "NUS International Undergraduate Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/nus-international-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "100% of subsidised tuition (after MOE Tuition Grant) + S$5,800 annual living allowance + S$5,000 annual accommodation allowance + S$1,750 computer allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Permanent Resident",
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding high school results",
+      "strong leadership qualities",
+      "outstanding CCA record",
+      "keep GPA 3.5+ each semester (Dentistry/Law/Medicine: top 80%)"
+    ],
+    "bond_years": 3.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "AY2027 window not confirmed on this page; the SC freshmen page gives 1 Feb-19 Mar 2027 for NUS scholarships",
+      "3-year bond comes from the compulsory MOE Tuition Grant; Dentistry/Medicine carry 5/6-year MOH bonds",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "100% coverage of subsidised undergraduate tuition fees (after MOE Tuition Grant - scholarship recipients must take up the MOE Tuition Grant) S$5,800 annual living allowance",
+      "citizenship": "Citizens of all countries, except Singapore",
+      "programmes": "Applying for admission to a full-time undergraduate degree programme at NUS",
+      "enrolment_status": "Applying for admission to a full-time undergraduate degree programme at NUS",
+      "study_year": "freshmen scholarship: Applying for admission to a full-time undergraduate degree programme at NUS",
+      "merit_requirements": "Possess outstanding high school results",
+      "bond_years": "Singapore Permanent Residents and international students who take up the MOE Tuition Grant will be bonded under the terms of the Tuition Grant - to work for a Singapore-registered company for three years",
+      "stacking": "Scholarship holders may not concurrently hold any other scholarship, fellowship, bursary, grant, award or allowance, without prior approval"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "nus-residential-programme-bursaries",
+    "name": "Residential Programme Bursaries",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "bursary",
+    "source_url": "https://www.nus.edu.sg/oam/financial-aid/schemes-for-hostel-fees/residential-programme-bursaries",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 650.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "at least S$650 a year, set by assessed financial need; offsets accommodation fees"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "must live in a qualifying Residential College, Hall, House or Residence and take part in its programme"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "need-based: assessed financial need via NUS Financial Aid application; no income cap stated",
+      "hostel-only: needs a housing field in the form (on-campus residence)",
+      "'at least' amount; actual quantum depends on assessed need",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "The bursary quantum is at least S$650.",
+      "duration_years": "The award is tenable for one year and a fresh application is required each academic year.",
+      "citizenship": "Financially needy Singapore Citizen full-time undergraduate students residing in one of the Residential Colleges1 or one of the Halls2/ Houses3/ Residences4.",
+      "programmes": "Financially needy Singapore Citizen full-time undergraduate students residing in one of the Residential Colleges",
+      "enrolment_status": "Financially needy Singapore Citizen full-time undergraduate students residing in one of the Residential Colleges",
+      "merit_requirements": "residing in one of the Residential Colleges1 or one of the Halls2/ Houses3/ Residences4",
+      "stacking": "The recipient must not concurrently hold any other bursary, scholarship, grant or free aid without approval from the University"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "duration_years": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "merit_requirements": 0.85,
+      "stacking": 0.9
+    }
+  },
+  {
+    "id": "nus-nus-sports-scholarship",
+    "name": "NUS Sports Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-sports-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$5,550 annual accommodation allowance if on campus + guaranteed SEP placement"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good CCA record, particularly in sports",
+      "good A-level / polytechnic / IB / NUS High results",
+      "strong leadership potential",
+      "keep GPA 3.5+ and contribute to NUS sports"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "programme exclusion: excludes Music",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant subsidy)S$6,000 annual living allowanceS$5,550 annual accommodation allowance if the scholarship holder is staying on campus",
+      "citizenship": "Be Singapore Citizens.",
+      "programmes": "Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law.",
+      "enrolment_status": "Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law.",
+      "study_year": "freshmen scholarship: Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law.",
+      "merit_requirements": "Possess good co-curricular activities records, particularly in sports.",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Recipients of the scholarship may not concurrently hold any other scholarship, fellowship, bursary, grant, award or allowance without prior approval",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-nus-performing-visual-arts-scholarship",
+    "name": "NUS Performing & Visual Arts Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "National University of Singapore",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/nus-performing-visual-arts-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "AY2027/2028",
+    "application_open": "2027-02-01",
+    "application_deadline": "2027-03-19",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$6,000 annual living allowance + S$5,550 annual accommodation allowance if on campus + guaranteed SEP placement"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "good CCA record, particularly in performing and/or visual arts",
+      "good A-level / polytechnic / IB / NUS High results",
+      "strong leadership potential",
+      "keep GPA 3.5+ and contribute to NUS arts"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "programme exclusion: excludes Music",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant subsidy)S$6,000 annual living allowanceS$5,550 annual accommodation allowance if scholar is staying on campus",
+      "citizenship": "Be a Singapore Citizen",
+      "programmes": "Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law",
+      "enrolment_status": "Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law",
+      "study_year": "freshmen scholarship: Be applying for admission to a full-time undergraduate degree programme at NUS. Limited scholarships may be available for Dentistry, Medicine and Law",
+      "merit_requirements": "Possess good co-curricular activities records, particularly in performing and/or visual arts",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Recipients of the scholarship may not concurrently hold any other scholarship, fellowship, bursary, grant, award or allowance without prior approval",
+      "application_deadline": "Application for NUS Scholarships for AY2027 commences from 1 February to 19 March 2027. (Scholarships for Freshmen (Singapore Citizens) page)"
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "application_deadline": 0.85
+    }
   }
 ]

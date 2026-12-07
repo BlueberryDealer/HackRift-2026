@@ -151,61 +151,81 @@ class FieldEvidence(BaseModel):
     confidence: float = Field(description="0-1: how directly the quote states the value")
 
 
+# The Claude API allows at most 16 nullable/union parameters in a structured-output
+# schema, so every field here is non-nullable and uses a sentinel for "not stated":
+#   str -> ""   list -> []   number -> -1   enum -> "unknown"
+# to_record() turns the sentinels back into null before building AwardRecord.
+UNKNOWN_NUM = -1.0
+
+
 class ExtractedAward(BaseModel):
     name: str
-    provider: Optional[str]
+    provider: str = Field(description='"" if not stated')
     type: AwardType
-    conditions_url: Optional[str]
-    academic_year: Optional[str]
-    application_open: Optional[str] = Field(description="ISO date, only if the page gives the year")
-    application_deadline: Optional[str] = Field(description="ISO date, only if the page gives the year")
-    application_url: Optional[str]
-    amount_value: Optional[float]
-    amount_basis: Optional[Basis]
-    amount_note: Optional[str]
-    duration_years: Optional[float]
-    citizenship: Optional[list[str]] = Field(description='e.g. ["Singapore Citizen"]; ["ANY"] only if explicitly open to all')
-    programmes: Optional[list[str]] = Field(description="exact programme names; null if not restricted or not stated")
-    study_year: Optional[list[int]]
-    enrolment_status: Optional[Literal["full-time", "part-time", "ANY"]]
-    race: Optional[list[str]] = Field(description="only when the source restricts by race")
-    eligibility_json: Optional[str] = Field(
+    conditions_url: str = Field(description='"" if not stated')
+    academic_year: str = Field(description='"" if not stated')
+    application_open: str = Field(description='ISO date, only if the page gives the year; "" otherwise')
+    application_deadline: str = Field(description='ISO date, only if the page gives the year; "" otherwise')
+    application_url: str = Field(description='"" if not stated')
+    amount_value: float = Field(description="-1 if not stated")
+    amount_basis: Literal["per_year", "one_off", "per_semester", "per_month", "tuition_based", "other", "unknown"]
+    amount_note: str = Field(description='"" if none')
+    duration_years: float = Field(description="-1 if not stated")
+    citizenship: list[str] = Field(description='e.g. ["Singapore Citizen"]; ["ANY"] only if explicitly open to all; [] if not stated')
+    programmes: list[str] = Field(description="exact programme names; [] if not restricted or not stated")
+    study_year: list[int] = Field(description="[] if not stated")
+    enrolment_status: Literal["full-time", "part-time", "ANY", "unknown"]
+    race: list[str] = Field(description="only when the source restricts by race; [] otherwise")
+    eligibility_json: str = Field(
         description='rule tree as JSON, e.g. {"all":[{"field":"pci_monthly_sgd","op":"<=","value":1000}]}. '
-                    f"Fields: {sorted(RULE_FIELDS)}. Ops: < <= > >= == in. null if no numeric or AND/OR rule.")
-    merit_requirements: Optional[list[str]]
-    bond_years: Optional[float] = Field(description="0 only if the page says bond-free / no bond")
-    stacking_allowed: Optional[bool]
-    stacking_note: Optional[str]
-    required_documents: Optional[list[str]]
+                    f"Fields: {sorted(RULE_FIELDS)}. Ops: < <= > >= == in. \"\" if no numeric or AND/OR rule.")
+    merit_requirements: list[str] = Field(description="[] if none stated")
+    bond_years: float = Field(description="0 only if the page says bond-free / no bond; -1 if not stated")
+    stacking_allowed: Literal["yes", "no", "unknown"]
+    stacking_note: str = Field(description='"" if none')
+    required_documents: list[str] = Field(description="[] if not stated")
     warnings: list[str] = Field(description="stale dates, conflicting numbers, vague criteria, info only in images/PDFs")
     evidence: list[FieldEvidence]
 
     def to_record(self, *, id: str, institution: str, source_url: str, retrieved_at: str,
                   institutions: Optional[list[str]] = None) -> AwardRecord:
+        def s(v: str) -> Optional[str]:
+            v = (v or "").strip()
+            return v or None
+
+        def n(v: float) -> Optional[float]:
+            return None if v is None or v < 0 else v
+
+        def l(v: list) -> Optional[list]:
+            return list(v) if v else None
+
         warnings = list(self.warnings)
         eligibility = None
-        if self.eligibility_json:
+        if s(self.eligibility_json):
             try:
                 eligibility = json.loads(self.eligibility_json)
             except json.JSONDecodeError:
                 warnings.append("eligibility rule tree was not valid JSON; dropped")
+        basis = None if self.amount_basis == "unknown" else self.amount_basis
         amount = None
-        if self.amount_value is not None or self.amount_basis or self.amount_note:
-            amount = Amount(value=self.amount_value, basis=self.amount_basis, note=self.amount_note)
+        if n(self.amount_value) is not None or basis or s(self.amount_note):
+            amount = Amount(value=n(self.amount_value), basis=basis, note=s(self.amount_note))
+        allowed = {"yes": True, "no": False}.get(self.stacking_allowed)
         stacking = None
-        if self.stacking_allowed is not None or self.stacking_note:
-            stacking = Stacking(allowed_with_other_awards=self.stacking_allowed, note=self.stacking_note)
+        if allowed is not None or s(self.stacking_note):
+            stacking = Stacking(allowed_with_other_awards=allowed, note=s(self.stacking_note))
         return AwardRecord(
             id=id, name=self.name, institution=institution, institutions=institutions,
-            provider=self.provider, type=self.type, source_url=source_url,
-            source_retrieved_at=retrieved_at, conditions_url=self.conditions_url,
-            academic_year=self.academic_year, application_open=self.application_open,
-            application_deadline=self.application_deadline, application_url=self.application_url,
-            amount=amount, duration_years=self.duration_years, citizenship=self.citizenship,
-            programmes=self.programmes, course_clusters=None, study_year=self.study_year,
-            enrolment_status=self.enrolment_status, race=self.race, eligibility=eligibility,
-            merit_requirements=self.merit_requirements, bond_years=self.bond_years,
-            stacking=stacking, required_documents=self.required_documents,
+            provider=s(self.provider), type=self.type, source_url=source_url,
+            source_retrieved_at=retrieved_at, conditions_url=s(self.conditions_url),
+            academic_year=s(self.academic_year), application_open=s(self.application_open),
+            application_deadline=s(self.application_deadline), application_url=s(self.application_url),
+            amount=amount, duration_years=n(self.duration_years), citizenship=l(self.citizenship),
+            programmes=l(self.programmes), course_clusters=None, study_year=l(self.study_year),
+            enrolment_status=None if self.enrolment_status == "unknown" else self.enrolment_status,
+            race=l(self.race), eligibility=eligibility,
+            merit_requirements=l(self.merit_requirements), bond_years=n(self.bond_years),
+            stacking=stacking, required_documents=l(self.required_documents),
             warnings=warnings,
             evidence_by_field={e.field: e.quote for e in self.evidence},
             confidence_by_field={e.field: round(max(0.0, min(1.0, e.confidence)), 2) for e in self.evidence},

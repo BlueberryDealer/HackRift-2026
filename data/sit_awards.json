@@ -2142,6 +2142,9 @@
     "study_year": null,
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": null,
     "bond_years": 0.0,
@@ -2155,7 +2158,6 @@
     ],
     "review_status": "needs_review",
     "warnings": [
-      "female students only: the schema has no gender field, so the matcher must not show this to non-female users without a manual filter",
       "application dates not on the award page; the scholarships listing still says applications commence July 2025 (stale). SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
       "verified verbatim against the live official page in a browser on 2026-12-07"
     ],
@@ -2167,7 +2169,8 @@
       "enrolment_status": "open to all Female Singaporean and Permanent Resident undergraduates who are pursuing a full-time degree programme",
       "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
       "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
-      "required_documents": "Scholarship applicants are expected to upload an endorsed Letter of Recommendation and their SIT Record of Achievement (where applicable)."
+      "required_documents": "Scholarship applicants are expected to upload an endorsed Letter of Recommendation and their SIT Record of Achievement (where applicable).",
+      "gender": "open to all Female Singaporean and Permanent Resident undergraduates who are pursuing a full-time degree programme"
     },
     "confidence_by_field": {
       "amount": 0.95,
@@ -9859,6 +9862,9 @@
     "study_year": null,
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": null,
     "bond_years": 0.0,
@@ -9869,7 +9875,6 @@
     "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
-      "Female undergraduates only; the schema has no gender field, so the matcher must check this by hand.",
       "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
       "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
       "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
@@ -9879,7 +9884,8 @@
       "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
       "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
       "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
-      "enrolment_status": "financially disadvantaged and deserving female undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+      "enrolment_status": "financially disadvantaged and deserving female undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)",
+      "gender": "financially disadvantaged and deserving female undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
     },
     "confidence_by_field": {
       "duration_years": 0.9,
@@ -14644,6 +14650,9 @@
     "study_year": null,
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": null,
     "bond_years": 0.0,
@@ -14654,7 +14663,6 @@
     "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
-      "Female undergraduates only; the schema has no gender field, so the matcher must check this by hand.",
       "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
       "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
       "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
@@ -14664,7 +14672,8 @@
       "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
       "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
       "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
-      "enrolment_status": "financially disadvantaged and deserving female undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+      "enrolment_status": "financially disadvantaged and deserving female undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)",
+      "gender": "financially disadvantaged and deserving female undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
     },
     "confidence_by_field": {
       "duration_years": 0.9,

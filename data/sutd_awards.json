@@ -1364,6 +1364,9 @@
     "study_year": null,
     "enrolment_status": null,
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Good academic standing",
@@ -6568,6 +6571,9 @@
     ],
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Have good academic standing",
@@ -6581,7 +6587,6 @@
     "warnings": [
       "Amount differs by citizenship: S$15,000 (Singapore Citizen) vs S$30,000 (International Student) per year; amount_value left unset.",
       "Priority given to those with financial need, with PCI within the latest limit set by MOE; no numeric PCI threshold stated.",
-      "Female-only restriction stated but no schema field for gender; not captured in eligibility_json.",
       "Recipient must have taken up the Tuition Grant Scheme, which may conflict with international student eligibility.",
       "Good academic standing is vague; no GPA specified.",
       "No application dates or deadline stated; apply when applying for admission to SUTD.",
@@ -6604,7 +6609,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "eligibility_json": "Full-time female students enrolled in their first year of study",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kewalram-chanrai-group-scholarship-for-women/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kewalram-chanrai-group-scholarship-for-women/",
+      "gender": "Full-time female students enrolled in their first year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -7324,6 +7330,9 @@
     ],
     "enrolment_status": null,
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Good academic standing",
@@ -7339,7 +7348,6 @@
     "review_status": "needs_review",
     "warnings": [
       "No application dates stated; eligible existing students are invited to apply via MyPortal.",
-      "Eligibility limited to female undergraduates per overview; gender is not a supported rule field so it is not in eligibility_json.",
       "Study years given as 'Freshmore or Sophomore year', mapped to years 1 and 2.",
       "'Good academic standing' is vague; no GPA threshold stated.",
       "Page may require repayment on a case-by-case basis if the recipient terminates prematurely, despite no bond.",
@@ -8019,6 +8027,9 @@
     ],
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Have outstanding academic results",
@@ -8036,7 +8047,6 @@
     "review_status": "needs_review",
     "warnings": [
       "No application dates given; eligible existing students are invited to apply via MyPortal",
-      "Female applicants only; no field for gender in the schema so not captured in eligibility_json",
       "Recipient must have taken up the Tuition Grant Scheme",
       "Merit criteria are subjective and no GPA threshold is stated",
       "Page says 'Since Academic Year 2014' but no current academic year is given",
@@ -8060,7 +8070,8 @@
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "eligibility_json": "Female Singapore Citizens",
-      "conditions_url": "Singtel – SUTD Women in Tech Scholarship"
+      "conditions_url": "Singtel – SUTD Women in Tech Scholarship",
+      "gender": "Female Singapore Citizens"
     },
     "confidence_by_field": {
       "name": 1.0,

@@ -103,6 +103,7 @@ class AwardRecord(BaseModel):
     study_year: Optional[list[int]] = None
     enrolment_status: Optional[Literal["full-time", "part-time", "ANY"]] = None
     race: Optional[list[str]] = None
+    gender: Optional[list[Literal["female", "male"]]] = None  # null = not restricted / not stated
     eligibility: Optional[Node] = None
     merit_requirements: Optional[list[str]] = None
     bond_years: Optional[float] = None
@@ -176,6 +177,7 @@ class ExtractedAward(BaseModel):
     study_year: list[int] = Field(description="[] if not stated")
     enrolment_status: Literal["full-time", "part-time", "ANY", "unknown"]
     race: list[str] = Field(description="only when the source restricts by race; [] otherwise")
+    gender: list[str] = Field(description='["female"] or ["male"] only when the source restricts by gender; [] otherwise')
     eligibility_json: str = Field(
         description='rule tree as JSON, e.g. {"all":[{"field":"pci_monthly_sgd","op":"<=","value":1000}]}. '
                     f"Fields: {sorted(RULE_FIELDS)}. Ops: < <= > >= == in. \"\" if no numeric or AND/OR rule.")
@@ -223,7 +225,9 @@ class ExtractedAward(BaseModel):
             amount=amount, duration_years=n(self.duration_years), citizenship=l(self.citizenship),
             programmes=l(self.programmes), course_clusters=None, study_year=l(self.study_year),
             enrolment_status=None if self.enrolment_status == "unknown" else self.enrolment_status,
-            race=l(self.race), eligibility=eligibility,
+            race=l(self.race),
+            gender=[g for g in {x.strip().lower() for x in self.gender} if g in ("female", "male")] or None,
+            eligibility=eligibility,
             merit_requirements=l(self.merit_requirements), bond_years=n(self.bond_years),
             stacking=stacking, required_documents=l(self.required_documents),
             warnings=warnings,

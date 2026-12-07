@@ -1,11 +1,11 @@
-# OpenDoors AI — product and data spec
+# Scholaria — product and data spec
 
 > Updated 7 Dec 2026 evening with the team's decisions: all six autonomous unis, one page with no sign-up, rules + formula ranking with no LLM, Claude Advisor and Coach, Jev-assisted extraction, SQLite. Daryl's original SIT findings (§3) are kept as the starting point.
 
 ## 1. Problem and vision
 Students miss financial aid because information is fragmented, eligibility is complex and deadlines change. How might we use AI to make scholarships, bursaries and grants easier to discover, understand and apply for? The project addresses inclusion and financial resilience.
 
-**Who it's for:** undergraduates at Singapore's autonomous universities (NUS, NTU, SMU, SUTD, SIT, SUSS), especially students from lower-income households and first-generation students. OpenDoors AI is a working name.
+**Who it's for:** undergraduates at Singapore's autonomous universities (NUS, NTU, SMU, SUTD, SIT, SUSS), especially students from lower-income households and first-generation students. Scholaria is a working name.
 
 ## 2. MVP and non-goals
 **Core (must work at freeze):**
@@ -78,6 +78,7 @@ Each award record (draft Pydantic model to live in `backend/schema.py`; `data/si
 | `study_year` | list[int]\|null | e.g. `[1]`, `[2,3,4]`; null + a warning if unclear |
 | `enrolment_status` | `full-time \| part-time \| ANY`\|null | |
 | `race` | list[str]\|null | **community bursaries only**; otherwise null |
+| `gender` | list["female"\|"male"]\|null | only when the source restricts by gender (e.g. female-only awards); null = not restricted or not stated |
 | `eligibility` | rule tree\|null | AND/OR conditions, see below |
 | `merit_requirements` | list[str]\|null | subjective criteria → always "needs info / review" |
 | `bond_years` | number\|null | 0 = explicitly bond-free |

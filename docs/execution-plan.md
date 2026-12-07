@@ -1,4 +1,4 @@
-# OpenDoors AI — execution plan (Mon 7 Dec → submit Thu 10 Dec, team of 5)
+# Scholaria — execution plan (Mon 7 Dec → submit Thu 10 Dec, team of 5)
 
 > Updated 7 Dec 2026 evening with the team's decisions. See `docs/spec.md` for the details behind each one.
 

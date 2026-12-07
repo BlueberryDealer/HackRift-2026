@@ -64,7 +64,7 @@ LEGACY_URL_IDS = {
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 CACHE = DATA / "raw" / "cache"
-AGENT = "OpenDoorsResearchPilot/0.2 (student hackathon project; contact via repo)"
+AGENT = "ScholariaResearchPilot/0.2 (student hackathon project; contact via repo)"
 MIN_DELAY_S = 3
 # Slower for hosts that have pushed back before.
 HOST_DELAY_S = {"www.singaporetech.edu.sg": 6, "singaporetech.edu.sg": 6}

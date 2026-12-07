@@ -1,4 +1,4 @@
-# OpenDoors AI <!-- TODO: confirm final name -->
+# Scholaria
 
 > Find the financial aid you actually qualify for, across every Singapore autonomous university, in one page and under two minutes.
 
@@ -126,7 +126,8 @@ data/awards.db   SQLite seed data
 Hand-written cases live in [`tests/cases/`](tests/cases/README.md). Write the expected answer **before** running the code.
 
 ```bash
-TODO: pytest
+cd frontend && npm test       # mock matcher tests (Vitest): unknowns, nationality, ranking
+TODO: pytest                  # backend rules engine, once it exists
 ```
 
 ## Working together

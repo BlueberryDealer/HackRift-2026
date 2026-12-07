@@ -22,7 +22,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE = "https://www.singaporetech.edu.sg"
-AGENT = "OpenDoorsResearchPilot/0.1 (student hackathon project)"
+AGENT = "ScholariaResearchPilot/0.1 (student hackathon project)"
 PATHS = [
     "/admissions/scholarships/bond-free-scholarships",
     "/bursaries-and-study-grants",

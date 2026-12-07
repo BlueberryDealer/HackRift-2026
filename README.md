@@ -33,7 +33,7 @@ Every result links back to the official source. Unknown is never shown as eligib
 
 ```bash
 git clone TODO-repo-url && cd TODO-repo-name
-cp .env.example .env          # add ANTHROPIC_API_KEY (and TYPESAFE_API_KEY for the extraction pipeline)
+cp .env.example .env          # add ANTHROPIC_API_KEY (and TYPESAFE_API_KEY for the Jev guardrail)
 docker compose up             # frontend http://localhost:3000, API http://localhost:8000
 ```
 
@@ -60,10 +60,10 @@ Without `BACKEND_URL` (or if the backend is down) the frontend uses its built-in
 | Variable | Required | Purpose |
 |---|---|---|
 | `ANTHROPIC_API_KEY` | Yes | Advisor, Coach, and messy-page extraction in the pipeline |
-| `TYPESAFE_API_KEY` | Pipeline only | TypeSafe AI's Jev model for typed field classification with confidence. Not needed to run the app on seed data; the pipeline falls back to Claude without it |
+| `TYPESAFE_API_KEY` | Recommended | TypeSafe AI's Jev model: guardrail on the student's notes and the AI's explanations (without it they show a disclaimer), and typed field classification in the pipeline |
 | `MODEL` | No | Defaults to `claude-sonnet-5-5` |
 | `BACKEND_URL` | No | Frontend only (`frontend/.env.local` or the shell): where the Next.js `/api/match` route forwards to |
-| `RERANK_SHORTLIST`, `RERANK_EFFORT`, `AI_ENABLED`, `GUARDRAIL` | No | Claude rerank settings, see `backend/README.md` |
+| `RERANK_PER_TAB`, `RERANK_EFFORT`, `AI_ENABLED`, `GUARDRAIL` | No | Claude rerank settings, see `backend/README.md` |
 | `DB_PATH` | No | Defaults to `data/awards.db` |
 | TODO | | Email results (if built) |
 

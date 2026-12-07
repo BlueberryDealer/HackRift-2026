@@ -216,7 +216,9 @@
       "Singapore Permanent Resident",
       "International Student"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -232,19 +234,22 @@
       "near-universal subsidy: show as context, not as a top-5 pick",
       "degree holders cannot receive TG for another degree",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "programmes still unknown: source restricts programmes without naming them ('selected')"
+      "programmes still unknown: source restricts programmes without naming them ('selected')",
+      "programme rule is 'selected' MOE-subsidised courses, which in practice covers full-time subsidised undergraduate programmes at the autonomous universities; set to ANY (confidence 0.6)"
     ],
     "evidence_by_field": {
       "citizenship": "Eligible Singapore Citizens (SC), Singapore Permanent Residents (PR) and international students (IS)",
       "amount": "The grant amount varies by citizenship status and course of study.",
       "enrolment_status": "enrolled in selected full-time diploma or undergraduate courses at the following Institutes of Higher Learning (IHL)",
-      "provider": "provided by the Singapore Government to help students manage the costs of full-time tertiary education"
+      "provider": "provided by the Singapore Government to help students manage the costs of full-time tertiary education",
+      "programmes": "enrolled in selected full-time diploma or undergraduate courses at the following Institutes of Higher Learning (IHL)"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
       "amount": 0.85,
       "enrolment_status": 0.85,
-      "provider": 0.85
+      "provider": 0.85,
+      "programmes": 0.6
     }
   },
   {

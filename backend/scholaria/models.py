@@ -93,6 +93,10 @@ class AIInfo(BaseModel):
     demoted: int = 0
     dropped_ids: int = 0  # award ids Claude returned that weren't in the shortlist (rejected)
     note: Optional[str] = None
+    # Jev guardrail on the student's notes (input) and Claude's text (output):
+    # checked = both passed Jev; off = turned off; unconfigured = no TYPESAFE_API_KEY; unavailable = Jev call failed
+    guardrail: Literal["checked", "off", "unconfigured", "unavailable"] = "off"
+    disclaimer: Optional[str] = None  # shown with the AI text whenever guardrail != "checked"
 
 
 class MoeTier(BaseModel):

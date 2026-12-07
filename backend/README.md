@@ -6,7 +6,7 @@ Rules decide eligibility. Claude only reranks and explains.
 POST /api/match?ai=true   profile JSON (frontend/lib/types.ts StudentProfile)
   1. rules engine   scholaria/rules/   every award -> likely meets / needs info / does not meet (no LLM)
   2. formula rank   every likely meets above every needs info; then amount, bond, deadline, MOE need tier
-  3. Claude step    scholaria/ai/      ONE batched call over the top 20 (RERANK_SHORTLIST):
+  3. Claude step    scholaria/ai/      ONE batched call over the top 10 of each results tab (RERANK_PER_TAB):
                     - judges soft criteria (merit, "selected programmes", preferences) against the profile
                     - reorders inside each status tier and writes a reason per pick
                     - re-reads each award's stored evidence for hard rules the code missed
@@ -38,7 +38,7 @@ pytest backend/tests                                  # no key or network needed
 | `scholaria/rules/evaluator.py` | The generic evaluator. Flat award fields become criteria through `FLAT_CRITERIA`; the `eligibility` rule tree is evaluated as data. Port of `frontend/lib/mockMatch.ts`, same results |
 | `scholaria/rules/moe.py` | MOE AY2026 bursary tiers (`data/moe_bursary_tiers.json`) |
 | `scholaria/ai/reranker.py` | Prompt, Pydantic structured output, id validation, quote check, cache, fallback |
-| `scholaria/ai/guardrail.py` | Optional Jev (TypeSafe AI) hook, off by default |
+| `scholaria/ai/guardrail.py` | Jev (TypeSafe AI) guardrail: input screening + output check, fail-open with a disclaimer |
 | `scholaria/api.py` | FastAPI routes |
 | `tests/` | Evaluator rules, parity with the TS matcher on 80 profiles, MOE tiers, mocked Claude, API |
 
@@ -59,10 +59,13 @@ Shared data files: `data/*_awards.json`, `data/programme_clusters.json`, `data/m
 |---|---|---|
 | `ANTHROPIC_API_KEY` | none | Without it the API returns the formula ranking with a note |
 | `MODEL` | `claude-sonnet-5-5` | |
-| `RERANK_SHORTLIST` | `20` | How many top awards Claude reviews |
+| `RERANK_PER_TAB` | `10` | How many top awards of each results tab (bursaries & grants, scholarships) Claude reviews in its one call. The old `RERANK_SHORTLIST` (a total) still works and is split in two. |
 | `RERANK_EFFORT` | `low` | Claude effort; `medium` is slower and more thorough |
 | `AI_ENABLED` | `1` | `0` turns the Claude step off |
-| `GUARDRAIL` | `off` | `jev` screens the student's notes and checks Claude's text (needs `TYPESAFE_API_KEY` and `TYPESAFE_API_URL`, the decisions endpoint from your TypeSafe dashboard) |
+| `TYPESAFE_API_KEY` | none | Turns on the Jev guardrail: screens the student's notes before Claude, checks Claude's text before the student. Without it the AI text carries a disclaimer |
+| `GUARDRAIL` | `auto` | `auto` = Jev on when the key is set; `off` = never |
+| `TYPESAFE_BASE_URL` | `https://api.typesafe.ai` | Calls `POST {base}/v1/systemone` (TypeSafe quickstart) |
+| `TYPESAFE_DEFAULT_MODEL` | `jev-latest` | |
 | `CORS_ORIGINS` | `http://localhost:3000` | Only needed if the browser calls the API directly |
 
 Claude calls use server-side refusal fallback (`fallbacks: "default"`); if the model declines or the

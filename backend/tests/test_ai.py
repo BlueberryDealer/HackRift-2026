@@ -142,3 +142,36 @@ def test_guardrail_hook():
     assert "ignore previous" not in seen["u"]
     assert not info.used and "safety check" in info.note
     assert all(r.ai is None for r in results)
+
+
+def test_shortlist_takes_the_top_of_each_tab():
+    # 3 bursaries rank above 2 scholarships and a grant; with 2 per tab, both tabs still get reviewed
+    awards = [
+        award(id="sit-b1", type="bursary", amount={"value": 9000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-b2", type="bursary", amount={"value": 8000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-g1", type="grant", amount={"value": 7000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-s1", type="scholarship", amount={"value": 2000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-s2", type="scholarship", amount={"value": 1000, "currency": "SGD", "basis": "per_year", "note": None}),
+    ]
+    by_id = {a["id"]: a for a in awards}
+    res = match(student(), awards)
+    assert [r.award_id for r in res["results"]] == ["sit-b1", "sit-b2", "sit-g1", "sit-s1", "sit-s2"]
+    assert reranker.shortlist_ids(res["results"], by_id, 2) == ["sit-b1", "sit-b2", "sit-s1", "sit-s2"]
+    seen = {}
+
+    def call(system, user):
+        seen["user"] = user
+        return RerankOutput(ranking=[pick("sit-s2"), pick("sit-b2")])
+
+    old = config.RERANK_PER_TAB
+    config.RERANK_PER_TAB = 2
+    try:
+        results, info = reranker.rerank(student(), res["pci_monthly_sgd"], res["results"], by_id, call=call, guardrail=NoGuardrail())
+    finally:
+        config.RERANK_PER_TAB = old
+    assert info.shortlist_size == 4 and '"sit-g1"' not in seen["user"] and '"sit-s1"' in seen["user"]
+    ids = [r.award_id for r in results]
+    # within each tab, Claude's order wins; the grant (not shortlisted) stays below the shortlisted bursaries
+    tabs = {t: [i for i in ids if reranker.tab_of(by_id[i]) == t] for t in ("bursaries_grants", "scholarships")}
+    assert tabs["scholarships"] == ["sit-s2", "sit-s1"]
+    assert tabs["bursaries_grants"] == ["sit-b2", "sit-b1", "sit-g1"]

@@ -4881,7 +4881,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4900,7 +4902,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "programmes still unknown: source restricts programmes without naming them ('specific programme')"
+      "programmes still unknown: source restricts programmes without naming them ('specific programme')",
+      "programme rule is 'MOE-subsidised programmes', which covers SUTD's full-time undergraduate degrees; set to ANY (confidence 0.6)"
     ],
     "evidence_by_field": {
       "name": "There are two government bursary schemes available:",
@@ -4915,7 +4918,8 @@
       "enrolment_status": "All full-time undergraduate students who are Singapore Citizens",
       "eligibility_json": "Gross Monthly Household Per Capita Income (PCI)* | S$2,251 to S$3,000",
       "stacking_allowed": "Students must not concurrently hold other scholarship, study award/grant or bursary in the same year of award as the Higher Education Bursary.",
-      "stacking_note": "Students must not concurrently hold the Higher Education Community Bursary and the Higher Education Bursary."
+      "stacking_note": "Students must not concurrently hold the Higher Education Community Bursary and the Higher Education Bursary.",
+      "programmes": "Programme eligibility is only described as 'MOE-subsidised programmes'"
     },
     "confidence_by_field": {
       "name": 0.7,
@@ -4931,7 +4935,8 @@
       "eligibility_json": 0.7,
       "stacking_allowed": 0.8,
       "stacking_note": 0.9,
-      "stacking": 0.4
+      "stacking": 0.4,
+      "programmes": 0.6
     }
   },
   {

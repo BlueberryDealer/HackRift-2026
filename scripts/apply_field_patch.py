@@ -9,7 +9,8 @@ Merge-safe:
   For amount, "null" means no amount object or amount.value is null; a
   tuition-based amount is never touched.
 - An entry with "expect" is a targeted correction: it replaces the value only
-  if the record still holds exactly the "expect" value.
+  if the record still holds exactly the "expect" value. "remove_warnings"
+  drops warnings that the correction makes out of date.
 - "unknown" entries only add a warning saying why the field is still null.
 - Every changed record is validated with AwardRecord before anything is written.
 - Running it twice changes nothing the second time.
@@ -18,6 +19,8 @@ Usage:
     python scripts/apply_field_patch.py data/patches/field_fixes_2026-12-07.json [--dry-run]
     python scripts/apply_field_patch.py data/patches/sit_amounts_2026-12-07.json [--dry-run]
     python scripts/apply_field_patch.py data/patches/forward_sitizen_rules_2026-12-07.json [--dry-run]
+    python scripts/apply_field_patch.py data/patches/sit_citizenship_default_2026-12-07.json [--dry-run]
+    python scripts/apply_field_patch.py data/patches/national_programmes_2026-12-07.json [--dry-run]
     python scripts/extract_awards.py --load data/*_awards.json
 """
 from __future__ import annotations
@@ -96,8 +99,10 @@ def main() -> None:
             r[field] = p["value"]
             r.setdefault("evidence_by_field", {})[field] = p["evidence"]
             r.setdefault("confidence_by_field", {})[field] = p["confidence"]
+            drop = set(p.get("remove_warnings", []))
+            r["warnings"] = [w for w in r.get("warnings", []) if w not in drop]
             for w in p.get("warnings", []):
-                if w not in r.setdefault("warnings", []):
+                if w not in r["warnings"]:
                     r["warnings"].append(w)
             changed.add(r["id"])
             stats[f"{field}: {status}"] += 1

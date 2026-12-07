@@ -9,6 +9,15 @@ export type University = (typeof UNIVERSITIES)[number];
 export type Institution = University | "ANY";
 
 export type AwardType = "scholarship" | "bursary" | "grant";
+
+/** The results page shows two tabs, each with its own top 5. Grants sit with bursaries.
+ *  Mirrored in backend/scholaria/ai/reranker.py (tab_of), which shortlists each tab for the AI. */
+export const RESULT_TABS = [
+  { key: "bursaries_grants", label: "Bursaries & grants" },
+  { key: "scholarships", label: "Scholarships" },
+] as const;
+export type ResultTab = (typeof RESULT_TABS)[number]["key"];
+export const tabOf = (type: AwardType): ResultTab => (type === "scholarship" ? "scholarships" : "bursaries_grants");
 export type Basis = "per_year" | "one_off" | "per_semester" | "per_month" | "tuition_based" | "other";
 export type Op = "<" | "<=" | ">" | ">=" | "==" | "in";
 
@@ -136,6 +145,9 @@ export interface AIInfo {
   demoted?: number;
   dropped_ids?: number;
   note?: string | null;
+  /** Jev guardrail: checked = the student's notes and Claude's text passed Jev; otherwise show `disclaimer`. */
+  guardrail?: "checked" | "off" | "unconfigured" | "unavailable";
+  disclaimer?: string | null;
 }
 
 export interface MatchResponse {

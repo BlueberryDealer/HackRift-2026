@@ -1,0 +1,3861 @@
+{
+  "generated": "2026-12-07",
+  "rule": "Mowli (7 Dec): SIT awards whose citizenship was 'assumed unrestricted' default to SC/PR instead of ANY. Applies only where the record still holds ['ANY'] with the assumed-unrestricted warning.",
+  "counts": {
+    "scholarship": 64,
+    "grant": 10,
+    "bursary": 101
+  },
+  "patches": [
+    {
+      "id": "ocbc-sit-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-emergency-funds-and-grants",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-abbvie-talent-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-abeo-consulting-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-applied-materials-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bestim-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bo-rui-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-boc-aviation-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-br-metals-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-cdl-millennium-copthorne-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-choo-lim-allied-health-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-choo-lim-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-cla-global-ts-public-accounting-corporation-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-dr-tsoi-wing-foo-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-engro-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-foo-kon-tan-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-gong-hao-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-henry-hl-kwee-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ho-bee-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-igg-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-interactive-media-and-game-development-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-irene-tan-liang-kheng-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-isparkle-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kampung-spirit-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kilowatts-engineering-and-construction-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ksf-beverage-singapore-scholarship-fund",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kwek-leng-beng-hospitality-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lim-doa-hin-allied-health-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lim-doa-hin-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-madam-peggy-shaw-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mei-kun-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mr-mrs-ko-seng-gie-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mr-and-mrs-david-poon-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-obayashi-singapore-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-oue-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-play-lam-family-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-peter-lim-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-phua-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-prima-group-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-real-time-interactive-simulation-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-rotary-club-tanglin-alvin-goh-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-rotary-club-tanglin-tong-kok-chiang-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-rsm-singapore-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sang-nila-utama-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-scatech-philanthropy-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-seagift-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-select-group-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-shu-yuqiang-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-shu-yuran-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sing-lun-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-singapore-chemical-industry-council-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sodexo-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tan-sri-dr-tan-chin-tuan-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-td-family-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-g-muthukumarasamy-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-nithiah-nandan-arumugam-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-sunburst-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-temasek-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ngee-ann-kongsi-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tucss-engineering-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-woh-hup-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-women-aviation-singapore-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-yap-kim-huay-kidzmonte-child-development-centre-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-yusof-ishak-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-yvon-bock-scholarship",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-acclaim-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-acepak-technology-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-am-family-capital-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ampxsit-tech-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ascentis-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-asiah-abdullah-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-association-process-industry-aspri-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-aster-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-atek-engineering-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bellinger-aviation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bestim-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bijjala-family-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bindu-and-narinder-singh-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-boc-aviation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-boeing-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bray-leino-splash-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-bridge-hope-family-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-buildo-engineering-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-captain-goh-choo-keng-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-casy-engineering-consultancy-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-cdv-holdings-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-cfam-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-chong-family-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-cl3-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-class-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-crocodile-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-culinary-arts-support-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-dassault-systemes-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-david-chee-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-dca-sit-shaping-future-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-dune-asset-management-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-emil-tan-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-emily-chan-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-epic-dialogue-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-far-east-hospitality-trust-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-geraldine-wong-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-gl-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-gratitude-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-gt-group-x-sheron-tan-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-hjh-maimunah-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-hk-hm-charity-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ibms-technology-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-innovation-service-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-johnris-system-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-julie-and-george-e-p-tan-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kenoil-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-keystone-cable-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-khoo-hock-tin-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-khoo-teck-quee-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kilowatts-engineering-and-construction-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-koh-tong-ho-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kwek-hong-png-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-kwek-leng-beng-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lee-foundation-advancement-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lek-lim-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lew-foundation-global-mobility-award",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lian-hin-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-life-planning-associates-lpa-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lighthaus-photonics-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lighthouse-club-singapore-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lillyn-teh-endeavour-study-award",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-lim-teck-cheng-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-manak-madhubala-maheshwari-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-metcore-international-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mingde-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mok-hon-yong-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mr-and-mrs-jonathan-lee-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mr-mrs-victor-khoo-sh-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-mr-mrs-victor-khoo-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-nam-lee-pressed-metal-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-neil-sunshine-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-obayashi-singapore-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-onemt-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ong-wee-seng-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-pascal-industries-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-phua-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-pung-gek-tiang-memorial-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ramnarayan-family-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-richport-technology-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-roger-chia-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-rotary-engineering-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-royal-insignia-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sampan-aspire-sit-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sanjeev-namath-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sarida-binte-sannie-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-seagift-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-severin-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-siew-wei-siew-yen-fund-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sim-family-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-singapore-concrete-institute-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sit-hss-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sit-unlv-alumni-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-snma-overseas-immersion-programme-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-soh-tian-kiew-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sp-chemicals-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-sp-manufacturing-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-stewardship-alignment-journey-saj-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tai-tak-ho-cheow-hin-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tan-joo-kee-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tan-ooi-khoo-family-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tanya-sunshine-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tax-academy-singapore-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-the-hegen-foundation-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-hummingbird-health-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-niigata-fund-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-tokyo-electron-singapore-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-wee-soh-joon-joon-yeo-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-wesmech-engineering-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-ydr-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    },
+    {
+      "id": "sit-yvon-bock-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "assumed_sc_pr",
+      "expect": [
+        "ANY"
+      ],
+      "value": [
+        "Singapore Citizen",
+        "Singapore Permanent Resident"
+      ],
+      "confidence": 0.6,
+      "evidence": "No citizenship rule on the award page, SIT shared terms page or SIT FAS brochures. SIT norm: 109 of 120 donor bursaries listed in SIT FAS brochures (2023/2022/AY2020) are SC or SC/SPR only [source: https://singaporetech.edu.sg/media/fas]",
+      "warnings": [
+        "assumed SC/PR: SIT norm per FAS brochures"
+      ],
+      "remove_warnings": [
+        "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+        "risk: most SIT donor bursaries in past brochures were SC or SC/SPR only"
+      ]
+    }
+  ]
+}

@@ -23,7 +23,7 @@ from typing import Any, Callable, Optional
 from .. import config
 from ..models import AIInfo, AIReview, MatchResult, RerankOutput, StudentProfile
 from ..rules.evaluator import TIER
-from .guardrail import Guardrail, get_guardrail
+from .guardrail import DISCLAIMERS, GuardResult, Guardrail, get_guardrail
 
 log = logging.getLogger("scholaria.ai")
 
@@ -70,7 +70,7 @@ class _LRU:
             self.data.clear()
 
 
-CACHE = _LRU(config.RERANK_CACHE_SIZE)
+CACHE = _LRU(config.RERANK_CACHE_SIZE)  # key -> (RerankOutput, output_checked_by_jev)
 
 
 # ---------- prompt building ----------
@@ -154,6 +154,24 @@ def quote_in_evidence(quote: str, a: dict) -> bool:
     if len(q) < 12:
         return False
     return any(q in _norm(str(v)) for v in (a.get("evidence_by_field") or {}).values())
+
+
+def tab_of(award: dict) -> str:
+    """Results tab of an award. Mirrors tabOf in frontend/lib/types.ts: grants sit with bursaries."""
+    return "scholarships" if award.get("type") == "scholarship" else "bursaries_grants"
+
+
+def shortlist_ids(results: list[MatchResult], awards: dict[str, dict], per_tab: int) -> list[str]:
+    """The top `per_tab` results of each tab, in results order, so both tabs' top 5 get the AI review
+    even when one type fills the overall top of the list."""
+    taken: dict[str, int] = {}
+    out: list[str] = []
+    for r in results:
+        t = tab_of(awards[r.award_id])
+        if taken.get(t, 0) < per_tab:
+            taken[t] = taken.get(t, 0) + 1
+            out.append(r.award_id)
+    return out
 
 
 def apply_ai(
@@ -256,7 +274,7 @@ def rerank(
     allow_demote: bool = True,
 ) -> tuple[list[MatchResult], AIInfo]:
     """Rerank the top of `results` with Claude. Falls back to `results` unchanged on any failure."""
-    shortlist = [r.award_id for r in results[: config.RERANK_SHORTLIST]]
+    shortlist = shortlist_ids(results, awards, config.RERANK_PER_TAB)
     if not shortlist:
         return results, AIInfo(used=False, note="nothing to rank")
     if call is None:
@@ -266,21 +284,32 @@ def rerank(
             return results, AIInfo(used=False, note="no ANTHROPIC_API_KEY set; showing the formula ranking")
         call = anthropic_call
     guard = guardrail or get_guardrail()
+    status = guard.status  # "checked" (Jev on), "off" or "unconfigured"
+
+    def track(g: GuardResult) -> GuardResult:
+        nonlocal status
+        if status == "checked" and not g.checked:
+            status = "unavailable"  # Jev is on but this call failed: shown, with a disclaimer
+        return g
 
     notes: list[str] = []
     highlights = (profile.highlights or "").strip()[:1000] or None
     if highlights:
-        g = guard.screen_input(highlights)
+        g = track(guard.screen_input(highlights))
         if not g.allowed:
             highlights = None
-            notes.append(f"your notes were not used ({g.label})")
+            notes.append(f"your notes were not used ({g.label.replace('_', ' ')})")
 
     prof = ai_profile(profile, pci, highlights)
     key = cache_key(prof, shortlist)
     by_id = {r.award_id: r for r in results}
-    out: Optional[RerankOutput] = CACHE.get(key)
-    cached = out is not None
-    if out is None:
+    hit = CACHE.get(key)
+    cached = hit is not None
+    if hit is not None:
+        out, output_checked = hit
+        if status == "checked" and not output_checked:
+            status = "unavailable"
+    else:
         user = json.dumps(
             {"today": config.TODAY, "student": prof, "shortlist": [award_brief(awards[i], by_id[i]) for i in shortlist]},
             ensure_ascii=False,
@@ -291,10 +320,13 @@ def rerank(
             log.warning("rerank failed, using formula ranking: %s", e)
             return results, AIInfo(used=False, model=config.MODEL, note=f"AI unavailable ({type(e).__name__}); showing the formula ranking")
 
-        g = guard.check_output(" \n".join(p.reason for p in out.ranking))
+        g = track(guard.check_output(output_text(out)))
         if not g.allowed:
-            return results, AIInfo(used=False, model=config.MODEL, note=f"AI explanations withheld by the safety check ({g.label})")
-        CACHE.put(key, out)
+            return results, AIInfo(
+                used=False, model=config.MODEL, guardrail="checked",
+                note=f"AI explanations withheld by the safety check ({g.label.replace('_', ' ')})",
+            )
+        CACHE.put(key, (out, g.checked))
 
     merged, demoted, dropped = apply_ai(results, shortlist, out, awards, allow_demote)
     if dropped:
@@ -307,4 +339,17 @@ def rerank(
         demoted=demoted,
         dropped_ids=dropped,
         note="; ".join(notes) or None,
+        guardrail=status,
+        disclaimer=DISCLAIMERS.get(status),
     )
+
+
+def output_text(out: RerankOutput) -> str:
+    """Everything Claude wrote that the student will read, for the output check."""
+    parts: list[str] = []
+    for p in out.ranking:
+        parts.append(p.reason)
+        if p.watch_out:
+            parts.append(p.watch_out)
+        parts += [j.reason for j in p.soft_criteria]
+    return "\n".join(parts)[:12000]

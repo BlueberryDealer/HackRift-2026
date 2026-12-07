@@ -1,0 +1,37 @@
+{
+  "generated": "2026-12-07",
+  "rule": "Mowli (7 Dec): national schemes should not show 'Programme rules aren't clear'. Fills null programmes only.",
+  "counts": {
+    "programmes": 2
+  },
+  "patches": [
+    {
+      "id": "any-moe-tuition-grant",
+      "file": "cross_uni_awards.json",
+      "field": "programmes",
+      "status": "found",
+      "value": [
+        "ANY"
+      ],
+      "confidence": 0.6,
+      "evidence": "enrolled in selected full-time diploma or undergraduate courses at the following Institutes of Higher Learning (IHL)",
+      "warnings": [
+        "programme rule is 'selected' MOE-subsidised courses, which in practice covers full-time subsidised undergraduate programmes at the autonomous universities; set to ANY (confidence 0.6)"
+      ]
+    },
+    {
+      "id": "sutd-government-bursaries",
+      "file": "sutd_awards.json",
+      "field": "programmes",
+      "status": "found",
+      "value": [
+        "ANY"
+      ],
+      "confidence": 0.6,
+      "evidence": "Programme eligibility is only described as 'MOE-subsidised programmes'",
+      "warnings": [
+        "programme rule is 'MOE-subsidised programmes', which covers SUTD's full-time undergraduate degrees; set to ANY (confidence 0.6)"
+      ]
+    }
+  ]
+}

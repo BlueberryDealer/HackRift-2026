@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AwardCard } from "@/components/AwardCard";
 import { api, profileStore } from "@/lib/api";
-import type { MatchResponse, StudentProfile } from "@/lib/types";
+import { RESULT_TABS, tabOf, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
 
 type AiState = "loading" | "done" | "off";
 
@@ -14,6 +14,7 @@ export default function ResultsPage() {
   const [error, setError] = useState<string | null>(null);
   const [aiState, setAiState] = useState<AiState>("loading");
   const [aiNote, setAiNote] = useState<string | null>(null);
+  const [tab, setTab] = useState<ResultTab>("bursaries_grants");
 
   // Two steps: the rules-only ranking shows at once, then the AI rerank (one Claude call on the
   // backend, a few seconds) replaces it with Claude's order and a reason per pick.
@@ -58,8 +59,14 @@ export default function ResultsPage() {
   if (!data || !profile) return <Shell><p className="text-muted">Checking every award against your answers…</p></Shell>;
 
   // /match returns only awards that aren't "does not meet", every likely-meets ranked first.
-  const top = data.results.slice(0, 5);
-  const moreNeedsInfo = data.results.slice(5);
+  // Each tab keeps that order (and the AI's order within a status) for its own award types.
+  const byTab = Object.fromEntries(
+    RESULT_TABS.map((t) => [t.key, data.results.filter((r) => tabOf(data.awards[r.award_id].type) === t.key)]),
+  ) as Record<ResultTab, MatchResult[]>;
+  const shown = byTab[tab];
+  const top = shown.slice(0, 5);
+  const moreNeedsInfo = shown.slice(5);
+  const tabLabel = RESULT_TABS.find((t) => t.key === tab)!.label.toLowerCase();
   const { checked, likely_meets, needs_info, does_not_meet, hidden, hidden_by_field } = data.counts;
   const skippedQuestions = Object.entries(hidden_by_field ?? {})
     .sort((x, y) => (y[1] ?? 0) - (x[1] ?? 0))
@@ -103,17 +110,46 @@ export default function ResultsPage() {
 
       <AiStatus state={aiState} data={data} note={aiNote} />
 
-      <section className="space-y-4">
-        <h2 className="font-serif text-2xl font-semibold">Your top {top.length}</h2>
-        {top.length === 0 && <p className="text-muted">No awards matched. Try filling in more details.</p>}
+      <div role="tablist" aria-label="Award type" className="flex gap-2 border-b border-line">
+        {RESULT_TABS.map((t) => {
+          const rows = byTab[t.key];
+          const likely = rows.filter((r) => r.status === "likely_meets").length;
+          const on = tab === t.key;
+          return (
+            <button
+              key={t.key}
+              id={`tab-${t.key}`}
+              role="tab"
+              type="button"
+              aria-selected={on}
+              aria-controls="tab-panel"
+              onClick={() => setTab(t.key)}
+              className={`-mb-px border-b-2 px-3 py-2 text-sm text-left ${
+                on ? "border-ink font-semibold" : "border-transparent text-muted hover:text-ink"
+              }`}
+            >
+              {t.label}
+              <span className="block text-xs font-normal text-muted">
+                {likely} likely · {rows.length - likely} need info
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
+      <section id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="space-y-4">
+        <h2 className="font-serif text-2xl font-semibold">
+          Your top {top.length} {tabLabel}
+        </h2>
+        {top.length === 0 && <p className="text-muted">No {tabLabel} matched. Try filling in more details.</p>}
         {top.map((r, i) => (
           <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} />
         ))}
       </section>
 
       {moreNeedsInfo.length > 0 && (
-        <details className="space-y-4">
-          <summary className="cursor-pointer font-semibold">More awards that might fit ({moreNeedsInfo.length})</summary>
+        <details key={tab} className="space-y-4">
+          <summary className="cursor-pointer font-semibold">More {tabLabel} that might fit ({moreNeedsInfo.length})</summary>
           <div className="space-y-4 mt-4">
             {moreNeedsInfo.map((r) => (
               <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} />
@@ -193,10 +229,15 @@ function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; 
   const ai = data.ai;
   if (!ai?.used) return null;
   return (
-    <p className="text-sm text-muted" role="status">
-      ✦ Ranked by the AI advisor ({ai.shortlist_size} best matches reviewed{ai.cached ? ", cached" : ""})
-      {ai.demoted ? `. ${ai.demoted} moved to “needs more info” because the source states a rule we hadn't checked.` : "."}
-    </p>
+    <div className="text-sm text-muted space-y-1" role="status">
+      <p>
+        ✦ Ranked by the AI advisor ({ai.shortlist_size} best matches across both tabs reviewed{ai.cached ? ", cached" : ""})
+        {ai.demoted ? `. ${ai.demoted} moved to “needs more info” because the source states a rule we hadn't checked.` : "."}
+        {ai.guardrail === "checked" && " Explanations safety-checked by Jev."}
+      </p>
+      {ai.note && <p className="text-xs">Note: {ai.note}.</p>}
+      {ai.disclaimer && <p className="text-xs text-info">⚠ {ai.disclaimer}</p>}
+    </div>
   );
 }
 

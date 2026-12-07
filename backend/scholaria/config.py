@@ -22,15 +22,19 @@ TODAY = os.getenv("SCHOLARIA_TODAY", "2026-12-07")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY") or None
 MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
 AI_ENABLED = _bool("AI_ENABLED", True)
-RERANK_SHORTLIST = int(os.getenv("RERANK_SHORTLIST", "20"))
+# Claude reviews the top RERANK_PER_TAB awards of each results tab (bursaries & grants, scholarships)
+# in one call. RERANK_SHORTLIST (old name, a total) still works: it is split between the two tabs.
+RERANK_PER_TAB = int(os.getenv("RERANK_PER_TAB") or int(os.getenv("RERANK_SHORTLIST", "20")) // 2)
 RERANK_EFFORT = os.getenv("RERANK_EFFORT", "low")  # low keeps the one rerank call fast
 RERANK_TIMEOUT_S = float(os.getenv("RERANK_TIMEOUT_S", "60"))
 RERANK_CACHE_SIZE = int(os.getenv("RERANK_CACHE_SIZE", "256"))
 
-# Optional Jev (TypeSafe AI) guardrail. Off unless GUARDRAIL=jev and both values are set.
-GUARDRAIL = os.getenv("GUARDRAIL", "off").lower()
+# Jev (TypeSafe AI) guardrail. GUARDRAIL=auto (default) turns it on when TYPESAFE_API_KEY is set;
+# GUARDRAIL=off turns it off. Base URL and model names follow TypeSafe's docs and SDK.
+GUARDRAIL = os.getenv("GUARDRAIL", "auto").lower()
 TYPESAFE_API_KEY = os.getenv("TYPESAFE_API_KEY") or None
-TYPESAFE_API_URL = os.getenv("TYPESAFE_API_URL") or None  # the decisions endpoint from your TypeSafe dashboard
-TYPESAFE_MODEL = os.getenv("TYPESAFE_MODEL") or None
+TYPESAFE_BASE_URL = os.getenv("TYPESAFE_BASE_URL") or "https://api.typesafe.ai"
+TYPESAFE_MODEL = os.getenv("TYPESAFE_DEFAULT_MODEL") or "jev-latest"
+TYPESAFE_TIMEOUT_S = float(os.getenv("TYPESAFE_TIMEOUT_S", "6"))
 
 CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",") if o.strip()]

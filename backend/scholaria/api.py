@@ -9,6 +9,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
 from . import config
+from .ai.guardrail import get_guardrail
 from .ai.reranker import rerank
 from .data import awards_by_id, get_awards, moe_tiers, programme_clusters, stats
 from .models import MatchResponse, StudentProfile
@@ -26,7 +27,7 @@ def health() -> dict:
         "awards": len(get_awards()),
         "ai": bool(config.AI_ENABLED and config.ANTHROPIC_API_KEY),
         "model": config.MODEL,
-        "guardrail": config.GUARDRAIL,
+        "guardrail": get_guardrail().status,
     }
 
 

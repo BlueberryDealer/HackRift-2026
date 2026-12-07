@@ -21,7 +21,7 @@ export default function ResultsPage() {
     return (
       <Shell>
         <p>
-          No answers yet. <Link href="/" className="text-brand underline">Start here</Link>.
+          No answers yet. <Link href="/check" className="text-brand underline">Start here</Link>.
         </p>
       </Shell>
     );
@@ -49,7 +49,7 @@ export default function ResultsPage() {
             {data.pci_monthly_sgd != null ? `S$${data.pci_monthly_sgd.toLocaleString("en-SG", { maximumFractionDigits: 0 })}/month` : "unknown"}
           </p>
         </div>
-        <Link href="/" className="text-sm font-medium text-brand hover:underline shrink-0">
+        <Link href="/check" className="text-sm font-medium text-brand hover:underline shrink-0">
           ← Edit answers
         </Link>
       </div>

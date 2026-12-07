@@ -14,9 +14,14 @@ Click **Fill demo student** on the form to load the synthetic SIT demo profile (
 
 | Route | What it shows |
 |---|---|
-| `/` | Pitch + one-page form (uni, programme, year, citizenship, mode, income, household size, optional first degree / housing / race). Live PCI. |
+| `/` | Landing page: static HTML in `public/home.html`, built with taste-skill (kit files in `public/assets`), served through a rewrite in `next.config.ts`. Edit it as plain HTML. |
+| `/check` | One-page form (uni, programme, year, citizenship, mode, income, household size, optional first degree / housing / race). Live PCI. |
 | `/results` | Top 5 (likely meets ranked above needs info), "more that might fit", and "don't meet" with reasons. Advisor preview per card. |
 | `/awards/[id]` | Full record: criteria with source quotes and confidence bars, warnings, official links, Application Coach preview. |
+
+The app pages use the landing page's palette and type (white, mint `#a1ffcb`, ink `#232323`; Manrope) via `app/globals.css` and `app/layout.tsx`.
+
+The landing page's counts (5 likely, 9 needs info, 26 don't meet) are the demo student's real results from the mock matcher; update them if the data or rules change.
 
 The profile is kept in `sessionStorage` (this tab only) and is never put in a URL.
 

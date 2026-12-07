@@ -14,7 +14,7 @@ export function AwardCard({ award, result, rank }: { award: AwardRecord; result:
     <article className="rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-sm space-y-3">
       <div className="flex flex-wrap sm:flex-nowrap items-start gap-x-3 gap-y-1">
         {rank != null && (
-          <span className="shrink-0 grid place-items-center size-8 rounded-full bg-brand text-brand-ink font-semibold text-sm">
+          <span className="shrink-0 grid place-items-center size-8 rounded-full bg-accent text-ink font-medium text-sm font-mono">
             {rank}
           </span>
         )}

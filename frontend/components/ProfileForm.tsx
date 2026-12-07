@@ -166,7 +166,7 @@ export function ProfileForm() {
               <label
                 key={m}
                 className={`flex-1 cursor-pointer rounded-lg border px-3 py-2 text-sm text-center capitalize ${
-                  p.enrolment_status === m ? "border-brand bg-brand/10 font-medium" : "border-line"
+                  p.enrolment_status === m ? "border-ink bg-accent font-medium" : "border-line"
                 }`}
               >
                 <input
@@ -274,7 +274,7 @@ export function ProfileForm() {
         <button
           type="submit"
           disabled={busy}
-          className="rounded-xl bg-brand text-brand-ink px-5 py-3 font-semibold hover:opacity-90 disabled:opacity-60"
+          className="shrink-0 whitespace-nowrap rounded-full bg-brand text-brand-ink px-6 py-3 font-medium transition hover:-translate-y-px active:translate-y-0 disabled:opacity-60"
         >
           {busy ? "Finding awards…" : "Show my top 5"}
         </button>

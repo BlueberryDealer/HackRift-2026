@@ -55,7 +55,7 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
           <TypeBadge award={a} />
           <ReviewBadge award={a} />
         </div>
-        <h1 className="font-serif text-3xl sm:text-4xl font-bold">{a.name}</h1>
+        <h1 className="font-serif text-3xl sm:text-4xl tracking-[-0.03em]">{a.name}</h1>
         <p className="text-muted">
           {institutionLabel(a)}
           {a.provider ? ` · Funded by ${a.provider}` : ""}
@@ -66,7 +66,7 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
           <BondBadge award={a} />
         </div>
         <div className="flex flex-wrap gap-3 pt-1">
-          <a href={a.application_url ?? a.source_url} target="_blank" rel="noreferrer" className="rounded-xl bg-brand text-brand-ink px-4 py-2.5 font-semibold hover:opacity-90">
+          <a href={a.application_url ?? a.source_url} target="_blank" rel="noreferrer" className="rounded-full bg-brand text-brand-ink px-5 py-2.5 font-medium transition hover:-translate-y-px active:translate-y-0">
             {a.application_url ? "Apply on official site ↗" : "View official page ↗"}
           </a>
           {a.conditions_url && (

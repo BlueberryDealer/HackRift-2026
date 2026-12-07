@@ -11,8 +11,9 @@ async function json<T>(res: Response): Promise<T> {
 }
 
 export const api = {
-  match: (profile: StudentProfile) =>
-    fetch(`${BASE}/api/match`, {
+  /** ai=false: the rules-only ranking (fast). ai=true: plus the Claude rerank and reasons (slower). */
+  match: (profile: StudentProfile, opts: { ai?: boolean } = {}) =>
+    fetch(`${BASE}/api/match?ai=${opts.ai ? 1 : 0}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(profile),

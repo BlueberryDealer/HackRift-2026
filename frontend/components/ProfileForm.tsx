@@ -34,6 +34,7 @@ const EMPTY: StudentProfile = {
   gender: null,
   course_cluster: null,
   gpa: null,
+  highlights: null,
 };
 
 // Synthetic demo profile from the execution plan (never a real student).
@@ -348,6 +349,22 @@ export function ProfileForm() {
               placeholder="e.g. 3.4"
               value={p.gpa ?? ""}
               onChange={(e) => set("gpa", num(e.target.value))}
+            />
+          </div>
+          <div className="sm:col-span-2">
+            <Label
+              htmlFor="highlights"
+              hint="CCAs, leadership, volunteering, competitions. Helps the AI judge merit criteria; never changes eligibility. No names or NRIC."
+            >
+              Anything else about you
+            </Label>
+            <textarea
+              id="highlights"
+              className="field min-h-20"
+              maxLength={1000}
+              placeholder="e.g. Vice-captain of the robotics CCA, 60 hours tutoring at a community centre"
+              value={p.highlights ?? ""}
+              onChange={(e) => set("highlights", e.target.value || null)}
             />
           </div>
         </div>

@@ -23,7 +23,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -66,7 +68,8 @@
       "excludes Medicine",
       "must be assessed eligible for HECB Tier 1",
       "offers from May for those who applied for bursaries in March; no separate window",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Be a Singapore Citizen",
@@ -75,7 +78,8 @@
       "eligibility": "Per Capita Income (PCI) not exceeding S$1,000",
       "amount": "funding of up to S$10,000 over the course of up to four years of study",
       "duration_years": "over the course of up to four years of study",
-      "academic_year": "freshmen (Year 1) in AY2026/AY2027 onwards"
+      "academic_year": "freshmen (Year 1) in AY2026/AY2027 onwards",
+      "programmes": "full-time undergraduate freshmen (Year 1)"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -84,7 +88,8 @@
       "eligibility": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
-      "academic_year": 0.85
+      "academic_year": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -111,7 +116,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -129,7 +136,8 @@
     "warnings": [
       "AY2026/27 window closed 30 Jun 2026; next cycle not announced",
       "evidence is a paraphrase from the fetch, not a verbatim quote: confirm on page",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "PCI up to S$1,375, for the two lowest income brackets (paraphrase)",
@@ -137,7 +145,8 @@
       "citizenship": "Singaporean (paraphrase)",
       "enrolment_status": "full-time (paraphrase)",
       "application_open": "15 April to 30 June 2026",
-      "application_deadline": "15 April to 30 June 2026"
+      "application_deadline": "15 April to 30 June 2026",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.65,
@@ -145,7 +154,8 @@
       "citizenship": 0.65,
       "enrolment_status": 0.65,
       "application_open": 0.7,
-      "application_deadline": 0.7
+      "application_deadline": 0.7,
+      "programmes": 0.6
     }
   },
   {
@@ -164,8 +174,12 @@
     "application_url": "https://apps.ntu.edu.sg/FINAID",
     "amount": null,
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -184,21 +198,27 @@
       "mostly Singaporeans; a limited number open to PRs and subsidised international students",
       "NIE trainee teachers drawing salary/stipend not eligible",
       "AY2026/27 window closed",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "citizenship varies by named bursary: most are for Singapore Citizens",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "stacking": "Recipients should not hold any other scholarships/bursaries/awards without prior approval from the University.",
       "enrolment_status": "first full-time undergraduate degree (paraphrase)",
       "application_open": "15 April to 30 June 2026",
       "application_deadline": "15 April to 30 June 2026",
-      "duration_years": "bursaries last one academic year (paraphrase)"
+      "duration_years": "bursaries last one academic year (paraphrase)",
+      "citizenship": "Umbrella for 248 donated bursaries: mostly for Singaporeans, a limited number open to PRs and subsidised international students (existing record note)",
+      "programmes": "first full-time undergraduate degree (paraphrase)"
     },
     "confidence_by_field": {
       "stacking": 0.85,
       "enrolment_status": 0.7,
       "application_open": 0.85,
       "application_deadline": 0.85,
-      "duration_years": 0.7
+      "duration_years": 0.7,
+      "citizenship": 0.6,
+      "programmes": 0.7
     }
   },
   {
@@ -220,7 +240,9 @@
     "citizenship": [
       "Singaporean"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "ANY",
@@ -237,7 +259,8 @@
       "NIE trainee teachers drawing a salary/stipend with tuition fees paid by MOE are not eligible.",
       "Income thresholds for HECB and HEB are not stated in the page text (PCI and GHI are only defined).",
       "needs info: eligibility below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Higher Education Community Bursary\nHigher Education Bursary",
@@ -246,7 +269,8 @@
       "enrolment_status": "first full-time or part-time undergraduate degree course",
       "eligibility_json": "Open to Singaporean NTU students pursuing their first full-time or part-time undergraduate degree course.",
       "stacking_allowed": "should also not hold any other scholarships/bursaries/awards without prior approval from the University.",
-      "stacking_note": "Recipients must not concurrently hold the Higher Education Bursary with the Higher Education Community Bursary."
+      "stacking_note": "Recipients must not concurrently hold the Higher Education Bursary with the Higher Education Community Bursary.",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.8,
@@ -256,7 +280,8 @@
       "eligibility_json": 0.8,
       "stacking_allowed": 0.8,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -279,7 +304,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -301,7 +328,8 @@
       "Existing students on 100% subsidy need not reapply; others must reapply for a review of their subsidy amount.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Mendaki Tertiary Tuition Fee Subsidy",
@@ -316,7 +344,8 @@
       "enrolment_status": "Students receiving MOE      Tuition Grant and pursing their first full time degree.",
       "race": "Students whose race or      the first component of the double-barrelled race is Malay.",
       "eligibility_json": "Monthly household Per      Capita Income (PCI) up to  S$2,400.",
-      "stacking_note": "For students who are using a combination of subsidies and/or loans to settle their subsidised tuition fees, the disbursement sequence is as follows:"
+      "stacking_note": "For students who are using a combination of subsidies and/or loans to settle their subsidised tuition fees, the disbursement sequence is as follows:",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -331,7 +360,8 @@
       "enrolment_status": 0.8,
       "race": 0.95,
       "eligibility_json": 0.9,
-      "stacking_note": 0.6
+      "stacking_note": 0.6,
+      "programmes": 0.6
     }
   }
 ]

@@ -2,8 +2,11 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { mockMatch, parseCitizenship } from "./mockMatch";
-import type { AwardRecord, MatchStatus, StudentProfile } from "./types";
+import { clustersForProgramme, computePci, mockMatch, needBased, normaliseCluster, parseCitizenship, studentTier } from "./mockMatch";
+import type { AwardRecord, MatchStatus, MoeTiers, ProgrammeClusters, StudentProfile } from "./types";
+
+const DATA_DIR = path.resolve(__dirname, "..", "..", "data");
+const CLUSTERS = JSON.parse(readFileSync(path.join(DATA_DIR, "programme_clusters.json"), "utf-8")) as ProgrammeClusters;
 
 function award(over: Partial<AwardRecord> = {}): AwardRecord {
   return {
@@ -57,7 +60,7 @@ const student = (over: Partial<StudentProfile> = {}): StudentProfile => ({
 
 /** Status of one award for one student: "hidden" if a skipped optional question left it out. */
 function statusOf(a: AwardRecord, p: StudentProfile): MatchStatus | "hidden" {
-  const res = mockMatch(p, [a]);
+  const res = mockMatch(p, [a], CLUSTERS);
   if (res.counts.hidden) return "hidden";
   return res.results[0]?.status ?? "does_not_meet";
 }
@@ -155,7 +158,7 @@ describe("gender", () => {
 
 /** Hidden = left out of results because the student skipped an optional question. */
 function hiddenBy(a: AwardRecord, p: StudentProfile) {
-  const res = mockMatch(p, [a]);
+  const res = mockMatch(p, [a], CLUSTERS);
   return res.counts.hidden ? Object.keys(res.counts.hidden_by_field) : [];
 }
 
@@ -222,6 +225,77 @@ describe("optional GPA, course cluster and housing, when answered", () => {
   });
 });
 
+describe("course cluster awards with no named programmes", () => {
+  // e.g. "any full-time Engineering undergraduate degree programme": programmes null, clusters set
+  const engineering = award({ programmes: null, course_clusters: ["Engineering"] });
+  const ictOrHss = award({ programmes: null, course_clusters: ["Infocomm Technology", "Health and Social Sciences"] });
+
+  it("a student in the cluster can be likely meets", () => {
+    expect(statusOf(engineering, student({ course_cluster: "Engineering" }))).toBe("likely_meets");
+    expect(statusOf(ictOrHss, student({ course_cluster: "Health and Social Sciences" }))).toBe("likely_meets");
+  });
+  it("a student in another cluster doesn't meet", () => {
+    expect(statusOf(engineering, student({ course_cluster: "Infocomm Technology" }))).toBe("does_not_meet");
+  });
+  it("is hidden when the student skipped course cluster", () => {
+    expect(statusOf(engineering, student())).toBe("hidden");
+  });
+  it("'selected' programmes in a cluster stay needs info for a student in that cluster", () => {
+    const selected = award({
+      programmes: null,
+      course_clusters: ["Engineering"],
+      warnings: ["page says 'selected' programmes but does not name them; programmes left null"],
+    });
+    expect(statusOf(selected, student({ course_cluster: "Engineering" }))).toBe("needs_info");
+    expect(statusOf(selected, student({ course_cluster: "Infocomm Technology" }))).toBe("does_not_meet");
+  });
+  it("cluster labels are normalised on both sides", () => {
+    expect(normaliseCluster("ICT", CLUSTERS)).toBe("Infocomm Technology");
+    expect(normaliseCluster("Information and Communications Technology cluster", CLUSTERS)).toBe("Infocomm Technology");
+    expect(normaliseCluster("Health & Social Sciences", CLUSTERS)).toBe("Health and Social Sciences");
+    const a = award({ programmes: null, course_clusters: ["ICT"] });
+    expect(statusOf(a, student({ course_cluster: "Infocomm Technology" }))).toBe("likely_meets");
+    expect(statusOf(a, student({ course_cluster: "Engineering" }))).toBe("does_not_meet");
+  });
+  it("works out the cluster from the SIT programme when the student didn't pick one", () => {
+    const p = student({ programme: "Bachelor of Engineering with Honours in Civil Engineering", course_cluster: null });
+    expect(statusOf(engineering, p)).toBe("likely_meets");
+    const nurse = student({ programme: "Bachelor of Science with Honours in Nursing", course_cluster: null });
+    expect(statusOf(engineering, nurse)).toBe("does_not_meet");
+    expect(statusOf(ictOrHss, nurse)).toBe("likely_meets");
+  });
+  it("a picked cluster wins over the programme", () => {
+    const p = student({ programme: "Civil Engineering", course_cluster: "Infocomm Technology" });
+    expect(statusOf(engineering, p)).toBe("does_not_meet");
+  });
+  it("a programme in two clusters (Computer Engineering) is needs info for a one-cluster award", () => {
+    const p = student({ programme: "Bachelor of Engineering with Honours in Computer Engineering", course_cluster: null });
+    expect(statusOf(engineering, p)).toBe("needs_info");
+    const both = award({ programmes: null, course_clusters: ["Engineering", "Infocomm Technology"] });
+    expect(statusOf(both, p)).toBe("likely_meets");
+  });
+  it("only hides when neither a cluster nor a known SIT programme is given", () => {
+    expect(statusOf(engineering, student({ programme: null }))).toBe("hidden");
+    expect(statusOf(engineering, student({ programme: "Digital Art and Animation" }))).toBe("hidden");
+  });
+  it("maps SIT programme names, including older spellings", () => {
+    const cases: [string, string[] | null][] = [
+      ["Bachelor of Science with Honours in Applied Computing", ["Infocomm Technology"]],
+      ["Information and Communication Technology (Information Security)", ["Infocomm Technology"]],
+      ["Bachelor of Engineering with Honours in Chemical Engineering", ["Food, Chemical and Biotechnology"]],
+      ["Bachelor of Science with Honours in Dietetics and Nutrition", ["Health and Social Sciences"]],
+      ["Bachelor of Business in Hospitality and Tourism Management with Honours", ["Business, Communication and Design"]],
+      ["Bachelor of Engineering with Honours in Sustainable Built Environment", ["Engineering"]],
+      ["Master of Science in Nursing", null],
+    ];
+    for (const [prog, want] of cases) expect(clustersForProgramme("SIT", prog, CLUSTERS), prog).toEqual(want);
+    expect(clustersForProgramme("NUS", "Civil Engineering", CLUSTERS)).toBeNull();
+  });
+  it("programmes null with no clusters is still needs info", () => {
+    expect(statusOf(award({ programmes: null }), student({ course_cluster: "Engineering" }))).toBe("needs_info");
+  });
+});
+
 describe("ranking and response", () => {
   it("every likely meets ranks above every needs info, whatever the bond or amount", () => {
     const bonded = award({
@@ -253,7 +327,7 @@ describe("ranking and response", () => {
 });
 
 describe("real data", () => {
-  const dir = path.resolve(__dirname, "..", "..", "data");
+  const dir = DATA_DIR;
   const files = ["cross_uni", "nus", "ntu", "smu", "sutd", "sit", "suss"].map((u) => `${u}_awards.json`);
   const byId = new Map<string, AwardRecord>();
   for (const f of files) {
@@ -275,5 +349,42 @@ describe("real data", () => {
       expect(a.citizenship, a.id).not.toBeNull();
     }
     expect(res.counts.checked).toBe(all.length);
+  });
+});
+
+describe("MOE government bursary tiers (data/moe_bursary_tiers.json)", () => {
+  const MOE = JSON.parse(readFileSync(path.join(DATA_DIR, "moe_bursary_tiers.json"), "utf-8")) as MoeTiers;
+  const need = award({ warnings: ["need-based ('financially disadvantaged') but no income cap is stated on the page"] });
+  const tierOf = (income: number | null, size: number) => {
+    const p = student({ monthly_household_income_sgd: income, household_size: size });
+    const t = studentTier(p, computePci(p), MOE);
+    return t && [t.tier, t.basis];
+  };
+  const run = (a: AwardRecord, p: StudentProfile) => mockMatch(p, [a], CLUSTERS, MOE).results[0];
+
+  it("places the student by PCI or GHI, best tier wins", () => {
+    expect(tierOf(4000, 4)).toEqual([1, "pci"]);
+    expect(tierOf(4004, 4)).toEqual([2, "pci"]);
+    expect(tierOf(6300, 4)).toEqual([3, "pci"]);
+    expect(tierOf(3900, 1)).toEqual([1, "ghi"]);
+    expect(tierOf(13000, 4)).toEqual([null, null]);
+    expect(tierOf(null, 4)).toBeNull();
+  });
+  it("need-based awards with no stated cap use the tiers", () => {
+    expect(needBased(need, MOE)).toBe(true);
+    expect(needBased(award({ warnings: ["financial need is a preference, not a requirement"] }), MOE)).toBe(false);
+    expect(run(need, student({ monthly_household_income_sgd: 6300 })).status).toBe("likely_meets");
+    expect(run(need, student({ monthly_household_income_sgd: 20000 })).status).toBe("needs_info");
+    expect(run(need, student({ monthly_household_income_sgd: null })).status).toBe("needs_info");
+  });
+  it("an explicit cap keeps deciding", () => {
+    const capped = award({ warnings: need.warnings, eligibility: { field: "pci_monthly_sgd", op: "<=", value: 500 } });
+    expect(needBased(capped, MOE)).toBe(false);
+    expect(run(capped, student())).toBeUndefined(); // PCI 900 > 500: does not meet
+  });
+  it("lower tier ranks higher among need-based awards", () => {
+    const t1 = run(need, student({ monthly_household_income_sgd: 2000 })).score;
+    const t3 = run(need, student({ monthly_household_income_sgd: 6300 })).score;
+    expect(t1).toBeGreaterThan(t3);
   });
 });

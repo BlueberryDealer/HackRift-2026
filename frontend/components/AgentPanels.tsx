@@ -12,15 +12,50 @@ function PreviewTag() {
   );
 }
 
+function AiTag() {
+  return (
+    <span className="rounded-full border border-line px-2 py-0.5 text-[10px] uppercase tracking-wide text-muted">
+      AI · checked against the source
+    </span>
+  );
+}
+
 export function AdvisorPanel({ award, result }: { award: AwardRecord; result?: MatchResult }) {
   const quote = Object.entries(award.evidence_by_field).find(([k]) => k === "eligibility" || k === "amount");
   const passes = result?.reasons.filter((r) => r.startsWith("✓")).map((r) => r.slice(2)) ?? [];
+  const ai = result?.ai;
   return (
     <section className="rounded-xl border border-line bg-surface-2/60 p-4 space-y-2 text-sm">
       <div className="flex items-center justify-between gap-2">
         <h4 className="font-semibold">Advisor</h4>
-        <PreviewTag />
+        {ai ? <AiTag /> : <PreviewTag />}
       </div>
+      {ai && ai.soft_criteria.length > 0 && (
+        <div>
+          <p className="font-medium">Criteria the provider judges</p>
+          <ul className="space-y-1">
+            {ai.soft_criteria.map((j) => (
+              <li key={j.criterion} className="flex gap-2">
+                <span aria-hidden>{j.verdict === "likely_meets" ? "✓" : j.verdict === "unlikely" ? "✗" : "?"}</span>
+                <span>
+                  <span className="font-medium">{j.criterion}</span>
+                  <span className="text-muted"> · {j.reason}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {ai && ai.missed_rules.length > 0 && (
+        <div>
+          <p className="font-medium text-info">Extra rule found in the source</p>
+          {ai.missed_rules.map((m) => (
+            <blockquote key={m.quote} className="border-l-2 border-accent pl-3 text-muted">
+              {m.criterion}: “{m.quote}”
+            </blockquote>
+          ))}
+        </div>
+      )}
       <p>
         <strong>{award.name}</strong>: {formatAmount(award)}
         {award.provider ? `, funded by ${award.provider}` : ""}.

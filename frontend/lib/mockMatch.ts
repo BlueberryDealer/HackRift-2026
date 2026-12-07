@@ -14,7 +14,10 @@ import {
   type MatchResponse,
   type MatchResult,
   type MatchStatus,
+  type MoeTier,
+  type MoeTiers,
   type Nationality,
+  type ProgrammeClusters,
   type RuleNode,
   type StudentProfile,
 } from "./types";
@@ -297,10 +300,51 @@ function checkList(
     );
     return null;
   }
-  const ok = values.map((v) => v.toLowerCase()).includes(mine.toLowerCase());
+  const ok = values.map((v) => v.toLowerCase()).includes(norm(mine).toLowerCase());
   if (opts.short) t.reasons.push(ok ? `✓ ${label}: yours is eligible` : `✗ ${label}: yours isn't one of the ${shown(recordValues)}`);
   else t.reasons.push(`${ok ? "✓" : "✗"} ${label}: ${shown(recordValues)}`);
   return ok;
+}
+
+// ---------- course clusters ----------
+// SIT groups programmes into clusters. Labels differ between pages and the form ("ICT", "Infocomm
+// Technology", "Information and Communications Technology"), so both sides are mapped to one name.
+// The aliases and the programme -> cluster lookup live in data/programme_clusters.json, shared with the backend.
+const clusterKey = (label: string) =>
+  label.toLowerCase().replace(/&/g, " and ").replace(/,/g, " ").replace(/\bcluster\b/g, " ").replace(/\s+/g, " ").trim();
+
+export function normaliseCluster(label: string, table?: ProgrammeClusters | null): string {
+  if (label.trim().toUpperCase() === "ANY") return "ANY";
+  return table?.cluster_aliases[clusterKey(label)] ?? label.trim();
+}
+
+const sameCluster = (x: string, y: string) => clusterKey(x) === clusterKey(y);
+
+/** The cluster(s) of a programme, or null if we can't tell (see data/programme_clusters.json "match"). */
+export function clustersForProgramme(
+  university: string | null,
+  programme: string | null,
+  table: ProgrammeClusters | null | undefined,
+): string[] | null {
+  const rules = university && table?.universities[university];
+  if (!rules || !programme) return null;
+  const l = programme.toLowerCase();
+  if (l.startsWith("master")) return null;
+  return rules.find((r) => r.keywords.some((k) => l.includes(k)))?.clusters ?? null;
+}
+
+/** The student's cluster: the one they picked, else worked out from their programme, else null (skipped). */
+function studentClusters(p: StudentProfile, table: ProgrammeClusters | null | undefined) {
+  if (p.course_cluster) return { clusters: [normaliseCluster(p.course_cluster, table)], derived: false };
+  const derived = clustersForProgramme(p.university, p.programme, table);
+  return derived ? { clusters: derived, derived: true } : null;
+}
+
+/** Open to any programme in its clusters: programmes not named, clusters named, and the page doesn't
+ *  say "selected" programmes (those stay needs info even for a student in the right cluster). */
+export function clusterOnly(a: AwardRecord): boolean {
+  if (a.programmes != null || !a.course_clusters?.length) return false;
+  return !a.warnings.some((w) => /\bselected\b/i.test(w) && /programme/i.test(w));
 }
 
 /** An international student who skipped nationality, on an award whose labels we can all read:
@@ -313,7 +357,56 @@ interface Evaluation {
   hiddenBy: OptionalField[]; // non-empty = left out because the student skipped these optional questions
 }
 
-function evaluate(a: AwardRecord, p: StudentProfile, pci: number | null): Evaluation {
+// ---------- MOE government bursary tiers (data/moe_bursary_tiers.json) ----------
+/** The student's tier: GHI or PCI within a tier's range, best tier wins. null = can't tell. */
+export function studentTier(p: StudentProfile, pci: number | null, moe?: MoeTiers | null): MoeTier | null {
+  if (!moe) return null;
+  const ghi = p.monthly_household_income_sgd != null && p.monthly_household_income_sgd >= 0 ? p.monthly_household_income_sgd : null;
+  const first = (v: number | null, key: "pci_max" | "ghi_max") =>
+    v == null ? null : (moe.tiers.find((t) => v <= t[key])?.tier ?? null);
+  const byPci = first(pci, "pci_max");
+  const byGhi = first(ghi, "ghi_max");
+  const known = ([[byPci, "pci"], [byGhi, "ghi"]] as const).filter(([t]) => t != null) as [number, "pci" | "ghi"][];
+  let tier: number | null = null;
+  let basis: "pci" | "ghi" | null = null;
+  if (known.length) [tier, basis] = known.reduce((x, y) => (y[0] < x[0] ? y : x)); // PCI wins a tie
+  else if (pci == null) return null;
+  return {
+    tier,
+    basis,
+    eligible: tier != null,
+    pci_monthly_sgd: pci,
+    ghi_monthly_sgd: ghi,
+    academic_year: moe.academic_year ?? null,
+    source_url: moe.source_url ?? null,
+  };
+}
+
+function hasIncomeRule(n: RuleNode | null | undefined): boolean {
+  if (!n) return false;
+  if ("field" in n) return n.field === "pci_monthly_sgd" || n.field === "ghi_monthly_sgd";
+  return (n.all ?? n.any ?? []).some(hasIncomeRule);
+}
+
+/** Need-based with no stated income number (see need_based_text in the JSON). */
+export function needBased(a: AwardRecord, moe?: MoeTiers | null): boolean {
+  if (!moe || hasIncomeRule(a.eligibility)) return false;
+  const match = new RegExp(moe.need_based_text.match, "i");
+  const soft = new RegExp(moe.need_based_text.soft, "i");
+  return [...a.warnings, ...(a.merit_requirements ?? [])].some((t) => match.test(t) && !soft.test(t));
+}
+
+const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
+  tier?.tier && moe ? (moe.need_score_by_tier[String(tier.tier)] ?? 0) : 0;
+
+function evaluate(
+  a: AwardRecord,
+  p: StudentProfile,
+  pci: number | null,
+  table?: ProgrammeClusters | null,
+  moe?: MoeTiers | null,
+  tier: MoeTier | null = null,
+): Evaluation {
   const t: Trace = { reasons: [], missing: [], skipped: [] };
   const checks: Tri[] = [];
 
@@ -364,14 +457,18 @@ function evaluate(a: AwardRecord, p: StudentProfile, pci: number | null): Evalua
   }
 
   // 3. Programme: not stated on the source = unknown (needs info), never "meets".
+  //    Exception: the award is open to any programme in named course clusters ("any Engineering
+  //    programme"): then the course-cluster check below decides instead.
   //    Year, enrolment and course cluster: only checked when the source states them.
-  checks.push(
-    checkList("Programme", a.programmes, p.programme, t, {
-      nullIsUnknown: true,
-      unsure: lowConfidence(a, "programmes"),
-      short: true,
-    }),
-  );
+  if (!clusterOnly(a)) {
+    checks.push(
+      checkList("Programme", a.programmes, p.programme, t, {
+        nullIsUnknown: true,
+        unsure: lowConfidence(a, "programmes"),
+        short: true,
+      }),
+    );
+  }
   if (a.study_year) {
     if (p.study_year == null) {
       t.missing.push(`Year of study: open to year ${a.study_year.join(", ")}`);
@@ -382,14 +479,22 @@ function evaluate(a: AwardRecord, p: StudentProfile, pci: number | null): Evalua
       checks.push(ok);
     }
   }
-  if (a.course_clusters?.length) {
-    checks.push(
-      checkList("Course cluster", a.course_clusters, p.course_cluster ?? null, t, {
-        nullIsUnknown: false,
-        optional: "course_cluster",
-        unsure: lowConfidence(a, "course_clusters"),
-      }),
-    );
+  if (a.course_clusters?.length && !lowConfidence(a, "course_clusters")) {
+    const allowed = a.course_clusters.map((c) => normaliseCluster(c, table));
+    if (!allowed.includes("ANY")) {
+      const mine = studentClusters(p, table);
+      if (!mine) {
+        t.skipped.push("course_cluster"); // no cluster picked and none can be worked out from the programme
+        checks.push(null);
+      } else {
+        const hits = mine.clusters.filter((c) => allowed.some((x) => sameCluster(x, c))).length;
+        const ok: Tri = hits === mine.clusters.length ? true : hits === 0 ? false : null;
+        const yours = `${mine.clusters.join(" / ")}${mine.derived ? " (from your programme)" : ""}`;
+        if (ok == null) t.missing.push(`Course cluster: for ${allowed.join(", ")}; your programme is listed under ${yours}`);
+        else t.reasons.push(`${ok ? "✓" : "✗"} Course cluster: for ${allowed.join(", ")}; yours is ${yours}`);
+        checks.push(ok);
+      }
+    }
   }
   if (a.enrolment_status && a.enrolment_status !== "ANY") {
     checks.push(checkList("Enrolment", [a.enrolment_status], p.enrolment_status, t, { nullIsUnknown: false }));
@@ -408,6 +513,23 @@ function evaluate(a: AwardRecord, p: StudentProfile, pci: number | null): Evalua
     } else checks.push(evalNode(a.eligibility, p, pci, t));
   }
 
+  // 5b. Need-based with no stated income number: use the MOE bursary tiers.
+  const isNeed = needBased(a, moe);
+  if (isNeed) {
+    if (tier == null) {
+      t.missing.push("Need-based: household income and size (to place you in an MOE bursary tier)");
+      checks.push(null);
+    } else if (!tier.eligible) {
+      t.missing.push(
+        "Need-based: your household income is above the MOE bursary tiers, so you're unlikely to qualify (based on MOE tiers)",
+      );
+      checks.push(null);
+    } else {
+      t.reasons.push(`✓ Need-based: you're in MOE bursary Tier ${tier.tier} (based on MOE tiers)`);
+      checks.push(true);
+    }
+  }
+
   // 6. Subjective merit: always decided by the provider.
   if (a.merit_requirements?.length) {
     t.missing.push(`Merit-based (${a.merit_requirements.join(", ")}), assessed by the provider`);
@@ -418,13 +540,14 @@ function evaluate(a: AwardRecord, p: StudentProfile, pci: number | null): Evalua
   // Skipped an optional question this award depends on (and nothing already rules it out): leave it out.
   const hiddenBy = status === "needs_info" ? [...new Set(t.skipped)] : [];
   return {
-    result: { award_id: a.id, status, score: score(a, status), reasons: t.reasons, missing: t.missing },
+    result: { award_id: a.id, status, score: score(a, status, isNeed ? needBonus(tier, moe) : 0), reasons: t.reasons, missing: t.missing },
     hiddenBy,
   };
 }
 
-/** Transparent ranking: fit first, then yearly value, bond, and whether the window is still open. */
-function score(a: AwardRecord, status: MatchStatus): number {
+/** Transparent ranking: fit first, then yearly value, bond, whether the window is still open, and (need-based
+ *  awards with no stated cap) a need bonus from the student's MOE tier: lower tier = higher need. */
+function score(a: AwardRecord, status: MatchStatus, need = 0): number {
   let s = status === "likely_meets" ? 100 : status === "needs_info" ? 50 : 0;
   const amt = a.amount;
   if (amt?.value != null) {
@@ -434,6 +557,7 @@ function score(a: AwardRecord, status: MatchStatus): number {
   } else if (amt?.basis === "tuition_based") s += 20;
   if (a.bond_years) s -= 5 * a.bond_years;
   if (a.application_deadline) s += a.application_deadline >= TODAY ? 5 : -15;
+  s += need;
   return Math.round(s * 10) / 10;
 }
 
@@ -444,9 +568,17 @@ export function rank(results: MatchResult[]): MatchResult[] {
   return [...results].sort((x, y) => TIER[x.status] - TIER[y.status] || y.score - x.score);
 }
 
-export function mockMatch(profile: StudentProfile, awards: AwardRecord[]): MatchResponse {
+/** `programmeClusters` = data/programme_clusters.json; without it the cluster can't be worked out from the programme.
+ *  `moeTiers` = data/moe_bursary_tiers.json; without it need-based awards aren't checked against income. */
+export function mockMatch(
+  profile: StudentProfile,
+  awards: AwardRecord[],
+  programmeClusters?: ProgrammeClusters | null,
+  moeTiers?: MoeTiers | null,
+): MatchResponse {
   const pci = computePci(profile);
-  const evals = awards.map((a) => evaluate(a, profile, pci));
+  const tier = studentTier(profile, pci, moeTiers);
+  const evals = awards.map((a) => evaluate(a, profile, pci, programmeClusters, moeTiers, tier));
   const hidden = evals.filter((e) => e.hiddenBy.length);
   const shown = evals.filter((e) => !e.hiddenBy.length).map((e) => e.result);
   const count = (s: MatchStatus) => shown.filter((r) => r.status === s).length;
@@ -456,6 +588,7 @@ export function mockMatch(profile: StudentProfile, awards: AwardRecord[]): Match
   const byId = new Map(awards.map((a) => [a.id, a]));
   return {
     pci_monthly_sgd: pci,
+    moe_tier: tier,
     results,
     counts: {
       checked: evals.length,

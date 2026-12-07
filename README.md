@@ -39,17 +39,20 @@ docker compose up             # frontend http://localhost:3000, API http://local
 
 Seed data (`data/awards.db`) will be included, so no scraping is needed to try the app.
 
-<details><summary>Without Docker</summary>
+<details open><summary>Without Docker (works today)</summary>
 
 ```bash
 python -m venv .venv
 # Windows: .venv\Scripts\activate   macOS/Linux: source .venv/bin/activate
 
-# backend
-cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload
+# backend (from the repo root)
+pip install -r backend/requirements.txt
+uvicorn scholaria.api:app --app-dir backend --reload --port 8000
 # frontend (new terminal)
-cd frontend && npm install && npm run dev
+cd frontend && npm install && BACKEND_URL=http://localhost:8000 npm run dev
 ```
+
+Without `BACKEND_URL` (or if the backend is down) the frontend uses its built-in matcher: same rules, no AI. See [backend/README.md](backend/README.md).
 </details>
 
 ### Environment variables (`.env.example`)
@@ -59,6 +62,8 @@ cd frontend && npm install && npm run dev
 | `ANTHROPIC_API_KEY` | Yes | Advisor, Coach, and messy-page extraction in the pipeline |
 | `TYPESAFE_API_KEY` | Pipeline only | TypeSafe AI's Jev model for typed field classification with confidence. Not needed to run the app on seed data; the pipeline falls back to Claude without it |
 | `MODEL` | No | Defaults to `claude-sonnet-5-5` |
+| `BACKEND_URL` | No | Frontend only (`frontend/.env.local` or the shell): where the Next.js `/api/match` route forwards to |
+| `RERANK_SHORTLIST`, `RERANK_EFFORT`, `AI_ENABLED`, `GUARDRAIL` | No | Claude rerank settings, see `backend/README.md` |
 | `DB_PATH` | No | Defaults to `data/awards.db` |
 | TODO | | Email results (if built) |
 
@@ -84,7 +89,8 @@ python scripts/pilot_scrape.py --terms-reviewed
 | Frontend | Next.js (single page) |
 | Backend | Python, FastAPI, Pydantic |
 | Data | SQLite (`data/awards.db`), no hosted DB |
-| Ranking | Deterministic rules + weighted scoring formula (no LLM) |
+| Eligibility | Deterministic rules engine (no LLM); MOE AY2026 bursary tiers for need-based awards |
+| Ranking | Weighted formula, then one Claude call reranks the top 20 within each status and explains each pick (code validates ids; never promotes) |
 | Agents | Claude Sonnet 5.5 (`claude-sonnet-5-5`) with Pydantic structured outputs |
 | Extraction | Claude for messy pages; TypeSafe AI Jev for typed field classification with confidence (Claude fallback) |
 | Graph (stretch) | NetworkX, built from SQLite |
@@ -127,7 +133,7 @@ Hand-written cases live in [`tests/cases/`](tests/cases/README.md). Write the ex
 
 ```bash
 cd frontend && npm test       # mock matcher tests (Vitest): unknowns, nationality, ranking
-TODO: pytest                  # backend rules engine, once it exists
+pytest backend/tests          # rules engine, parity with the frontend matcher, MOE tiers, mocked Claude step
 ```
 
 ## Working together

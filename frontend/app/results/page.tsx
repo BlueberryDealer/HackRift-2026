@@ -6,15 +6,43 @@ import { AwardCard } from "@/components/AwardCard";
 import { api, profileStore } from "@/lib/api";
 import type { MatchResponse, StudentProfile } from "@/lib/types";
 
+type AiState = "loading" | "done" | "off";
+
 export default function ResultsPage() {
   const [profile, setProfile] = useState<StudentProfile | null | undefined>(undefined);
   const [data, setData] = useState<MatchResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [aiState, setAiState] = useState<AiState>("loading");
+  const [aiNote, setAiNote] = useState<string | null>(null);
 
+  // Two steps: the rules-only ranking shows at once, then the AI rerank (one Claude call on the
+  // backend, a few seconds) replaces it with Claude's order and a reason per pick.
   useEffect(() => {
     const p = profileStore.load();
     setProfile(p);
-    if (p) api.match(p).then(setData).catch((e: Error) => setError(e.message));
+    if (!p) return;
+    let cancelled = false;
+    api
+      .match(p, { ai: false })
+      .then((d) => {
+        if (cancelled) return;
+        setData((cur) => cur ?? d);
+        if (d.engine !== "backend") setAiState("off"); // mock matcher: no AI step
+      })
+      .catch((e: Error) => !cancelled && setError(e.message));
+    api
+      .match(p, { ai: true })
+      .then((d) => {
+        if (cancelled) return;
+        if (d.ai?.used) setData(d);
+        else setData((cur) => cur ?? d);
+        setAiState(d.ai?.used ? "done" : "off");
+        if (d.ai && !d.ai.used) setAiNote(d.ai.note ?? null);
+      })
+      .catch(() => !cancelled && setAiState("off"));
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   if (profile === null) {
@@ -57,6 +85,8 @@ export default function ResultsPage() {
         </Link>
       </div>
 
+      <MoeTierLine tier={data.moe_tier ?? null} />
+
       <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
         <span><strong className="text-ok">{likely_meets}</strong> likely meet</span>
         <span><strong className="text-info">{needs_info}</strong> need more info</span>
@@ -70,6 +100,8 @@ export default function ResultsPage() {
           <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if they fit.
         </p>
       )}
+
+      <AiStatus state={aiState} data={data} note={aiNote} />
 
       <section className="space-y-4">
         <h2 className="font-serif text-2xl font-semibold">Your top {top.length}</h2>
@@ -93,6 +125,11 @@ export default function ResultsPage() {
       {data.engine === "mock" && (
         <p className="text-xs text-muted">Results from the draft matcher. Ranking: every likely match first, then needs more info; within each, yearly amount, bond and deadline.</p>
       )}
+      <p className="text-xs text-muted">
+        Eligibility is decided by fixed rules from each award&apos;s official page. The AI only reorders awards within the same
+        status and explains them; it can move an award to &quot;needs more info&quot; when it quotes a rule from the source, but never the other way.
+        The provider makes the final decision.
+      </p>
     </Shell>
   );
 }
@@ -106,6 +143,62 @@ const SKIPPED_LABELS: Record<string, string> = {
   course_cluster: "course cluster",
   gpa: "GPA",
 };
+
+const sgd = (n: number) => `S$${n.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
+
+/** "Your PCI of S$1,575 is Tier 3" for MOE government bursaries, with the source. */
+function MoeTierLine({ tier }: { tier: MatchResponse["moe_tier"] }) {
+  if (!tier) return null;
+  const measure =
+    tier.basis === "ghi" && tier.ghi_monthly_sgd != null
+      ? `gross household income of ${sgd(tier.ghi_monthly_sgd)}/month`
+      : tier.pci_monthly_sgd != null
+        ? `PCI of ${sgd(tier.pci_monthly_sgd)}`
+        : "household income";
+  return (
+    <p className="text-sm">
+      {tier.eligible ? (
+        <>
+          Your {measure} is <strong>Tier {tier.tier}</strong> for government bursaries
+        </>
+      ) : (
+        <>Your household income is above the government bursary tiers (PCI over S$3,000 and income over S$12,000)</>
+      )}{" "}
+      <span className="text-muted">
+        (MOE, {tier.academic_year ?? "AY2026"}
+        {tier.source_url && (
+          <>
+            ,{" "}
+            <a href={tier.source_url} target="_blank" rel="noreferrer" className="underline">
+              source
+            </a>
+          </>
+        )}
+        ). Need-based awards that don&apos;t state an income limit are checked against these tiers.
+      </span>
+    </p>
+  );
+}
+
+function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; note: string | null }) {
+  if (state === "loading")
+    return (
+      <p className="text-sm text-muted flex items-center gap-2" role="status">
+        <span aria-hidden className="inline-block size-2 rounded-full bg-accent animate-pulse" />
+        AI advisor is reading your top matches against their criteria…
+      </p>
+    );
+  if (state === "off")
+    return note ? <p className="text-xs text-muted">AI advisor not used: {note}.</p> : null;
+  const ai = data.ai;
+  if (!ai?.used) return null;
+  return (
+    <p className="text-sm text-muted" role="status">
+      ✦ Ranked by the AI advisor ({ai.shortlist_size} best matches reviewed{ai.cached ? ", cached" : ""})
+      {ai.demoted ? `. ${ai.demoted} moved to “needs more info” because the source states a rule we hadn't checked.` : "."}
+    </p>
+  );
+}
 
 function Shell({ children }: { children: React.ReactNode }) {
   return <div className="mx-auto max-w-3xl px-4 py-8 space-y-6">{children}</div>;

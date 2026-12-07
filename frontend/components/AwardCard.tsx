@@ -7,6 +7,8 @@ import { formatAmount, institutionLabel } from "@/lib/format";
 import { BondBadge, DeadlineBadge, StatusChip, TypeBadge } from "./Badges";
 import { AdvisorPanel } from "./AgentPanels";
 
+const FIT_TEXT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit", weak: "Weak fit" } as const;
+
 export function AwardCard({ award, result, rank }: { award: AwardRecord; result: MatchResult; rank?: number }) {
   const [open, setOpen] = useState(false);
   const fails = result.reasons.filter((r) => r.startsWith("✗"));
@@ -42,6 +44,18 @@ export function AwardCard({ award, result, rank }: { award: AwardRecord; result:
         <DeadlineBadge award={award} />
         <BondBadge award={award} />
       </div>
+
+      {result.ai && (
+        <div className="rounded-xl bg-surface-2/60 p-3 text-sm space-y-1">
+          <p>
+            <span className="font-medium">✦ {FIT_TEXT[result.ai.fit]}:</span> {result.ai.reason}
+          </p>
+          {result.ai.watch_out && <p className="text-muted">Watch out: {result.ai.watch_out}</p>}
+          {result.ai.demoted && (
+            <p className="text-info">Moved to &quot;needs more info&quot;: the source states a rule our checks didn&apos;t cover.</p>
+          )}
+        </div>
+      )}
 
       {result.status === "does_not_meet" && fails.length > 0 && (
         <p className="text-sm text-no">{fails.map((f) => f.slice(2)).join(" · ")}</p>

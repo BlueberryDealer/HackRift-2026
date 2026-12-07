@@ -23,7 +23,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -67,7 +69,8 @@
       "SUSS full-time page still shows pre-AY2026 tiers (PCI <= S$750 / S$1,100); MOE and NUS/SMU pages show AY2026 tiers",
       "NTU lets part-time students apply for HEB only",
       "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "academic_year": "From Academic Year 2026/2027 onwards",
@@ -77,7 +80,8 @@
       "duration_years": "Award is tenable for one year. A fresh application is required each academic year.",
       "stacking": "Recipient must not concurrently hold the Higher Education Bursary with the Higher Education Community Bursary",
       "enrolment_status": "Singapore Citizen undergraduates enrolled in full-time undergraduate programmes",
-      "provider": "co-funded by the Government, Community Development Council (CDC) and Citizens' Consultative Committee (CCC)"
+      "provider": "co-funded by the Government, Community Development Council (CDC) and Citizens' Consultative Committee (CCC)",
+      "programmes": "Singapore Citizen undergraduates enrolled in full-time undergraduate programmes"
     },
     "confidence_by_field": {
       "academic_year": 0.85,
@@ -87,7 +91,8 @@
       "duration_years": 0.85,
       "stacking": 0.85,
       "enrolment_status": 0.85,
-      "provider": 0.85
+      "provider": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -114,7 +119,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "ANY",
@@ -157,7 +164,8 @@
       "lower-income students are routed to HECB; the matcher should not show both",
       "SMU page frames these as Tier 1/2 while MOE calls them Tier 3/4; numbers agree",
       "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "eligibility": "monthly household per capita income* (PCI) is S$3,000 and below",
@@ -167,7 +175,8 @@
       "duration_years": "Award is tenable for one year.",
       "stacking": "Recipient must not concurrently hold the Higher Education Bursary with the",
       "enrolment_status": "enrolled in full-time undergraduate programmes",
-      "provider": "The Higher Education Bursary is funded by the Singapore government"
+      "provider": "The Higher Education Bursary is funded by the Singapore government",
+      "programmes": "enrolled in full-time undergraduate programmes"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
@@ -177,7 +186,8 @@
       "duration_years": 0.85,
       "stacking": 0.85,
       "enrolment_status": 0.85,
-      "provider": 0.85
+      "provider": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -221,7 +231,8 @@
       "bond/service obligation applies to some students but years are not on the overview page (check bond-matters page)",
       "near-universal subsidy: show as context, not as a top-5 pick",
       "degree holders cannot receive TG for another degree",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "programmes still unknown: source restricts programmes without naming them ('selected')"
     ],
     "evidence_by_field": {
       "citizenship": "Eligible Singapore Citizens (SC), Singapore Permanent Residents (PR) and international students (IS)",
@@ -260,7 +271,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -292,7 +305,8 @@
       "bona fide residents with a Singapore Citizen parent also qualify",
       "SUSS page shows older cap (PCI <= S$2,000, 3 tiers); NUS page shows AY2026/27 cap S$2,400",
       "must be receiving MOE Tuition Grant",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "race": "Race or the first component of the double-barrelled race stated in the student's NRIC is MALAY",
@@ -300,7 +314,8 @@
       "amount": "100% subsidy of tuition fees if PCI is S$1,700 and below;",
       "enrolment_status": "Students pursuing their first degree on a full-time basis",
       "citizenship": "Singapore Citizens or bona fide residents of Singapore with one parent",
-      "provider": "Yayasan MENDAKI will release the application results"
+      "provider": "Yayasan MENDAKI will release the application results",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "race": 0.85,
@@ -308,7 +323,8 @@
       "amount": 0.85,
       "enrolment_status": 0.85,
       "citizenship": 0.85,
-      "provider": 0.85
+      "provider": 0.85,
+      "programmes": 0.6
     }
   },
   {
@@ -336,7 +352,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -363,7 +381,8 @@
       "must have applied for MOE/HECB-type assistance first",
       "university closing date not stated",
       "application portal srm.siet.sg (not verified)",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen or Permanent Resident of Indian/other South Asian origins",
@@ -371,7 +390,8 @@
       "eligibility": "$1,600 per month or below",
       "amount": "$250/month up to 9 months",
       "enrolment_status": "Full-time student in a post-secondary educational institution.",
-      "merit_requirements": "Applicants are required to attend at least 1 SINDA programme in a year."
+      "merit_requirements": "Applicants are required to attend at least 1 SINDA programme in a year.",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -379,7 +399,8 @@
       "eligibility": 0.85,
       "amount": 0.85,
       "enrolment_status": 0.85,
-      "merit_requirements": 0.85
+      "merit_requirements": 0.85,
+      "programmes": 0.6
     }
   },
   {
@@ -413,10 +434,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "all": null,
@@ -452,7 +475,9 @@
       "race requirement not stated on the form page; the scheme is run by the Eurasian Association",
       "income test wording is ambiguous (household income vs PCI): stored as OR, confirm",
       "applicants must have completed Polytechnic or JC",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "citizenship": "Applicants must be Singapore Citizens.",
@@ -461,7 +486,9 @@
       "application_deadline": "The closing date for submission is 31st May 2025.",
       "stacking": "Recipients of other Scholarships are NOT eligible to apply.",
       "required_documents": "Birth Certificate and NRIC of applicant",
-      "duration_years": "capped at S$10,000 per year, thus S$30,000 in total for 3 years"
+      "duration_years": "capped at S$10,000 per year, thus S$30,000 in total for 3 years",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -470,7 +497,9 @@
       "application_deadline": 0.85,
       "stacking": 0.85,
       "required_documents": 0.85,
-      "duration_years": 0.85
+      "duration_years": 0.85,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {

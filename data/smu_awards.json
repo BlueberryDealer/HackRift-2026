@@ -23,7 +23,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -65,7 +67,8 @@
       "bond_years": "Bond-free, with no additional interviews required",
       "stacking": "After taking into account all scholarships, bursaries and other grants received",
       "application_open": "15 January 2027 – 2 March 2027",
-      "application_deadline": "15 January 2027 – 2 March 2027"
+      "application_deadline": "15 January 2027 – 2 March 2027",
+      "programmes": "Full-time undergraduates enrolled in any degree programme"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -75,7 +78,8 @@
       "bond_years": 0.85,
       "stacking": 0.85,
       "application_open": 0.85,
-      "application_deadline": 0.85
+      "application_deadline": 0.85,
+      "programmes": 0.85
     }
   },
   {
@@ -102,7 +106,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -126,14 +132,16 @@
       "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
       "amount": "$10,508 (towards subsidised tuition fee)",
       "duration_years": "Tenable for one year of study",
-      "stacking": "May be in concurrent receipt of a government bursary"
+      "stacking": "May be in concurrent receipt of a government bursary",
+      "programmes": "Full-time undergraduates enrolled in any degree programme"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
       "enrolment_status": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.85
     }
   },
   {
@@ -160,7 +168,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -184,14 +194,16 @@
       "enrolment_status": "Full-time undergraduates enrolled in any degree programme",
       "amount": "$5,600 (towards subsidised tuition fee)",
       "duration_years": "Tenable for one year of study",
-      "stacking": "May be in concurrent receipt of a government bursary"
+      "stacking": "May be in concurrent receipt of a government bursary",
+      "programmes": "Full-time undergraduates enrolled in any degree programme"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
       "enrolment_status": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.85
     }
   },
   {
@@ -220,7 +232,9 @@
       "Singapore Permanent Resident",
       "Foreigner"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -255,7 +269,8 @@
       "must have used loans/subsidies up to 90% of tuition",
       "apply 1 Jan-31 Mar (matriculated) or by 31 May (prospective); year not stated",
       "refund if student withdraws",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen, Permanent Resident, Foreigner",
@@ -264,7 +279,8 @@
       "eligibility": "Tier 3A PCI between $1,876 and $2,500 or GHI between $7,501 and $10,000",
       "amount": "SMU Study Award Tier 1: $1,800 (cash allowance), tenable for one year of study",
       "duration_years": "tenable for one year of study",
-      "stacking": "covering tuition fee and a monthly/annual living allowance is not eligible"
+      "stacking": "covering tuition fee and a monthly/annual living allowance is not eligible",
+      "programmes": "full-time undergraduate students"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -273,7 +289,8 @@
       "eligibility": 0.7,
       "amount": 0.85,
       "duration_years": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -719,7 +736,9 @@
       "note": null
     },
     "duration_years": 4.0,
-    "citizenship": null,
+    "citizenship": [
+      "ANY"
+    ],
     "programmes": [
       "Law"
     ],
@@ -744,7 +763,8 @@
       "income cap = the prevailing government bursary income tiers, stated as gross household income (not a number on this page)",
       "'Priority for Singapore Citizens': not restricted to SC, so citizenship is left null",
       "income test is household income (not per capita) per the page",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "Singapore Citizens get priority"
     ],
     "evidence_by_field": {
       "amount": "$13,000 per year (towards subsidised tuition fee)",
@@ -754,7 +774,8 @@
       "study_year": "Full-time first year undergraduates from the Yong Pung How School of Law",
       "merit_requirements": "With preference for students who demonstrate involvement and/or interest in pro bono work or improving access to justice.",
       "eligibility": "With demonstrated financial needs (gross monthly household income not exceeding the prevailing income tiers to qualify for government bursaries)",
-      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+      "stacking": "May be in concurrent receipt of a government bursary, subject to fulfilment of its eligibility criteria / The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University",
+      "citizenship": "'Priority for Singapore Citizens' (a priority, not a restriction)"
     },
     "confidence_by_field": {
       "amount": 0.95,
@@ -764,7 +785,8 @@
       "study_year": 0.9,
       "merit_requirements": 0.85,
       "eligibility": 0.6,
-      "stacking": 0.9
+      "stacking": 0.9,
+      "citizenship": 0.7
     }
   },
   {
@@ -2818,7 +2840,7 @@
     ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -2834,7 +2856,8 @@
     "review_status": "approved",
     "warnings": [
       "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "amount": "The Scholarship will fund the recipient’s annual subsidised tuition fee and an additional $10,000 towards living expenses per annum",
@@ -2843,7 +2866,8 @@
       "programmes": "Offered admission to or enrolled in the four-year Bachelor of Laws programme at SMU",
       "merit_requirements": "Possess good academic achievements and have performed well during the University’s admissions tests and interviews.",
       "eligibility": "Demonstrated financial need (not exceeding the gross monthly household per capita income in accordance with the prevailing income level for government-funded bursaries)",
-      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University"
+      "stacking": "The Recipient must not hold any other awards of similar nature during the tenure of the Award, except with the prior written approval of the University",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "amount": 0.8,
@@ -2852,7 +2876,8 @@
       "programmes": 0.85,
       "merit_requirements": 0.85,
       "eligibility": 0.6,
-      "stacking": 0.9
+      "stacking": 0.9,
+      "enrolment_status": 0.6
     }
   },
   {

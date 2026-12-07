@@ -1,7 +1,8 @@
 import "server-only";
 import { readFileSync } from "node:fs";
 import path from "node:path";
-import { UNIVERSITIES, type AwardRecord, type FormOptions, type University } from "./types";
+import { normaliseCluster } from "./mockMatch";
+import { UNIVERSITIES, type AwardRecord, type FormOptions, type MoeTiers, type ProgrammeClusters, type University } from "./types";
 
 // Draft only: reads the JSON files in /data directly. The database Mowli is building
 // follows the same shape, so this file is the only thing to replace later.
@@ -38,6 +39,22 @@ export function getStats() {
   return { total: awards.length, by_institution };
 }
 
+let clusterCache: ProgrammeClusters | null = null;
+
+/** Programme -> course cluster lookup, shared with the backend. */
+export function getProgrammeClusters(): ProgrammeClusters {
+  clusterCache ??= JSON.parse(readFileSync(path.join(DATA_DIR, "programme_clusters.json"), "utf-8")) as ProgrammeClusters;
+  return clusterCache;
+}
+
+let moeCache: MoeTiers | null = null;
+
+/** MOE AY2026 government bursary tiers (data/moe_bursary_tiers.json, shared with the backend). */
+export function getMoeTiers(): MoeTiers {
+  moeCache ??= JSON.parse(readFileSync(path.join(DATA_DIR, "moe_bursary_tiers.json"), "utf-8")) as MoeTiers;
+  return moeCache;
+}
+
 export function getAward(id: string): AwardRecord | undefined {
   return getAwards().find((a) => a.id === id);
 }
@@ -49,7 +66,7 @@ export function getFormOptions(): FormOptions {
   >;
   const clusters = new Set<string>();
   for (const a of getAwards()) {
-    for (const c of a.course_clusters ?? []) if (c !== "ANY") clusters.add(c);
+    for (const c of a.course_clusters ?? []) if (c !== "ANY") clusters.add(normaliseCluster(c, getProgrammeClusters()));
     if (a.institution === "ANY") continue;
     for (const p of a.programmes ?? []) if (p !== "ANY") programmes[a.institution].add(p);
   }

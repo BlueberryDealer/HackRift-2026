@@ -103,6 +103,7 @@ export interface StudentProfile {
   gender?: Gender | null; // optional; only used for gender-restricted awards
   course_cluster?: string | null; // optional; only some (SIT) awards name clusters
   gpa?: number | null; // optional; on the student's own uni's scale (SMU rules use 4.0)
+  highlights?: string | null; // optional free text (CCAs, leadership, volunteering). Only the AI step reads it; never affects eligibility
 }
 
 // ---------- the contract the FastAPI POST /match should return ----------
@@ -114,10 +115,32 @@ export interface MatchResult {
   score: number;
   reasons: string[]; // why it meets / doesn't meet
   missing: string[]; // what we'd need to know to decide
+  ai?: AIReview | null; // set by the backend's Claude step for shortlisted awards
+}
+
+/** Claude's view of one shortlisted award, after the backend validated it (backend/scholaria/models.py). */
+export interface AIReview {
+  fit: "strong" | "good" | "possible" | "weak";
+  reason: string;
+  soft_criteria: { criterion: string; verdict: "likely_meets" | "unlikely" | "unknown"; reason: string }[];
+  missed_rules: { criterion: string; quote: string; verdict: "not_met" | "unclear" }[];
+  watch_out: string | null;
+  demoted: boolean; // was likely meets; a rule quoted from the source moved it to needs info
+}
+
+export interface AIInfo {
+  used: boolean;
+  model?: string | null;
+  cached?: boolean;
+  shortlist_size?: number;
+  demoted?: number;
+  dropped_ids?: number;
+  note?: string | null;
 }
 
 export interface MatchResponse {
   pci_monthly_sgd: number | null;
+  moe_tier?: MoeTier | null;
   /** Only awards that aren't does_not_meet: every likely_meets first, then needs_info. Top 5 = first 5. */
   results: MatchResult[];
   counts: {
@@ -132,6 +155,33 @@ export interface MatchResponse {
   };
   awards: Record<string, AwardRecord>; // only the records referenced in results
   engine: "mock" | "backend";
+  ai?: AIInfo | null; // null/missing = the AI step didn't run (mock matcher, or ai=0)
+}
+
+/** data/moe_bursary_tiers.json (shared with the backend). */
+export interface MoeTiers {
+  academic_year: string;
+  source_url: string;
+  tiers: { tier: number; pci_max: number; ghi_max: number }[];
+  need_score_by_tier: Record<string, number>;
+  need_based_text: { match: string; soft: string };
+}
+
+/** The student's MOE government bursary tier. null in MatchResponse = can't tell (no income given). */
+export interface MoeTier {
+  tier: number | null; // 1-4; null = above every tier
+  basis: "pci" | "ghi" | null;
+  eligible: boolean;
+  pci_monthly_sgd: number | null;
+  ghi_monthly_sgd: number | null;
+  academic_year: string | null;
+  source_url: string | null;
+}
+
+/** data/programme_clusters.json (shared with the backend). */
+export interface ProgrammeClusters {
+  cluster_aliases: Record<string, string>; // lower-case key -> canonical cluster name
+  universities: Record<string, { keywords: string[]; clusters: string[] }[]>; // first rule whose keyword is in the programme name wins
 }
 
 export interface FormOptions {

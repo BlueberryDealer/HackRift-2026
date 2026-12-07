@@ -33,7 +33,11 @@ The profile is kept in `sessionStorage` (this tab only) and is never put in a UR
 | `app/api/awards/[id]`, `app/api/options` → `lib/awards.ts` (reads `../data/*_awards.json`) | FastAPI reading the database |
 | `app/awards/[id]/page.tsx` calls `getAward()` directly | `fetch` from `GET /api/awards/{id}` |
 
-The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfile`, `MatchResponse`). The backend should return the same shapes, then set `NEXT_PUBLIC_API_URL=http://localhost:8000` in `frontend/.env.local`.
+The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfile`, `MatchResponse`).
+
+**The backend exists now** (`backend/`). Set `BACKEND_URL=http://localhost:8000` (shell or `frontend/.env.local`) and `app/api/match` forwards to FastAPI; without it, or if the backend is unreachable, it falls back to `lib/mockMatch.ts`. The results page asks for the rules-only ranking first (`?ai=0`), then the Claude-reranked one (`?ai=1`), and shows Claude's reason on each card. Use `BACKEND_URL`, not `NEXT_PUBLIC_API_URL`: the backend doesn't serve `/api/options`.
+
+`lib/mockMatch.ts` and `backend/scholaria/rules/` must give identical results. `lib/parity.dump.test.ts` writes the fixture the backend's parity test checks (`PARITY=1 npx vitest run lib/parity.dump.test.ts`).
 
 `lib/types.ts` mirrors `scripts/award_schema.py`. If the schema changes, update both.
 
@@ -43,6 +47,7 @@ The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfil
 - Each check is meets / doesn't meet / unknown. Any "doesn't meet" → **doesn't meet**; otherwise any unknown → **needs more info**; only all-known → **likely meets**.
 - Citizenship or programme not stated on the source (`null`) → needs info, never likely meets. Year, enrolment and course cluster are only checked when the source states them.
 - Citizenship labels are parsed one by one: Singapore Citizen / Singaporean, PR / Permanent Resident, a named nationality (e.g. Malaysian), ASEAN, Asian, or any international student. International students pick a nationality on the form; if it isn't given, nationality-specific awards are needs info. A label the matcher can't read (e.g. a bare "Indian") is needs info for everyone.
+- Course clusters: an award with no named programmes but named clusters ("any Engineering programme") is decided by the student's cluster: match → can be likely meets, other cluster → doesn't meet. The student's cluster is the one they picked, else worked out from their programme with `data/programme_clusters.json` (shared with the backend); only if neither is available is the award hidden. A programme in two clusters (Computer Engineering) against a one-cluster award gives needs info. If the page says "selected" programmes, a matching cluster still gives needs info. Cluster labels are normalised ("ICT" = "Infocomm Technology").
 - Housing labels are compared by flat type ("HDB 3 room" on the form matches "HDB 3-room" in the data).
 - Gender is optional. Gender-restricted awards (e.g. female-only, field `gender`) don't meet for other genders, and are left out entirely if the student doesn't give a gender.
 - GPA and course cluster are optional form fields. Left blank, awards that need them are needs info.

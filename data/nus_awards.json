@@ -20,8 +20,14 @@
       "note": "need-assessed; NUS overview lists 'from S$1,500'"
     },
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -80,21 +86,27 @@
       "income caps come from the NUS financial aid overview page, not this page",
       "Concurrent Degree Programme students not eligible",
       "must be offered (and not have rejected) the MOE Tuition Grant",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "international students must hold the MOE Tuition Grant",
+      "Concurrent Degree Programme students are not eligible"
     ],
     "evidence_by_field": {
       "enrolment_status": "Financially needy full-time undergraduates",
       "amount": "The bursary quantum is assessed based on the financial needs of the applicant.",
       "duration_years": "A bursary is tenable for up to one year.",
       "stacking": "Recipient must not hold any other scholarships, bursaries or free aid without prior approval from the University.",
-      "eligibility": "Undergraduate students who are offered and have not rejected the Ministry of Education (MOE) Tuition Grant"
+      "eligibility": "Undergraduate students who are offered and have not rejected the Ministry of Education (MOE) Tuition Grant",
+      "citizenship": "\"Singapore Citizen or Singapore Permanent Resident with gross monthly household per capita income (PCI) up to S$3,500; or International Student with PCI up to S$1,875\" (NUS Financial Aid eligibility, shared terms; matches this record's eligibility tree) [source: https://nus.edu.sg/oam/financial-aid/overview-eligibility/full-time-undergraduates]",
+      "programmes": "Financially needy full-time undergraduates"
     },
     "confidence_by_field": {
       "enrolment_status": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
       "stacking": 0.85,
-      "eligibility": 0.75
+      "eligibility": 0.75,
+      "citizenship": 0.75,
+      "programmes": 0.6
     }
   },
   {
@@ -121,7 +133,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -142,21 +156,24 @@
     "warnings": [
       "PCI <= S$750 matches the pre-AY2026 HECB Tier 1; may be updated for AY2026",
       "unused funds lapse on graduation",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "citizenship": "Needy full-time Singapore Citizen undergraduate students",
       "enrolment_status": "Needy full-time Singapore Citizen undergraduate students",
       "eligibility": "monthly household per capita income (PCI) is not more than S$750",
       "amount": "provides S$10,000 to top up existing financial aid schemes",
-      "stacking": "Recipients are allowed to concurrently hold the Opportunity Enhancement Grant with all University-administered"
+      "stacking": "Recipients are allowed to concurrently hold the Opportunity Enhancement Grant with all University-administered",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
       "enrolment_status": 0.85,
       "eligibility": 0.85,
       "amount": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.6
     }
   },
   {
@@ -180,7 +197,11 @@
       "note": "at least S$3,950 a year, half each semester"
     },
     "duration_years": 1.0,
-    "citizenship": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "International Student"
+    ],
     "programmes": null,
     "course_clusters": null,
     "study_year": null,
@@ -199,19 +220,23 @@
       "only for students reading the College Programme and living at NUSC Residences, CAPT, RC4, Ridge View RC, Acacia College or Tembusu College",
       "income threshold not stated (need-assessed)",
       "offered from July onwards; year not stated",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "citizenship from the NUS shared financial-aid default; the scheme page itself is silent",
+      "programmes still unknown: source restricts programmes without naming them ('only for students reading')"
     ],
     "evidence_by_field": {
       "enrolment_status": "Financially needy full-time undergraduates",
       "amount": "The value of each bursary is at least S$3,950 per annum.",
       "duration_years": "The award is tenable for one year and a fresh application is required each academic year.",
-      "stacking": "The recipient must not concurrently hold the Residential College Bursary with any other bursary"
+      "stacking": "The recipient must not concurrently hold the Residential College Bursary with any other bursary",
+      "citizenship": "Scheme page states no citizenship rule; NUS shared financial-aid eligibility: \"Singapore Citizen or Singapore Permanent Resident ... or International Student\" (shared terms default) [source: https://nus.edu.sg/oam/financial-aid/overview-eligibility/full-time-undergraduates]"
     },
     "confidence_by_field": {
       "enrolment_status": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "citizenship": 0.65
     }
   },
   {
@@ -238,7 +263,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -265,7 +292,8 @@
       "application dates are on a separate page",
       "income threshold not stated, but a financial aid application is required",
       "for incoming freshmen only",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizens",
@@ -276,7 +304,8 @@
       "merit_requirements": "maintains a Grade Point Average (GPA) of at least 3.50",
       "stacking": "may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance",
       "required_documents": "Submit one Referee Recommendation Form online",
-      "provider": "funded by United Overseas Bank Limited"
+      "provider": "funded by United Overseas Bank Limited",
+      "programmes": "full-time undergraduate programme at NUS"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -287,7 +316,8 @@
       "merit_requirements": 0.85,
       "stacking": 0.85,
       "required_documents": 0.85,
-      "provider": 0.85
+      "provider": 0.85,
+      "programmes": 0.7
     }
   },
   {

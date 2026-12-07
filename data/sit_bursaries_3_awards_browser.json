@@ -1,0 +1,3429 @@
+[
+  {
+    "id": "sit-loyang-tua-pek-kong-george-peh-bursary",
+    "name": "Loyang Tua Pek Kong - George Peh Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/loyang-tua-pek-kong-george-peh-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mtech-bursary",
+    "name": "M.Tech Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mtech-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": [
+      "Infocomm Technology"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "course_clusters": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme in Information and Communications Technology",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme in Information and Communications Technology"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-manak-madhubala-maheshwari-bursary",
+    "name": "Manak & Madhubala Maheshwari Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/manak-madhubala-maheshwari-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-marina-bay-sands-bursary",
+    "name": "Marina Bay Sands Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/marina-bay-sands-bursary-1",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Business in Hospitality and Tourism Management (HTM) with Honours"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving students pursuing the full-time Bachelor of Business in Hospitality and Tourism Management (HTM) with Honours undergraduate degree programme",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing the full-time Bachelor of Business in Hospitality and Tourism Management (HTM) with Honours undergraduate degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-masonic-charitable-fund-endowment-bursary",
+    "name": "Masonic Charitable Fund Endowment Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/masonic-charitable-fund-endowment-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving students pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mdm-leow-sik-kee-bursary",
+    "name": "Mdm Leow Sik Kee Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mdm-leow-sik-kee-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Nursing",
+      "Allied Health"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "support deserving students who are enrolled in the Nursing and Allied Health degree programmes offered by the Institute"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9
+    }
+  },
+  {
+    "id": "sit-metcore-international-bursary",
+    "name": "Metcore International Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/metcore-international-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Naval Architecture and Marine Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the Naval Architecture and Marine Engineering undergraduate degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9
+    }
+  },
+  {
+    "id": "sit-mhc-meek-lowly-ode-art-dr-ng-choon-hee-bursary",
+    "name": "MHC – Meek & Lowly – Ode to Art & Dr Ng Choon Hee Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mhc-meek-lowly-ode-art-dr-ng-choon-hee-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page says 'selected' programmes but does not name them; programmes left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing selected full-time undergraduate degrees"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mingde-foundation-bursary",
+    "name": "Mingde Foundation Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mingde-foundation-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any full-time undergraduate degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mohamed-abdul-jaleel-bursary",
+    "name": "Mohamed Abdul Jaleel Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mohamed-abdul-jaleel-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8
+    }
+  },
+  {
+    "id": "sit-mok-hon-yong-bursary",
+    "name": "Mok Hon Yong Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mok-hon-yong-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any of the full-time undergraduate degree programmes"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-moses-sandra-ruth-bursary",
+    "name": "Moses Sandra Ruth Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/moses-sandra-ruth-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mr-and-mrs-jonathan-lee-bursary",
+    "name": "Mr and Mrs Jonathan Lee Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-and-mrs-jonathan-lee-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any full-time undergraduate degree programme offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mr-mrs-victor-khoo-sh-bursary",
+    "name": "Mr. & Mrs Victor Khoo S.H. Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-mrs-victor-khoo-sh-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any one of the full-time undergraduate degree programmes"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-mr-mrs-victor-khoo-bursary",
+    "name": "Mr. & Mrs. Victor Khoo Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/mr-mrs-victor-khoo-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": [
+      "Health and Social Sciences"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "course_clusters": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences (HSS) cluster",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences (HSS) cluster"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-nam-lee-pressed-metal-bursary",
+    "name": "Nam Lee Pressed Metal Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nam-lee-pressed-metal-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Civil Engineering",
+      "Mechanical Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing either the full-time Civil Engineering or Mechanical Engineering undergraduate degree programmes",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing either the full-time Civil Engineering or Mechanical Engineering undergraduate degree programmes"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-nebulas-tree-bursary",
+    "name": "Nebulas Tree Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nebulas-tree-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page says 'selected' programmes but does not name them; programmes left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing selected full-time undergraduate degrees"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-neil-sunshine-bursary",
+    "name": "Neil Sunshine Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/neil-sunshine-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Science with Honours in Physiotherapy",
+      "Bachelor of Science with Honours in Occupational Therapy",
+      "Bachelor of Science with Honours in Dietetics and Nutrition",
+      "Bachelor of Science with Honours in Speech and Language Therapy"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving Year 1 undergraduates pursuing the following full-time degree programmes",
+      "enrolment_status": "financially disadvantaged and deserving Year 1 undergraduates pursuing the following full-time degree programmes",
+      "study_year": "financially disadvantaged and deserving Year 1 undergraduates pursuing the following full-time degree programmes"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.9
+    }
+  },
+  {
+    "id": "sit-netlink-trust-bursary",
+    "name": "NetLink Trust Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/netlink-trust-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8
+    }
+  },
+  {
+    "id": "sit-ng-sheng-poh-and-quek-siew-keow-bursary",
+    "name": "Ng Sheng Poh and Quek Siew Keow Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ng-sheng-poh-and-quek-siew-keow-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-nippon-express-bursary",
+    "name": "Nippon Express Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/nippon-express-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-obayashi-singapore-bursary",
+    "name": "Obayashi Singapore Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/obayashi-singapore-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Engineering with Honours in Civil Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the full-time Bachelor of Engineering with Honours in Civil Engineering degree programme",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing the full-time Bachelor of Engineering with Honours in Civil Engineering degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-ocean-tankers-bursary",
+    "name": "Ocean Tankers Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ocean-tankers-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Marine Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing a full-time Marine Engineering degree programme",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time Marine Engineering degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-octava-foundation-study-grant",
+    "name": "Octava Foundation Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/octava-foundation-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing full-time undergraduate degrees at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-onemt-bursary",
+    "name": "OneMT Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/onemt-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Computer Science in Real-Time Interactive Simulation",
+      "Computer Science in Interactive Media and Game Development",
+      "User Experience and Game Design",
+      "Digital Art and Animation"
+    ],
+    "course_clusters": [
+      "Infocomm Technology"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the Computer Science in Real-Time Interactive Simulation, Computer Science in Interactive Media and Game Development, User Experience and Game Design or Digital Art and Animation, full-time undergraduate degree programmes under the Infocomm Technology Cluster",
+      "course_clusters": "financially disadvantaged and deserving undergraduates pursuing the Computer Science in Real-Time Interactive Simulation, Computer Science in Interactive Media and Game Development, User Experience and Game Design or Digital Art and Animation, full-time undergraduate degree programmes under the Infocomm Technology Cluster",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing the Computer Science in Real-Time Interactive Simulation, Computer Science in Interactive Media and Game Development, User Experience and Game Design or Digital Art and Animation, full-time undergraduate degree programmes under the Infocomm Technology Cluster"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-ong-wee-seng-bursary",
+    "name": "Ong Wee Seng Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ong-wee-seng-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Nursing",
+      "Allied Health"
+    ],
+    "course_clusters": [
+      "Health and Social Sciences"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing any full-time Nursing and Allied Health degree programmes under the Health and Social Sciences (HSS) cluster",
+      "course_clusters": "financially disadvantaged and deserving undergraduates pursuing any full-time Nursing and Allied Health degree programmes under the Health and Social Sciences (HSS) cluster",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any full-time Nursing and Allied Health degree programmes under the Health and Social Sciences (HSS) cluster"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-play-lam-family-fund-bursary",
+    "name": "P.L.A.Y. Lam Family Fund Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/play-lam-family-fund-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-pascal-industries-bursary",
+    "name": "Pascal Industries Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pascal-industries-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Engineering with Honours in Mechanical Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the full-time Bachelor of Engineering with Honours in Mechanical Engineering degree programme",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing the full-time Bachelor of Engineering with Honours in Mechanical Engineering degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-paul-tseng-study-grant",
+    "name": "Paul Tseng Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/paul-tseng-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-pei-hwa-foundation-bursary",
+    "name": "Pei Hwa Foundation Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pei-hwa-foundation-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8
+    }
+  },
+  {
+    "id": "sit-peter-wong-tat-tak-bursary",
+    "name": "Peter Wong Tat Tak Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/peter-wong-tat-tak-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-phua-foundation-bursary",
+    "name": "Phua Foundation Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/phua-foundation-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": [
+      "Health and Social Sciences"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "course_clusters": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences Cluster",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences Cluster"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-ppc-building-services-bursary",
+    "name": "PPC Building Services Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ppc-building-services-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-pung-gek-tiang-memorial-bursary",
+    "name": "Pung Gek Tiang Memorial Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/pung-gek-tiang-memorial-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any full-time undergraduate degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-ramnarayan-family-bursary",
+    "name": "Ramnarayan Family Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ramnarayan-family-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": [
+      "Engineering",
+      "Infocomm Technology"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "course_clusters": "financially disadvantaged and deserving undergraduates pursuing any of the full-time undergraduate degree programmes under the Engineering or Infocomm Technology Clusters",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any of the full-time undergraduate degree programmes under the Engineering or Infocomm Technology Clusters"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-resilience-study-grant",
+    "name": "Resilience Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/resilience-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving students pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-richport-technology-bursary",
+    "name": "Richport Technology Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/richport-technology-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing any full-time degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-roger-chia-bursary",
+    "name": "Roger Chia Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/roger-chia-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-rotary-club-bugis-junction-bursary",
+    "name": "Rotary Club of Bugis Junction Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-bugis-junction-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-rotary-club-garden-city-bursary",
+    "name": "Rotary Club of Garden City Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-garden-city-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-rotary-club-jurong-town-bursary",
+    "name": "Rotary Club of Jurong Town Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-club-jurong-town-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Nursing"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged but worthy undergraduates pursuing a full-time degree programme in Nursing",
+      "enrolment_status": "financially disadvantaged but worthy undergraduates pursuing a full-time degree programme in Nursing"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-rotary-engineering-bursary",
+    "name": "Rotary Engineering Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/rotary-engineering-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-royal-insignia-bursary",
+    "name": "Royal Insignia Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/royal-insignia-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Business in Communication and Digital Media",
+      "Bachelor of Engineering with Honours in Mechanical Design and Manufacturing Engineering",
+      "Bachelor of Engineering with Honours in Mechanical Engineering",
+      "Bachelor of Fine Arts in Digital Art and Animation"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the following full-time degree programmes",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing the following full-time degree programmes"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-ss-jhunjhnuwala-naumi-hotel-bursary",
+    "name": "S.S. Jhunjhnuwala - Naumi Hotel Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ss-jhunjhnuwala-naumi-hotel-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "Female undergraduates only; the schema has no gender field, so the matcher must check this by hand.",
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving female undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-sampan-aspire-sit-bursary",
+    "name": "Sampan Aspire SIT Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sampan-aspire-sit-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-samwoh-corporation-bursary",
+    "name": "Samwoh Corporation Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/samwoh-corporation-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "deserving undergraduates in financial need pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-samwoh-corporation-global-immersion-study-grant",
+    "name": "Samwoh Corporation Global Immersion Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/samwoh-corporation-global-immersion-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Civil Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "The name points to global immersion trips, but the page does not say the grant is limited to them.",
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "support financially disadvantaged students and recognise deserving students who are pursuing a full-time undergraduate degree in civil engineering",
+      "enrolment_status": "support financially disadvantaged students and recognise deserving students who are pursuing a full-time undergraduate degree in civil engineering"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-san-yuan-study-grant",
+    "name": "San Yuan Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/san-yuan-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 5000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "per academic year; recipients may re-apply in a later year"
+    },
+    "duration_years": 1.0,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "BSc (Hons) Dietetics and Nutrition",
+      "Bachelor of Food Technology with Honours",
+      "BSc (Hons) Digital Communications and Integrated Media",
+      "Bachelor of Business Administration Food Business Management (Baking and Pastry Arts)",
+      "Bachelor of Business Administration Food Business Management (Culinary Arts)"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1100
+    },
+    "merit_requirements": [
+      "outstanding academic results as the Institute may in its sole discretion determine"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "may not accept other grants, but may hold other scholarships, bursaries or awards at the same time"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "Each Grant, valued at $5,000, and is applicable for one (1) academic year.",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "The Recipients may not accept other grants but may accept other scholarships, bursaries or awards concurrently.",
+      "enrolment_status": "open to students pursuing any of the full-time undergraduate degree programmes that is offered by the Institute",
+      "amount": "Each Grant, valued at $5,000, and is applicable for one (1) academic year.",
+      "citizenship": "Are Singapore Citizens or Singapore Permanent Residents;",
+      "programmes": "Are pursuing any of the full-time undergraduate degree programmes offered by the Institute as follows: Bsc (Hons) Dietetics and Nutrition; or Bachelor of Food Technology with Honours; ...",
+      "eligibility": "Have a monthly household Per Capita Income (PCI) of less than or equal to $1,100.",
+      "merit_requirements": "Achieved outstanding academic results as the Institute may in its sole discretion determine;"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "enrolment_status": 0.9,
+      "amount": 0.95,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "eligibility": 0.95,
+      "merit_requirements": 0.6
+    }
+  },
+  {
+    "id": "sit-sanjeev-namath-bursary",
+    "name": "Sanjeev Namath Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sanjeev-namath-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Naval Architecture and Marine Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the Naval Architecture and Marine Engineering undergraduate degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9
+    }
+  },
+  {
+    "id": "sit-sarida-binte-sannie-bursary",
+    "name": "Sarida Binte Sannie Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sarida-binte-sannie-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-sc-mohan-pac-bursary",
+    "name": "SC Mohan PAC Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sc-mohan-pac-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a full-time degree programme at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-seagift-bursary",
+    "name": "Seagift Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/seagift-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Food Technology"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving undergraduates pursuing the Food Technology degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9
+    }
+  },
+  {
+    "id": "sit-severin-study-grant",
+    "name": "Severin Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/severin-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": [
+      "Health and Social Sciences"
+    ],
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "course_clusters": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences cluster",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences cluster"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "course_clusters": 0.85,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-shen-yuan-pai-and-julie-teo-lee-meng-bursary",
+    "name": "Shen Yuan Pai and Julie Teo Lee Meng Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/shen-yuan-pai-and-julie-teo-lee-meng-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-sheng-siong-group-bursary",
+    "name": "Sheng Siong Group Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sheng-siong-group-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8
+    }
+  },
+  {
+    "id": "sit-siew-wei-siew-yen-fund-bursary",
+    "name": "Siew Wei & Siew Yen Fund Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/siew-wei-siew-yen-fund-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page does not say full-time; enrolment_status left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8
+    }
+  },
+  {
+    "id": "sit-sim-family-bursary",
+    "name": "Sim Family Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sim-family-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes offered by the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-sing-lun-bursary",
+    "name": "Sing Lun Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/sing-lun-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged but deserving students pursuing a full-time undergraduate degree at the Singapore Institute of Technology (SIT)"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-singapore-concrete-institute-bursary",
+    "name": "Singapore Concrete Institute Bursary",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "bursary",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/singapore-concrete-institute-bursary",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": [
+      "Bachelor of Engineering with Honours in Civil Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "programmes": "financially disadvantaged and deserving students pursuing the full-time Bachelor of Engineering with Honours in Civil Engineering undergraduate degree programme",
+      "enrolment_status": "financially disadvantaged and deserving students pursuing the full-time Bachelor of Engineering with Honours in Civil Engineering undergraduate degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "programmes": 0.9,
+      "enrolment_status": 0.9
+    }
+  },
+  {
+    "id": "sit-singapore-contractors-association-study-grant",
+    "name": "Singapore Contractors Association Study Grant",
+    "institution": "SIT",
+    "institutions": null,
+    "provider": null,
+    "type": "grant",
+    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/singapore-contractors-association-study-grant",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": null,
+      "note": "SIT does not publish bursary amounts"
+    },
+    "duration_years": 1.0,
+    "citizenship": null,
+    "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "SIT donated-award terms: cannot also hold a scholarship/sponsorship that covers more than tuition in the same academic year; other combinations are approved case by case"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "need-based ('financially disadvantaged') but no income cap is stated on the page; the matcher should treat financial need as a soft criterion",
+      "page says 'selected' programmes but does not name them; programmes left null",
+      "amount not published: SIT bursary pages and the bursaries listing give no quantum, so amount is null",
+      "application dates not on the award page; SIT's 2026 financial-aid window was 1 Jul-31 Aug 2026 (closed)",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "duration_years": "This one-time Award is tenable for one academic year only. (shared Terms and Conditions page)",
+      "bond_years": "No bond is required of the recipient. (shared Terms and Conditions page, Donated Awards tab)",
+      "stacking": "not permitted to concurrently hold scholarships/sponsorships that offers coverage beyond than your tuition fees within the same Academic Year",
+      "enrolment_status": "financially disadvantaged and deserving undergraduates pursuing a building and construction related full-time degree programme"
+    },
+    "confidence_by_field": {
+      "duration_years": 0.9,
+      "bond_years": 0.9,
+      "stacking": 0.8,
+      "enrolment_status": 0.9
+    }
+  }
+]

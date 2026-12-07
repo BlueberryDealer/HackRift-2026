@@ -60,11 +60,6 @@
       "category": "cross_uni"
     },
     {
-      "name": "SYNthesize Bursary (page live but NOT in the current listing)",
-      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
-      "category": "bursary_unlisted"
-    },
-    {
       "name": "Abbvie Talent Scholarship",
       "url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/abbvie-talent-scholarship",
       "category": "bond_free_scholarship"
@@ -1655,7 +1650,15 @@
     "bursaries_grants_ug": 243,
     "bursaries_grants_pg": 3,
     "other_scheme_pages": 5,
-    "award_pages_total": 321
+    "award_pages_total": 321,
+    "award_pages": 320
   },
-  "notes": "Names are derived from URL slugs; the extractor reads the real name from each page. Many donor bursary pages carry no criteria and defer to the shared terms page."
+  "notes": "Names are derived from URL slugs; the extractor reads the real name from each page. Many donor bursary pages carry no criteria and defer to the shared terms page.",
+  "removed": [
+    {
+      "url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
+      "reason": "HTTP 403 for browsers too on 2026-12-07; dropped as discontinued (Mowli)"
+    }
+  ],
+  "bot_protection": "Imperva Incapsula: scripts get a ~212-byte JS challenge page instead of content (checked 2026-12-07). Automated extraction of SIT pages is blocked; enter SIT records by hand."
 }

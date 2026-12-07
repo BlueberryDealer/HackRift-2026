@@ -15,14 +15,20 @@ node_modules/
 .next/
 out/
 
-# Raw fetched page text (don't publish copies of SIT pages)
+# Raw fetched page text (don't publish copies of award pages)
 data/raw/
 pilot_output.json
 
 # Local DB / OS / editor
 *.sqlite
 *.db
+# ...except the committed seed DB judges run against
+!data/awards.db
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Logs / caches
+*.log
+.cache/

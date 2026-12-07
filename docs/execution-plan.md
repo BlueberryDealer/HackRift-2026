@@ -1,64 +1,69 @@
 # OpenDoors AI — execution plan (Mon 7 Dec → submit Thu 10 Dec, team of 5)
 
+> Updated 7 Dec 2026 evening with the team's decisions. See `docs/spec.md` for the details behind each one.
+
 ## Context
-The repo holds the full spec (`docs/spec.md`), a 4-record hand-made dataset (`data/sit_sample.json`) and a scraper baseline (`scripts/pilot_scrape.py`). The spec is written for "24–48h" and is broader than a 5-person team can finish well by Thursday. This plan turns it into a day-by-day build with owners, cuts, and a demo-first gate so you always have something submittable.
+The repo holds the spec (`docs/spec.md`), submission docs (`docs/DOCS.md`), a 4-record SIT sample in the current schema (`data/sit_sample.json`), the SIT pilot fetcher (`scripts/pilot_scrape.py`) and a test-case folder (`tests/cases/`). Organiser motto: **"Build less. Prove more."**
 
-**Core principle:** the winning demo is *explainable matching with honest unknowns and sources*, not the scraper. Build the dataset by the fastest permitted route, then spend most effort on matching + UI + pitch.
+**Core principle:** the winning demo is *explainable top 5 with honest unknowns and sources across all six unis*. Core = form, top 5, Advisor, Coach. Stacking and the graph visual are stretch.
 
-## Decisions (recommended defaults — change at kickoff if the team disagrees)
-- **Stack (confirmed):** FastAPI (Python) + Next.js frontend, SQLite or a JSON file for data (no hosted DB).
-- **LLM (decided): Claude API**, model `claude-sonnet-5-5`, called from `backend/extract.py` with tool use so output is forced into the Pydantic schema (per-field evidence snippet, null when not stated; prompt rules from `docs/spec.md` §6.5). Key in `ANTHROPIC_API_KEY` env var, never committed. Cost for ~30 pages is well under a few dollars.
-  - Used for: (1) extracting award records from page text → `data/awards.json`, reviewed by the data lead; (2) a short plain-English "why this matches" explanation generated from the *deterministic* match result. The LLM never decides eligibility, and no student profile data beyond the match result is sent to it.
-  - Cache extraction outputs to disk so the demo never depends on a live call; keep templated explanations as a fallback if the API is slow or down.
-  - Stretch (Wed, if time): live "paste a new award page → extract" button in the demo.
-  - Get one team API key set up tonight (Anthropic Console) so extraction can start Tuesday morning.
-- **Dataset size target:** 25–30 reviewed records (not 50). 10 is the floor for the demo.
-- **Cut from scope:** weekly refresh, pgvector/semantic ranking, other universities, user accounts, deployment beyond one hosted URL, PDF table extraction (only if a key award needs it).
+## Decisions (7 Dec)
+- **Scope:** all Singapore autonomous unis (NUS, NTU, SMU, SUTD, SIT, SUSS), not SIT-only. This makes the extraction pipeline essential.
+- **UX:** one page, no sign-up. Form: uni, course/cluster, year, citizenship, race (optional, community bursaries only), household income and size. The app computes PCI.
+- **Ranking:** deterministic rules + weighted scoring formula → top 5. No LLM in eligibility or ranking.
+- **Agents:** Claude Sonnet 5.5 (`claude-sonnet-5-5`) Advisor and Application Coach (core); Stacking advisor + NetworkX knowledge graph (stretch). Pydantic structured outputs; "AI picks, code validates IDs". No LangGraph needed.
+- **Extraction:** Claude for messy-page extraction; TypeSafe AI's Jev model for typed field classification with confidence, behind one `FieldClassifier` interface with a Claude fallback. Low confidence → field unknown, award flagged "needs info".
+- **Data:** SQLite (`data/awards.db`), not Postgres. Seed DB committed so judges can run without scraping.
+- **Testing:** hand-written cases in `tests/cases/`, added progressively, expected answers written before running.
+- **No GNN:** no labelled outcome data; pitched as future work.
+- **Submission:** repo (readable code + setup path for judges), demo video, docs (decisions, architecture, next steps).
+- **Keys:** `ANTHROPIC_API_KEY`, `TYPESAFE_API_KEY` in `.env` (git-ignored). Cache extraction outputs and Advisor responses for the demo so it never depends on a live call.
 
-## Roles (5 people)
-1. **Data lead** — check SIT robots/terms, run `pilot_scrape.py`, collect page text, hand-label 10-page gold set, review every record before it ships.
-2. **Extraction engineer** — `backend/schema.py` (Pydantic, from the data contract in `docs/spec.md` §5) + `backend/extract.py` (LLM tool-use extraction with per-field evidence, null = unknown) + accuracy script vs gold set.
-3. **Matching/backend engineer** — `backend/match.py` (three-valued rules: meets / doesn't meet / needs info; PCI calc; deadline status) + `backend/api.py` (FastAPI: `GET /awards`, `POST /match`) + `tests/`.
-4. **Frontend engineer** — profile form → results page (three groups: likely eligible / needs more info / not eligible), award detail with source link, evidence, warnings, deadline badge (open / closed / unknown / stale).
-5. **Product & pitch** — user research (3–5 SIT students, 10-min chats Mon/Tue), synthetic demo profiles, pitch deck, demo script, evaluation write-up (`docs/evaluation.md`), README; floats to help QA.
+## Roles (5 people) — TODO: confirm names at kickoff
+1. **Data lead** — per-uni source allowlist and terms/robots check, collect pages, spot-check extracted records, sign off `review_status`.
+2. **Extraction engineer** — `backend/schema.py` (from `docs/spec.md` §5), `pipeline/` (Claude extraction, `FieldClassifier` with Jev + Claude fallback, confidence gate), load into SQLite.
+3. **Rules/ranking engineer** — PCI, three-valued rules with AND/OR rule trees, scoring formula, `tests/cases/`, FastAPI `POST /match`.
+4. **Frontend engineer** — one-page form → top 5 results (likely meets / needs info), award detail with source, evidence, warnings, deadline badge, Advisor and Coach panels.
+5. **Agents + pitch** — Advisor and Coach prompts with structured outputs and ID validation; survey, user tries, demo video, DOCS.md. Stretch: stacking + graph.
 
 ## Timeline
-**Mon 7 Dec (today, evening) — kickoff, ~2h**
-- Agree stack, LLM, roles. Repo is set up (see README); each person works on their `feature/<name>` branch.
-- Freeze the schema (one shared Pydantic model) — every role depends on it. Start from fields already in `sit_sample.json` and add `evidence_by_field`, `review_status`, `warnings`, deadline fields.
-- Data lead checks robots.txt/terms and decides: scrape (run pilot) or manual copy of page text.
+**Mon 7 Dec (evening) — kickoff**
+- Agree roles. Freeze the schema (`docs/spec.md` §5). API keys in everyone's local `.env`.
+- Data lead starts the per-uni source table (`docs/spec.md` §3).
+- Write the first 3 test cases (expected answers first).
 
 **Tue 8 Dec — build in parallel**
-- Data: fetch/collect 25–30 award pages (scholarships + bursaries), label 10-page gold set.
-- Extraction: run LLM extraction on all pages; output to `data/awards.json`; measure field accuracy vs gold set.
-- Matching: rules engine + 10 synthetic-profile tests (boundary PCI S$1000, OR rules, missing income, wrong programme, expired deadline). Stub API with `sit_sample.json` so frontend isn't blocked.
-- Frontend: build against the stub API.
-- Pitch: interviews, problem slide, competitor check (existing SIT pages / directories).
-- **End-of-day gate:** profile in → ranked results out, end to end, even with 4 records.
+- Data + extraction: pipeline on SIT sample, then one batch per other uni. Measure share of fields above the confidence threshold.
+- Rules/ranking: PCI, rule trees, scoring; stub API on `data/sit_sample.json` so the frontend isn't blocked. Add test cases as each rule lands.
+- Frontend: form + results against the stub.
+- Agents: Advisor + Coach with Pydantic outputs and ID validation on sample records.
+- Pitch: send survey, competitor check (BrightSparks, ScholarshipGuide, uni portals).
+- **End-of-day gate:** form in → top 5 out → Advisor text, end to end, even on the sample data.
 
 **Wed 9 Dec — integrate & harden**
-- Swap in reviewed dataset; data lead signs off each record (`review_status: approved`).
-- Add Claude-generated explanation text (cached, template fallback) + "what's missing" checklist per award.
-- Edge cases visible in UI: stale July 2022 date flagged, closed Jul–Aug 2026 window shown as closed, subjective merit shown as "review required".
-- Deploy one URL (e.g. Render/Railway for API, Vercel for frontend) — or run locally for demo if deploy fights you.
-- Evening: full demo rehearsal, record backup video.
+- Load the full SQLite seed; spot-check each uni.
+- Edge cases visible in UI: stale July 2022 date flagged, closed window shown as closed, subjective merit shown as "review required", low-confidence fields shown as "needs info".
+- Stretch only if core is solid: Stacking advisor + graph visual, email results.
+- 3-5 user tries; evening demo rehearsal; record demo video.
 - **Feature freeze at 9 PM Wed.**
 
 **Thu 10 Dec — polish & submit**
-- Bug fixes only, final evaluation numbers in deck, README with setup + limitations, submit early (aim ≥3h before deadline).
+- Bug fixes only, final numbers in DOCS and README, setup path tested on a clean machine, submit early.
 
-## Demo script (from `docs/spec.md` §11)
-Three synthetic students: ICT Software Engineering with PCI S$900 (matches SYNthesize Bursary); a student outside the programme (correctly excluded, with reason); a student with unknown income (shown as "needs info", never "eligible"). Show one award's extraction with evidence snippets and source link, and the stale-date warning.
+## Demo script
+Fill the one-page form live; PCI computed; top 5 with likely meets / needs info. ICT Software Engineering student at SIT with PCI S$900 (SYNthesize Bursary in top 5); a student outside the programme (excluded with reason); income left blank ("needs info", never "eligible"); a student from another uni. Advisor explanation with source quote and bond flag; Coach checklist; stale-date warning. Stretch: stacking graph. Full shot list in `docs/DOCS.md` appendix.
 
 ## Measurable claims for the pitch
-Extraction field accuracy vs gold set on critical fields, coverage %, zero invented critical values, matching test pass rate, and time-to-find-awards from the user tests vs manual browsing. Only claim what was actually measured.
+Test-case pass rate, share of extracted fields above the confidence threshold per uni, zero invented critical values on the spot-checked sample, survey numbers, and awards found / time saved in user tries. Only claim what was actually measured.
 
 ## Biggest risks & fallbacks
-- SIT blocks scraping / unclear terms → manual copy of page text into `data/raw/`, still run LLM extraction on it.
-- API key/billing not ready or extraction quality poor → curate remaining records by hand (data lead + extraction engineer) and switch explanations to templates; the app doesn't change.
-- Integration slips → Tuesday-night stub gate guarantees a working skeleton; Streamlit as emergency UI.
+- A uni blocks scraping or terms are unclear → manually collect page text into `data/raw/`, still run extraction on it; reduce that uni's coverage and say so.
+- Jev unavailable or slow → Claude fallback via the same interface.
+- Extraction quality poor for a uni → keep only records above threshold; the rest show as "needs info".
+- API down during demo → cached Advisor/Coach outputs.
+- Integration slips → Tuesday-night gate guarantees a working skeleton.
 
 ## Verification
-- `pytest tests/` passes all synthetic-profile cases, zero false "eligible" on critical rules.
-- Accuracy script prints per-field accuracy vs `data/gold_labels.json`.
-- Manual run-through of the 3 demo profiles in the deployed/local app before freeze.
+- All `tests/cases/` pass, zero false "likely meets" on critical rules.
+- Manual run of the demo profiles in the local app before freeze.
+- Fresh clone + README setup works on a teammate's machine.

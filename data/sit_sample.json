@@ -7,21 +7,41 @@
     "provider": "SIT",
     "source_url": "https://www.singaporetech.edu.sg/sit-scholarship",
     "source_retrieved_at": "2026-12-07",
-    "amount_sgd": null,
-    "amount_basis": "tuition after MOE grant at Singapore Citizen rate plus annual miscellaneous fees",
-    "duration_years": null,
-    "citizenship": ["ANY"],
-    "programmes": ["ANY"],
-    "enrolment_status": null,
-    "income_rules": null,
-    "merit_requirements": ["strong academic performance", "CCA record", "leadership potential"],
-    "bond_years": 0,
+    "conditions_url": null,
     "application_open": null,
     "application_deadline": null,
-    "conditions_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "tuition after MOE grant at Singapore Citizen rate plus annual miscellaneous fees"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": null,
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "strong academic performance",
+      "CCA record",
+      "leadership potential"
+    ],
+    "bond_years": 0,
+    "stacking": null,
+    "required_documents": null,
     "review_status": "needs_review",
-    "warnings": ["subjective merit criteria; no numeric GPA specified"],
-    "evidence_by_field": {}
+    "warnings": [
+      "subjective merit criteria; no numeric GPA specified"
+    ],
+    "evidence_by_field": {},
+    "confidence_by_field": {}
   },
   {
     "id": "ocbc-sit-scholarship",
@@ -31,8 +51,15 @@
     "provider": "OCBC",
     "source_url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/ocbc-sit-scholarship",
     "source_retrieved_at": "2026-12-07",
-    "amount_sgd": 11000,
-    "amount_basis": "annual",
+    "conditions_url": null,
+    "application_open": null,
+    "application_deadline": null,
+    "amount": {
+      "value": 11000,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
     "duration_years": 4,
     "citizenship": null,
     "programmes": [
@@ -43,20 +70,23 @@
       "ICT Information Security",
       "ICT Software Engineering"
     ],
+    "course_clusters": null,
+    "study_year": null,
     "enrolment_status": null,
-    "income_rules": null,
+    "race": null,
+    "eligibility": null,
     "merit_requirements": null,
     "bond_years": 0,
-    "application_open": null,
-    "application_deadline": null,
-    "conditions_url": null,
+    "stacking": null,
+    "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
       "detail page references July 2022; consult current terms",
       "do not equate all Applied Computing pathways",
       "bond_years inferred from bond-free listing; confirm on detail page"
     ],
-    "evidence_by_field": {}
+    "evidence_by_field": {},
+    "confidence_by_field": {}
   },
   {
     "id": "synthesize-bursary",
@@ -66,22 +96,48 @@
     "provider": null,
     "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
     "source_retrieved_at": "2026-12-07",
-    "amount_sgd": 5000,
-    "amount_basis": "one academic year",
-    "duration_years": 1,
-    "citizenship": ["Singapore Citizen", "Singapore Permanent Resident"],
-    "programmes": ["ICT Information Security", "ICT Software Engineering"],
-    "enrolment_status": "full-time",
-    "income_rules": {"metric": "monthly_household_per_capita_income", "operator": "<=", "value_sgd": 1000},
-    "merit_requirements": null,
-    "bond_years": 0,
-    "concurrent_bursary_allowed": true,
+    "conditions_url": null,
     "application_open": null,
     "application_deadline": null,
-    "conditions_url": null,
+    "amount": {
+      "value": 5000,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "for one academic year"
+    },
+    "duration_years": 1,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ICT Information Security",
+      "ICT Software Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": 0,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "concurrent bursary allowed per source; confirm wording"
+    },
+    "required_documents": null,
     "review_status": "needs_review",
     "warnings": [],
-    "evidence_by_field": {}
+    "evidence_by_field": {},
+    "confidence_by_field": {}
   },
   {
     "id": "ti-sui-tsu-bursary",
@@ -91,23 +147,28 @@
     "provider": null,
     "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/ti-sui-tsu-bursary",
     "source_retrieved_at": "2026-12-07",
-    "amount_sgd": null,
-    "amount_basis": null,
+    "conditions_url": null,
+    "application_open": null,
+    "application_deadline": null,
+    "amount": null,
     "duration_years": null,
     "citizenship": null,
     "programmes": null,
+    "course_clusters": null,
+    "study_year": null,
     "enrolment_status": "full-time",
-    "income_rules": null,
+    "race": null,
+    "eligibility": null,
     "merit_requirements": null,
     "bond_years": null,
-    "application_open": null,
-    "application_deadline": null,
-    "conditions_url": null,
+    "stacking": null,
+    "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
       "selected full-time degrees; specific criteria in linked terms",
       "detail page references July 2022"
     ],
-    "evidence_by_field": {}
+    "evidence_by_field": {},
+    "confidence_by_field": {}
   }
 ]

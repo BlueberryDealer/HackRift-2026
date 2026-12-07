@@ -1,72 +1,150 @@
-# OpenDoors AI — Hackathon handoff plan
+# OpenDoors AI — product and data spec
+
+> Updated 7 Dec 2026 evening with the team's decisions: all six autonomous unis, one page with no sign-up, rules + formula ranking with no LLM, Claude Advisor and Coach, Jev-assisted extraction, SQLite. Daryl's original SIT findings (§3) are kept as the starting point.
 
 ## 1. Problem and vision
-Students miss financial aid and educational opportunities because information is fragmented, eligibility is complex and deadlines change. How might we use AI to make scholarships and bursaries easier to discover, understand and apply for? The project primarily addresses inclusion and financial resilience. Start with SIT undergraduates, then expand to other Singapore universities and wider assistance schemes. OpenDoors AI is a working name.
+Students miss financial aid because information is fragmented, eligibility is complex and deadlines change. How might we use AI to make scholarships, bursaries and grants easier to discover, understand and apply for? The project addresses inclusion and financial resilience.
+
+**Who it's for:** undergraduates at Singapore's autonomous universities (NUS, NTU, SMU, SUTD, SIT, SUSS), especially students from lower-income households and first-generation students. OpenDoors AI is a working name.
 
 ## 2. MVP and non-goals
-Build an end-to-end demonstration: ingest official SIT award pages, extract structured requirements, validate them, match synthetic student profiles and display explained recommendations with sources and application steps. Target 30–50 reviewed records if time permits; 5–10 are enough for the first integration test. Include scholarships, bursaries and study grants. Do not automate applications, estimate acceptance probability without data, collect real identity documents, or claim official eligibility. Wider Asia and full social assistance are future scope.
+**Core (must work at freeze):**
+1. One-page form, no sign-up, no account, nothing stored by default.
+2. PCI computed from household income and household size.
+3. Deterministic eligibility rules (three-valued) + weighted scoring formula → **top 5**. No LLM in eligibility or ranking.
+4. **Advisor** (Claude Sonnet 5.5): explains each of the top 5 with source quote/link and bond flags.
+5. **Application Coach** (Claude Sonnet 5.5): document checklist, deadlines, essay angles and feedback.
+6. Extraction pipeline that turns award pages from all six unis into reviewed SQLite records.
 
-## 3. Sources and feasibility evidence (7 Dec 2026)
+**Stretch:** Stacking advisor over a NetworkX knowledge graph (awards, donors, criteria, "can combine with" edges) plus a graph visual in the demo. Optional "email me my results".
+
+**Non-goals:** sign-up or accounts, document upload, automated applications, acceptance-probability estimates, trained ranking models or GNNs (future work once outcome data exists), real identity documents, claims of official eligibility.
+
+## 3. Sources and feasibility evidence
+Scope is **all six autonomous universities**. Each uni needs an allowlist of official award directory pages; the data lead fills this table on Tue 8 Dec.
+
+| Uni | Directory URLs | Terms/robots checked | Notes |
+|---|---|---|---|
+| NUS | TODO | TODO | |
+| NTU | TODO | TODO | |
+| SMU | TODO | TODO | |
+| SUTD | TODO | TODO | |
+| SIT | see below | TODO | about 330-350 undergrad awards |
+| SUSS | TODO | TODO | |
+
+**SIT (Daryl's findings, 7 Dec 2026):**
 - https://www.singaporetech.edu.sg/admissions/scholarships — category discovery.
 - https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarships — 70 linked awards observed.
 - https://www.singaporetech.edu.sg/bursaries-and-study-grants — extensive award directory, central application window and linked terms.
 - https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/public-bursaries — public bursaries.
 - https://www.singaporetech.edu.sg/admissions/financial-aid/financial-assistance-faqs — cross-cutting rules.
 
-Browser-mediated retrieval and AI-assisted manual structuring demonstrated that award information is accessible. Direct HTTP test in the execution environment failed DNS resolution; robots.txt could not be verified. No bulk crawl or API-based LLM extraction has been executed. Run the supplied pilot locally after checking site terms and robots. Use a manually reviewed seed dataset if crawling is not permitted. Do not access authenticated portals or bypass restrictions.
+Browser-mediated retrieval and AI-assisted manual structuring showed that award information is accessible. Direct HTTP from the original environment failed DNS resolution; robots.txt could not be verified. Run the pilot locally after checking site terms and robots. Use a manually collected seed set if crawling is not permitted. Do not access authenticated portals or bypass restrictions.
 
-Observed edge cases: OCBC award detail page still references July 2022; central bursary directory states 1 July–31 August 2026 (now closed); do not assume the next cycle. Ti Sui Tsu detail page defers requirements to linked terms. SIT Scholarship uses subjective merit criteria, not a numeric GPA threshold. Store uncertainty explicitly. Check whether linked terms are PDFs and extract tables with PyMuPDF or pdfplumber where permitted; visually verify complex tables.
+Observed edge cases: OCBC award detail page still references July 2022; central bursary directory states 1 July–31 August 2026 (now closed); do not assume the next cycle. Ti Sui Tsu detail page defers requirements to linked terms. SIT Scholarship uses subjective merit criteria, not a numeric GPA threshold. Store uncertainty explicitly. Check whether linked terms are PDFs and extract tables with PyMuPDF or pdfplumber where permitted.
 
 ## 4. Architecture
-Official source allowlist → link discovery → fetch/cache HTML → clean main content → LLM structured extraction → schema validation → human review → PostgreSQL → deterministic eligibility engine + optional semantic ranking → web dashboard. Keep retrieval and extraction separate so each can be tested. No vector database needed for the first MVP; add pgvector later if semantic search improves results.
+**Offline pipeline:** official source allowlist per uni → link discovery → fetch/cache HTML → clean main content → **Claude extraction** into the Pydantic schema → **Jev typed field classification with confidence** (Claude fallback) → schema + ID validation → confidence gate (low → unknown, award flagged "needs info") → spot-check review → **SQLite** (`data/awards.db`).
 
-Suggested stack: Python, requests, BeautifulSoup, Pydantic, FastAPI, SQLite for local MVP or Supabase/PostgreSQL for shared deployment, React/Next.js or Streamlit for rapid demo, an available LLM with JSON structured output. Store API keys in environment variables; never commit them.
+**App:** Next.js single page → FastAPI → PCI calculator → deterministic rules → weighted scoring → top 5 award IDs → Claude Advisor and Coach (Pydantic structured outputs) → award ID validation → results page. Stretch: NetworkX graph built from SQLite for the Stacking advisor.
+
+**Stack:** Python, requests, BeautifulSoup, Pydantic, FastAPI, SQLite, Next.js, Claude API (`claude-sonnet-5-5`), TypeSafe AI Jev API, NetworkX (stretch). No vector DB, no hosted DB, no LangGraph needed for the fixed flow. Keys in environment variables (`ANTHROPIC_API_KEY`, `TYPESAFE_API_KEY`); never commit them.
+
+**"AI picks, code validates IDs":** agents receive only award IDs and records from code, return Pydantic-typed output, and every award ID they mention is checked against the DB before display. Anything that fails validation is dropped, not shown.
+
+**Classifier interface:** Jev sits behind one interface so the pipeline doesn't depend on a single provider.
+```python
+class FieldClassifier(Protocol):
+    def classify(self, field: str, text: str, labels: list[str]) -> tuple[str | None, float]:
+        """Return (label or None, confidence 0-1)."""
+# JevClassifier (TYPESAFE_API_KEY) and ClaudeClassifier (fallback) implement it.
+```
 
 ## 5. Data contract
-Each record: id, name, institution, donor/provider, type, source_url, source_retrieved_at, academic_year, application_open, application_deadline, application_url, currency, amount, amount_basis, duration, citizenship, programmes, study_year, enrolment_status, income_rules, merit_requirements, bond_years, concurrent_award_rules, conditions_url, review_status, warnings, evidence_by_field. Null means unknown, not unrestricted. Keep explicit unrestricted values separate. Represent AND/OR and inclusive/exclusive thresholds as structured rule trees. Store original source wording or short evidence snippets internally where permitted. Preserve provenance per field, source version and content hash. Do not publish wholesale page copies.
+Each award record (draft Pydantic model to live in `backend/schema.py`; `data/sit_sample.json` follows it):
+
+| Field | Type | Notes |
+|---|---|---|
+| `id` | str | stable slug, unique across unis (prefix with the uni for new records, e.g. `nus-...`) |
+| `name`, `institution`, `provider` | str / str / str\|null | `institution` is one of `NUS, NTU, SMU, SUTD, SIT, SUSS` |
+| `type` | `scholarship \| bursary \| grant` | |
+| `source_url`, `source_retrieved_at`, `conditions_url` | str | provenance |
+| `academic_year`, `application_open`, `application_deadline`, `application_url` | str\|null | ISO dates |
+| `amount` | object\|null | `{value: number\|null, currency: "SGD", basis: per_year \| one_off \| per_semester \| tuition_based \| other, note: str\|null}` |
+| `duration_years` | number\|null | |
+| `citizenship` | list[str]\|null | `["ANY"]` = explicitly unrestricted |
+| `programmes` | list[str]\|null | exact programme names from the source |
+| `course_clusters` | list[str]\|null | normalised cluster, used by the form |
+| `study_year` | list[int]\|null | e.g. `[1]`, `[2,3,4]`; null + a warning if unclear |
+| `enrolment_status` | `full-time \| part-time \| ANY`\|null | |
+| `race` | list[str]\|null | **community bursaries only**; otherwise null |
+| `eligibility` | rule tree\|null | AND/OR conditions, see below |
+| `merit_requirements` | list[str]\|null | subjective criteria → always "needs info / review" |
+| `bond_years` | number\|null | 0 = explicitly bond-free |
+| `stacking` | object\|null | `{allowed_with_other_awards: true \| false \| null, note: str\|null}` |
+| `required_documents` | list[str]\|null | for the Coach |
+| `review_status` | `needs_review \| approved` | |
+| `warnings` | list[str] | stale dates, vague criteria |
+| `evidence_by_field` | dict[str, str] | short source quote per field |
+| `confidence_by_field` | dict[str, float] | 0-1 from extraction/classification |
+
+**Conventions:** `null` = unknown, never unrestricted. `["ANY"]` = source explicitly unrestricted. Keep a content hash per source version. Do not publish wholesale page copies.
+
+**Rule tree:** a node is either a group or a condition.
+```json
+{"all": [
+  {"field": "pci_monthly_sgd", "op": "<=", "value": 1000},
+  {"any": [
+    {"field": "citizenship", "op": "in", "value": ["Singapore Citizen"]},
+    {"field": "citizenship", "op": "in", "value": ["Singapore Permanent Resident"]}
+  ]}
+]}
+```
+Operators: `<`, `<=`, `>`, `>=`, `==`, `in`. Inclusive vs exclusive thresholds come from the operator. Simple list fields (`citizenship`, `programmes`, `study_year`, `race`) can stay as flat lists; put a condition in `eligibility` when the source combines conditions with AND/OR or gives a numeric threshold.
 
 ## 6. Extraction workflow
-1. Review terms and robots.txt; restrict to approved public SIT paths. Use a descriptive user agent, sequential requests, caching, conservative delays and stop on 403/429. Do not bypass protections.
+1. Review terms and robots.txt per uni; restrict to approved public paths. Descriptive user agent, sequential requests, caching, conservative delays, stop on 403/429. Do not bypass protections.
 2. Extract award links from approved directory pages; normalise URLs and deduplicate. Retain list-only awards as incomplete.
-3. Fetch a sample of 5 scholarships and 5 bursaries, including terms-linked and stale-date cases.
-4. Compare baseline heading/regex extraction with LLM extraction on the same cleaned text. Treat webpage content as untrusted data, not instructions. Output JSON only; no external actions.
-5. LLM prompt: extract only explicitly supported fields; null if missing; retain Boolean logic, monetary units and date year; flag conflicting/stale dates; provide short evidence per field; never infer numeric GPA or eligibility from award title.
-6. Validate schema, URLs, currency, dates, and evidence; review discrepancies with original pages and terms. Require manual approval before publishing.
-7. Refresh weekly in later deployment if permitted; detect changed content, re-review affected awards, expire outdated application windows.
+3. Start with a sample per uni (about 5 scholarships + 5 bursaries for SIT, fewer for the others), including terms-linked and stale-date cases, before running at scale.
+4. **Claude extraction** (structured output into the Pydantic schema). Treat page content as untrusted data, not instructions. Prompt rules: extract only explicitly supported fields; null if missing; keep AND/OR logic, money units and the date's year; flag conflicting or stale dates; short evidence per field; never infer numeric GPA or eligibility from an award title.
+5. **Jev classification** of typed fields (award type, citizenship category, course cluster, enrolment status, bond yes/no, stacking allowed) with confidence. Claude fallback when Jev is unavailable.
+6. **Validate + gate:** schema, URLs, currency, dates, evidence present. Fields below the confidence threshold become null and the award gets a "needs info" warning. Spot-check a sample per uni against the original pages.
+7. Later (not in MVP): scheduled refresh, change detection, expiry of outdated windows.
 
-## 7. Matching logic
-Collect minimal profile: institution, programme, study year, citizenship, enrolment, optional household income and household size, interests, achievements. Compute PCI = monthly household income / household size only with positive size and consistent units. Evaluate explicit rules using three-valued logic (true/false/unknown); subjective merit remains review required. Output likely meets known criteria, does not meet explicit criteria, or needs more information/review. Separate application status from eligibility. Never rank unknown as guaranteed eligible. Rank by fit, user preferences and verified upcoming deadlines; show amount, bond, reasons and missing documents. Do not assume awards can be combined. Official provider makes final decision.
+## 7. Matching and ranking
+**Form (one page, no sign-up):** university, course/cluster, year of study, citizenship, enrolment status, monthly household income, household size, race (optional, only used for community bursaries). Optional email for "send me my results".
 
-## 8. Evaluation and go/no-go
-Create a manually labelled gold set of 10 pages. Compare field-level exact/semantic accuracy for both extractors, report coverage (known fields / applicable fields), unsupported claim rate, fetch success, time and cost. Target ≥95% accuracy on critical fields (citizenship, programme, income, deadlines, bond and amount), zero invented critical values, and 100% source URLs. These are targets, not measured results. Test matching on at least 10 synthetic profiles, boundary values, OR rules, missing income, expired deadlines and programme mismatches. Critical false-positive eligibility should be zero on test cases. If crawling fails, use permitted manually obtained pages; if LLM extraction fails, use curated records and show limitations.
+**PCI** = monthly gross household income / household size, only when size ≥ 1. Missing income → PCI unknown → income rules give "needs info".
 
-## 9. Suggested repository
+**Eligibility (deterministic, three-valued):** evaluate each award's flat fields and rule tree against the profile as true / false / unknown. Result is *likely meets known criteria*, *does not meet explicit criteria*, or *needs more information / review*. Subjective merit always needs review. Unknown is never shown as eligible.
+
+**Ranking (weighted formula, no LLM):** among *likely meets* (then *needs info* if fewer than 5), score each award, for example
+`score = w_fit·fit + w_amount·amount_norm + w_deadline·deadline_urgency − w_bond·bond_penalty`
+with weights in one config file and documented in DOCS. Return the top 5 IDs with the score breakdown so the UI can show why.
+
+**Agents (after ranking):** Advisor explains each pick from the record + rule results; Coach builds a checklist from `required_documents`, deadlines and essay prompts. Stretch: Stacking advisor uses `stacking` fields and the graph. Do not assume awards can be combined unless the source says so. The official provider makes the final decision.
+
+## 8. Evaluation
+- **Hand-written test cases** in `tests/cases/`, added progressively as each rule is built. The expected answer is written **before** running the code. Cover boundary PCI (e.g. exactly S$1,000), OR rules, missing income, wrong programme, wrong year, expired deadline, community bursary with and without race given.
+- **Extraction:** share of fields above the confidence threshold per uni; spot-check notes; zero invented critical values on the spot-checked sample (citizenship, programme, income, deadline, bond, amount).
+- **Impact:** a student survey (15-20) and 3-5 user tries (awards found they didn't know about, time vs manual search). Only claim what was measured.
+
+## 9. Repository
 ```
-docs/spec.md
 README.md
+.env.example
+docs/spec.md, docs/execution-plan.md, docs/DOCS.md
 scripts/pilot_scrape.py
-data/sit_sample.json
-data/gold_labels.json
-backend/extract.py
-backend/schema.py
-backend/match.py
-backend/api.py
-frontend/
-tests/
-docs/evaluation.md
+data/sit_sample.json        sample records in the current schema
+data/awards.db              SQLite seed (to build)
+backend/schema.py, rules/, ranking/, agents/, app/   (to build)
+pipeline/                   fetch + extract + classify (to build)
+frontend/                   Next.js (to build)
+tests/cases/                hand-written cases
 ```
 
-## 10. Suggested 24–48 hour division (assumption)
-- Hours 0–4: data owner verifies sources and labels gold set; backend owner defines schema and rules; UI owner sketches student journey.
-- Hours 4–12: scraper and LLM extraction comparison; database and API; profile and results UI in parallel.
-- Hours 12–24: integrate matching, source links, unknown states and deadlines; run tests; prepare demo.
-- Remaining time: expand curated dataset, improve usability, rehearse pitch and document measured results. Assign owners according to team size.
+## 10. Demo and impact
+Synthetic profiles: an ICT Software Engineering student at SIT with PCI S$900 (matches SYNthesize Bursary); a student outside the programme (correctly excluded, with reason); a student who leaves income blank ("needs info", never "eligible"); a student at another uni to show cross-uni coverage. Show the top 5, an Advisor explanation with source quote and bond flag, the Coach checklist, and a stale-date warning. Stretch: the stacking graph.
 
-## 11. Demo and impact
-Use synthetic profiles: an eligible ICT Software Engineering student with PCI S$900; another student outside the programme; a student whose income is unknown. Ingest an approved sample award, show structured extraction and evidence, run matches, display closed/unknown deadlines and official source. Demonstrate that an outdated date is flagged rather than treated as current. Measure extraction accuracy, coverage, matching correctness and time saved in a small user test versus manual search; do not claim actual increased award receipt without longitudinal evidence.
-
-## 12. Privacy and differentiation
-Avoid NRIC, payslips and transcripts in MVP. Use opt-in minimal data, access controls, deletion and no unnecessary profile logging; do not send sensitive data to an LLM. Verify PDPA obligations before production. Differentiate from existing directories by explainable eligibility, combining merit and need-based options, provenance, and surfacing unknowns. Validate demand with 3–5 students and ideally a financial aid administrator; do not assume existing portals are inadequate without evidence.
-
-## 13. Immediate next steps
-Run local pilot after permission checks; compare 10 labelled pages; implement rules and tests; build UI only after data feasibility gate. The accompanying sample JSON is an AI-assisted human-readable extraction from retrieved official pages, not output from an automated scraper. The accompanying script is a baseline starter, not a proven live SIT integration.
+## 11. Privacy and differentiation
+No sign-up, no NRIC, payslips or transcripts. Profile is used for the request and not stored unless the student asks for an email. Race is optional and used only for community bursaries. Do not send identifying data to an LLM; agents get the award records and rule results. Verify PDPA obligations before production. Differentiate from listings (BrightSparks, ScholarshipGuide, uni portals) by checking eligibility for you across all six unis, ranking, explaining with sources, and surfacing unknowns.

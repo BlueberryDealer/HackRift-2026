@@ -1,0 +1,33 @@
+{
+  "name": "SIT ICT Software Engineering student, PCI S$900, matches SYNthesize Bursary",
+  "written_by": "TODO",
+  "written_on": "2026-12-07",
+  "source_checked": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
+  "profile": {
+    "university": "SIT",
+    "programme": "ICT Software Engineering",
+    "course_cluster": "Infocomm Technology",
+    "study_year": 2,
+    "citizenship": "Singapore Citizen",
+    "enrolment_status": "full-time",
+    "monthly_household_income_sgd": 3600,
+    "household_size": 4,
+    "race": null
+  },
+  "awards": ["synthesize-bursary", "ocbc-sit-scholarship", "sit-scholarship"],
+  "expected": {
+    "pci_monthly_sgd": 900,
+    "eligibility": {
+      "synthesize-bursary": "likely_meets",
+      "ocbc-sit-scholarship": "needs_info",
+      "sit-scholarship": "needs_info"
+    },
+    "reasons": {
+      "synthesize-bursary": "pci_monthly_sgd <= 1000; programme and citizenship match",
+      "ocbc-sit-scholarship": "citizenship unknown in record",
+      "sit-scholarship": "subjective merit criteria"
+    },
+    "top5_includes": ["synthesize-bursary"],
+    "top5_excludes": []
+  }
+}

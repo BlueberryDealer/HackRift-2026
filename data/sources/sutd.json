@@ -28,6 +28,18 @@
       "kind": "scholarship_index",
       "item_count": null,
       "notes": "~48 SC scholarships; per-scholarship pages under /sutd-administered/<slug>/"
+    },
+    {
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/awards/",
+      "kind": "scholarship_listing",
+      "item_count": null,
+      "notes": "Awards"
+    },
+    {
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/external-sponsored/",
+      "kind": "scholarship_listing",
+      "item_count": null,
+      "notes": "Externally sponsored scholarships"
     }
   ],
   "award_pages": [
@@ -418,10 +430,354 @@
     {
       "name": "SUTD Community Grant",
       "url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/sutd-community-grant/"
+    },
+    {
+      "name": "SUTD Rainmaker Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-rainmaker-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Trailblazers Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-trailblazers-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Design·AI Innovation & Venture Exploration (DIVE) Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-design-ai-innovation-and-venture-exploration-dive-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Valour Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-valour-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Undergraduate Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-undergraduate-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "A C Toh — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/a-c-toh-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "AGA — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/aga-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Agape Sustainability Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/agape-sustainability-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "AMP-LBKM — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/amp-lbkm-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "AT Capital — SUTD Sustainability Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/at-capital-sutd-sustainability-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Azimuth Labs — SUTD Scholarship ASD",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/azimuth-labs-sutd-scholarship-asd/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Azimuth Labs — SUTD Scholarship CSD",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/azimuth-labs-sutd-scholarship-csd/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Buddha Tooth Relic Temple and Museum — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/buddha-tooth-relic-temple-and-museum-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Chong Tow Chong — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/chong-tow-chong-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Choo-Lim SUTD Sustainability Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/choo-lim-sutd-sustainability-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "C&W Services — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/cw-services-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Ensign InfoSecurity — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/ensign-infosecurity-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Gilbert & Patricia Ong — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/gilbert-patricia-ong-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Hermes-Epitek — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/hermes-epitek-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Hokkien Foundation — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/hokkien-foundation-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Keppel Care Foundation — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/keppel-care-foundation-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Kewalram Chanrai Group Scholarship for Women",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kewalram-chanrai-group-scholarship-for-women/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "KKH — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kkh-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Kwan Im Thong Hood Cho Temple Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kwan-im-thong-hood-cho-temple-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Low Ming Wah — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/low-ming-wah-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Low Tuck Kwong Foundation Sustainability Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/low-tuck-kwong-foundation-sustainability-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Meiban — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/meiban-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Michael John Vince (Slade Shipping Far East) — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/michael-john-vince-slade-shipping-far-east-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Mr and Mrs Tan Tuck Meng — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/mr-and-mrs-tan-tuck-meng-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "NEON — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/neon-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "PayPal — SUTD Women Luminaries Programme",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/paypal-sutd-women-luminaries-programme/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Piak Boon Pin — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/piak-boon-pin-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Prima — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/prima-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Regent Group — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/regent-group-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Rock — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/rock-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Shopee — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/shopee-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Sing Lun — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sing-lun-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Singapore Chinese Chamber of Commerce Foundation — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/singapore-chinese-chamber-of-commerce-foundation-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Singtel — SUTD Women in Tech Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/singtel-sutd-women-in-tech-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Temasek Foundation — G Muthukumarasamy Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-g-muthukumarasamy-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Temasek Foundation — RKS Nachiappan Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-rks-nachiappan-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "The Ngee Ann Kongsi — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/the-ngee-ann-kongsi-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "UOL Group — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/uol-group-sutd-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Wilmar — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/wilmar-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "Yangzheng Foundation — SUTD Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/yangzheng-foundation-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Rainmaker (International) Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-rainmaker-scholarship-intl/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Trailblazers (International) Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-trailblazers-scholarship-intl/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "SUTD Design and Engineering Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-design-and-engineering-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
+    },
+    {
+      "name": "ASEAN Undergraduate Scholarship",
+      "url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/asean-undergraduate-scholarship/",
+      "kind": "scholarship",
+      "listing_amount": null,
+      "listing_citizenship": null
     }
   ],
   "counts": {
-    "award_pages": 66,
-    "study_bursary_awards": 62
+    "award_pages": 115,
+    "study_bursary_awards": 62,
+    "scholarship_pages": 49
   }
 }

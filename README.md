@@ -1,4 +1,4 @@
-# OpenDoors AI <!-- TODO: confirm final name -->
+# Scholaria
 
 > Find the financial aid you actually qualify for, across every Singapore autonomous university, in one page and under two minutes.
 
@@ -107,7 +107,7 @@ backend/
   ranking/       weighted scoring formula
   agents/        Advisor, Coach (+ Stacking)
 pipeline/        fetch + extraction + classification with per-field confidence
-frontend/        Next.js single-page form and results
+frontend/        Next.js app (draft running on JSON + mock matcher, see frontend/README.md)
 data/awards.db   SQLite seed data
 ```
 

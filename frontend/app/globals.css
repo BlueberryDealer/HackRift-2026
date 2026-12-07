@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Scholaria design tokens. Light by default, dark via the OS setting. */
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --surface-2: #f0eee7;
+  --ink: #1b1d2a;
+  --muted: #5d6072;
+  --line: #e2dfd5;
+  --brand: #2b3a8c;
+  --brand-ink: #ffffff;
+  --accent: #c98a1b;
+  --ok: #1f7a4d;
+  --ok-bg: #e3f3ea;
+  --info: #9a6200;
+  --info-bg: #fdf0d8;
+  --no: #8a3434;
+  --no-bg: #f7e4e4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12131b;
+    --surface: #1b1d29;
+    --surface-2: #232636;
+    --ink: #ecebf2;
+    --muted: #a3a5b8;
+    --line: #2f3245;
+    --brand: #8fa0ff;
+    --brand-ink: #12131b;
+    --accent: #e7b04a;
+    --ok: #6fd3a0;
+    --ok-bg: #173527;
+    --info: #f2c066;
+    --info-bg: #3a2c10;
+    --no: #f09a9a;
+    --no-bg: #3d1d1f;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-ok: var(--ok);
+  --color-ok-bg: var(--ok-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-no: var(--no);
+  --color-no-bg: var(--no-bg);
+  --font-sans: var(--font-sans-face);
+  --font-serif: var(--font-serif-face);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+}
+.field:focus {
+  border-color: var(--brand);
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 20%, transparent);
+}

@@ -1,0 +1,285 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
+import { api, profileStore } from "@/lib/api";
+import { computePci } from "@/lib/mockMatch";
+import {
+  CITIZENSHIPS,
+  HOUSING_TYPES,
+  RACES,
+  UNIVERSITIES,
+  type Citizenship,
+  type FormOptions,
+  type StudentProfile,
+  type University,
+} from "@/lib/types";
+
+const EMPTY: StudentProfile = {
+  university: null,
+  programme: null,
+  study_year: null,
+  citizenship: null,
+  enrolment_status: "full-time",
+  monthly_household_income_sgd: null,
+  household_size: null,
+  first_degree: true,
+  housing_type: null,
+  race: null,
+};
+
+// Synthetic demo profile from the execution plan (never a real student).
+const DEMO: StudentProfile = {
+  ...EMPTY,
+  university: "SIT",
+  study_year: 2,
+  citizenship: "Singapore Citizen",
+  monthly_household_income_sgd: 3600,
+  household_size: 4,
+};
+
+const num = (v: string) => (v.trim() === "" ? null : Number(v));
+
+function Label({ htmlFor, children, hint }: { htmlFor: string; children: React.ReactNode; hint?: string }) {
+  return (
+    <label htmlFor={htmlFor} className="block text-sm font-medium mb-1">
+      {children}
+      {hint && <span className="block text-xs font-normal text-muted">{hint}</span>}
+    </label>
+  );
+}
+
+export function ProfileForm() {
+  const router = useRouter();
+  const [p, setP] = useState<StudentProfile>(EMPTY);
+  const [options, setOptions] = useState<FormOptions | null>(null);
+  const [busy, setBusy] = useState(false);
+  const set = <K extends keyof StudentProfile>(k: K, v: StudentProfile[K]) => setP((s) => ({ ...s, [k]: v }));
+
+  useEffect(() => {
+    const saved = profileStore.load();
+    if (saved) setP(saved);
+    api.options().then(setOptions).catch(() => setOptions(null));
+  }, []);
+
+  const pci = computePci(p);
+  const programmes = useMemo(
+    () => (p.university && options ? options.programmes[p.university] : []),
+    [p.university, options],
+  );
+
+  function fillDemo() {
+    const swe = options?.programmes.SIT.find((x) => /software engineering/i.test(x)) ?? null;
+    setP({ ...DEMO, programme: swe });
+  }
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    profileStore.save(p);
+    router.push("/results");
+  }
+
+  return (
+    <form onSubmit={submit} className="rounded-2xl border border-line bg-surface p-5 sm:p-6 shadow-sm space-y-5">
+      <div className="flex items-center justify-between gap-2">
+        <h2 className="font-serif text-xl font-semibold">About you</h2>
+        <button type="button" onClick={fillDemo} className="text-xs text-brand hover:underline">
+          Fill demo student
+        </button>
+      </div>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <Label htmlFor="uni">University</Label>
+          <select
+            id="uni"
+            className="field"
+            value={p.university ?? ""}
+            onChange={(e) => {
+              set("university", (e.target.value || null) as University | null);
+              set("programme", null);
+            }}
+          >
+            <option value="">Select…</option>
+            {UNIVERSITIES.map((u) => (
+              <option key={u}>{u}</option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <Label htmlFor="year">Year of study</Label>
+          <select
+            id="year"
+            className="field"
+            value={p.study_year ?? ""}
+            onChange={(e) => set("study_year", num(e.target.value))}
+          >
+            <option value="">Select…</option>
+            {[1, 2, 3, 4, 5].map((y) => (
+              <option key={y} value={y}>
+                Year {y}
+                {y === 1 ? " (incoming or current)" : ""}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div className="sm:col-span-2">
+          <Label htmlFor="prog" hint="Only programmes named by an award are listed. Not there? Leave it; we'll flag awards that need it.">
+            Programme
+          </Label>
+          <select
+            id="prog"
+            className="field"
+            value={p.programme ?? ""}
+            disabled={!p.university}
+            onChange={(e) => set("programme", e.target.value || null)}
+          >
+            <option value="">{p.university ? "My programme isn't listed / skip" : "Choose a university first"}</option>
+            {programmes.map((x) => (
+              <option key={x}>{x}</option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <Label htmlFor="cit">Citizenship</Label>
+          <select
+            id="cit"
+            className="field"
+            value={p.citizenship ?? ""}
+            onChange={(e) => set("citizenship", (e.target.value || null) as Citizenship | null)}
+          >
+            <option value="">Select…</option>
+            {CITIZENSHIPS.map((c) => (
+              <option key={c}>{c}</option>
+            ))}
+          </select>
+        </div>
+
+        <fieldset>
+          <legend className="block text-sm font-medium mb-1">Study mode</legend>
+          <div className="flex gap-2">
+            {(["full-time", "part-time"] as const).map((m) => (
+              <label
+                key={m}
+                className={`flex-1 cursor-pointer rounded-lg border px-3 py-2 text-sm text-center capitalize ${
+                  p.enrolment_status === m ? "border-brand bg-brand/10 font-medium" : "border-line"
+                }`}
+              >
+                <input
+                  type="radio"
+                  name="mode"
+                  className="sr-only"
+                  checked={p.enrolment_status === m}
+                  onChange={() => set("enrolment_status", m)}
+                />
+                {m}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      </div>
+
+      <div className="rounded-xl bg-surface-2 p-4 space-y-4">
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div>
+            <Label htmlFor="inc" hint="Gross, before CPF, everyone in the household combined">
+              Monthly household income (S$)
+            </Label>
+            <input
+              id="inc"
+              className="field"
+              type="number"
+              inputMode="numeric"
+              min={0}
+              placeholder="e.g. 3600"
+              value={p.monthly_household_income_sgd ?? ""}
+              onChange={(e) => set("monthly_household_income_sgd", num(e.target.value))}
+            />
+          </div>
+          <div>
+            <Label htmlFor="hh" hint="Everyone living with you, including you">
+              Household size
+            </Label>
+            <input
+              id="hh"
+              className="field"
+              type="number"
+              inputMode="numeric"
+              min={1}
+              placeholder="e.g. 4"
+              value={p.household_size ?? ""}
+              onChange={(e) => set("household_size", num(e.target.value))}
+            />
+          </div>
+        </div>
+        <p className="text-sm" aria-live="polite">
+          Per capita income (PCI):{" "}
+          {pci != null ? (
+            <strong>S${pci.toLocaleString("en-SG", { maximumFractionDigits: 0 })} / month</strong>
+          ) : (
+            <span className="text-muted">fill in both to calculate. Leaving it blank is fine; income-based awards will show &quot;needs more info&quot;.</span>
+          )}
+        </p>
+      </div>
+
+      <details className="group">
+        <summary className="cursor-pointer text-sm font-medium text-brand">More details (optional)</summary>
+        <div className="grid gap-4 sm:grid-cols-3 mt-4">
+          <div>
+            <Label htmlFor="fd">First degree?</Label>
+            <select
+              id="fd"
+              className="field"
+              value={p.first_degree == null ? "" : String(p.first_degree)}
+              onChange={(e) => set("first_degree", e.target.value === "" ? null : e.target.value === "true")}
+            >
+              <option value="true">Yes</option>
+              <option value="false">No</option>
+              <option value="">Prefer not to say</option>
+            </select>
+          </div>
+          <div>
+            <Label htmlFor="house">Housing type</Label>
+            <select
+              id="house"
+              className="field"
+              value={p.housing_type ?? ""}
+              onChange={(e) => set("housing_type", e.target.value || null)}
+            >
+              <option value="">Skip</option>
+              {HOUSING_TYPES.map((h) => (
+                <option key={h}>{h}</option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <Label htmlFor="race" hint="Only used for community bursaries">
+              Race
+            </Label>
+            <select id="race" className="field" value={p.race ?? ""} onChange={(e) => set("race", e.target.value || null)}>
+              <option value="">Prefer not to say</option>
+              {RACES.map((r) => (
+                <option key={r}>{r}</option>
+              ))}
+            </select>
+          </div>
+        </div>
+      </details>
+
+      <div className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
+        <button
+          type="submit"
+          disabled={busy}
+          className="rounded-xl bg-brand text-brand-ink px-5 py-3 font-semibold hover:opacity-90 disabled:opacity-60"
+        >
+          {busy ? "Finding awards…" : "Show my top 5"}
+        </button>
+        <p className="text-xs text-muted">No sign-up. Your answers stay in this browser tab and aren&apos;t saved.</p>
+      </div>
+    </form>
+  );
+}

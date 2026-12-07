@@ -21,7 +21,7 @@ Click **Fill demo student** on the form to load the synthetic SIT demo profile (
 
 The app pages use the landing page's palette and type (white, mint `#a1ffcb`, ink `#232323`; Manrope) via `app/globals.css` and `app/layout.tsx`.
 
-The landing page's counts (5 likely, 9 needs info, 26 don't meet) are the demo student's real results from the mock matcher; update them if the data or rules change.
+The landing page's counts (153 awards; 5 likely, 11 needs info, 137 don't meet) are the demo student's real results from the mock matcher; update them if the data or rules change.
 
 The profile is kept in `sessionStorage` (this tab only) and is never put in a URL.
 

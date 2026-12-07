@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Raw fetched page text (don't publish copies of SIT pages)
+data/raw/
+pilot_output.json
+
+# Local DB / OS / editor
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

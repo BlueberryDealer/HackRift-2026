@@ -35,7 +35,7 @@ export function AwardCard({
         )}
         <div className="min-w-0 flex-1">
           <h3 className="font-serif text-lg font-semibold leading-snug">
-            <Link href={`/awards/${award.id}`} className="hover:underline">
+            <Link href={`/awards/${encodeURIComponent(award.id)}`} className="hover:underline">
               {award.name}
             </Link>
           </h3>
@@ -83,7 +83,7 @@ export function AwardCard({
 
       <div className="flex flex-wrap items-center gap-2 pt-1 text-sm">
         <Link
-          href={`/awards/${award.id}`}
+          href={`/awards/${encodeURIComponent(award.id)}`}
           className="rounded-lg bg-brand text-brand-ink px-3 py-1.5 font-medium transition hover:-translate-y-px"
         >
           How to apply

@@ -4,6 +4,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { api, profileStore } from "@/lib/api";
 import { computePci } from "@/lib/mockMatch";
+import { ProgrammePicker } from "@/components/ProgrammePicker";
+import { Select, opts } from "@/components/Select";
 import { gpaScale } from "@/lib/ranking";
 import {
   CITIZENSHIPS,
@@ -76,10 +78,11 @@ export function ProfileForm() {
   }, []);
 
   const pci = computePci(p);
-  const programmes = useMemo(
-    () => (p.university && options ? (options.programmes[p.university] ?? []) : []),
+  const groups = useMemo(
+    () => (p.university && options ? (options.programme_groups?.[p.university] ?? []) : []),
     [p.university, options],
   );
+  const programmes = useMemo(() => groups.flatMap((g) => g.programmes), [groups]);
 
   // A saved programme that isn't in this university's list would sit in state while the select
   // shows "skip", and still be sent. Clear it once the list has loaded.
@@ -113,76 +116,53 @@ export function ProfileForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <Label htmlFor="uni">University</Label>
-          <select
+          <Select
             id="uni"
-            className="field"
             value={p.university ?? ""}
-            onChange={(e) => {
-              set("university", (e.target.value || null) as University | null);
+            options={opts(UNIVERSITIES)}
+            onChange={(v) => {
+              set("university", (v || null) as University | null);
               set("programme", null);
               set("gpa_scale", null); // back to the new university's usual scale
             }}
-          >
-            <option value="">Select…</option>
-            {UNIVERSITIES.map((u) => (
-              <option key={u}>{u}</option>
-            ))}
-          </select>
+          />
         </div>
 
         <div>
           <Label htmlFor="year">Year of study</Label>
-          <select
+          <Select
             id="year"
-            className="field"
-            value={p.study_year ?? ""}
-            onChange={(e) => set("study_year", num(e.target.value))}
-          >
-            <option value="">Select…</option>
-            {[1, 2, 3, 4, 5].map((y) => (
-              <option key={y} value={y}>
-                Year {y}
-                {y === 1 ? " (incoming or current)" : ""}
-              </option>
-            ))}
-          </select>
+            value={p.study_year == null ? "" : String(p.study_year)}
+            options={[1, 2, 3, 4, 5].map((y) => ({ value: String(y), label: `Year ${y}${y === 1 ? " (incoming or current)" : ""}` }))}
+            onChange={(v) => set("study_year", num(v))}
+          />
         </div>
 
         <div className="sm:col-span-2">
           <Label htmlFor="prog" hint="Not listed? Skip it. We'll tell you which awards need it.">
             Programme
           </Label>
-          <select
+          <ProgrammePicker
             id="prog"
-            className="field"
-            value={p.programme ?? ""}
+            groups={groups}
+            value={p.programme}
             disabled={!p.university}
-            onChange={(e) => set("programme", e.target.value || null)}
-          >
-            <option value="">{p.university ? "My programme isn't listed / skip" : "Choose a university first"}</option>
-            {programmes.map((x) => (
-              <option key={x}>{x}</option>
-            ))}
-          </select>
+            onChange={(v) => set("programme", v)}
+          />
         </div>
 
         <div>
           <Label htmlFor="cit">Citizenship</Label>
-          <select
+          <Select
             id="cit"
-            className="field"
             value={p.citizenship ?? ""}
-            onChange={(e) => {
-              const c = (e.target.value || null) as Citizenship | null;
+            options={opts(CITIZENSHIPS)}
+            onChange={(v) => {
+              const c = (v || null) as Citizenship | null;
               set("citizenship", c);
               if (c !== "International Student") set("nationality", null);
             }}
-          >
-            <option value="">Select…</option>
-            {CITIZENSHIPS.map((c) => (
-              <option key={c}>{c}</option>
-            ))}
-          </select>
+          />
         </div>
 
         {p.citizenship === "International Student" && (
@@ -190,17 +170,12 @@ export function ProfileForm() {
             <Label htmlFor="nat" hint="Some awards are only for certain nationalities or regions">
               Nationality
             </Label>
-            <select
+            <Select
               id="nat"
-              className="field"
               value={p.nationality ?? ""}
-              onChange={(e) => set("nationality", (e.target.value || null) as Nationality | null)}
-            >
-              <option value="">Prefer not to say</option>
-              {NATIONALITIES.map((n) => (
-                <option key={n}>{n}</option>
-              ))}
-            </select>
+              options={opts(NATIONALITIES, "Prefer not to say")}
+              onChange={(v) => set("nationality", (v || null) as Nationality | null)}
+            />
           </div>
         )}
 
@@ -231,19 +206,12 @@ export function ProfileForm() {
           <Label htmlFor="gender" hint="Only used for awards limited to one gender">
             Gender
           </Label>
-          <select
+          <Select
             id="gender"
-            className="field"
             value={p.gender ?? ""}
-            onChange={(e) => set("gender", (e.target.value || null) as Gender | null)}
-          >
-            <option value="">Prefer not to say</option>
-            {GENDERS.map((g) => (
-              <option key={g} value={g}>
-                {g === "female" ? "Female" : "Male"}
-              </option>
-            ))}
-          </select>
+            options={[{ value: "", label: "Prefer not to say" }, ...GENDERS.map((g) => ({ value: g, label: g === "female" ? "Female" : "Male" }))]}
+            onChange={(v) => set("gender", (v || null) as Gender | null)}
+          />
         </div>
       </div>
 
@@ -319,60 +287,45 @@ export function ProfileForm() {
 
       <details className="group">
         <summary className="cursor-pointer text-sm font-medium text-brand">More details (optional)</summary>
-        <div className="grid gap-4 sm:grid-cols-3 mt-4">
+        <div className="grid gap-4 sm:grid-cols-2 mt-4">
           <div>
             <Label htmlFor="fd">First degree?</Label>
-            <select
+            <Select
               id="fd"
-              className="field"
               value={p.first_degree == null ? "" : String(p.first_degree)}
-              onChange={(e) => set("first_degree", e.target.value === "" ? null : e.target.value === "true")}
-            >
-              <option value="true">Yes</option>
-              <option value="false">No</option>
-              <option value="">Prefer not to say</option>
-            </select>
+              options={[
+                { value: "true", label: "Yes" },
+                { value: "false", label: "No" },
+                { value: "", label: "Prefer not to say" },
+              ]}
+              onChange={(v) => set("first_degree", v === "" ? null : v === "true")}
+            />
           </div>
           <div>
             <Label htmlFor="house">Housing type</Label>
-            <select
+            <Select
               id="house"
-              className="field"
               value={p.housing_type ?? ""}
-              onChange={(e) => set("housing_type", e.target.value || null)}
-            >
-              <option value="">Skip</option>
-              {HOUSING_TYPES.map((h) => (
-                <option key={h}>{h}</option>
-              ))}
-            </select>
+              options={opts(HOUSING_TYPES, "Skip")}
+              onChange={(v) => set("housing_type", v || null)}
+            />
           </div>
           <div>
             <Label htmlFor="race" hint="Only used for community bursaries">
               Race
             </Label>
-            <select id="race" className="field" value={p.race ?? ""} onChange={(e) => set("race", e.target.value || null)}>
-              <option value="">Prefer not to say</option>
-              {RACES.map((r) => (
-                <option key={r}>{r}</option>
-              ))}
-            </select>
+            <Select id="race" value={p.race ?? ""} options={opts(RACES, "Prefer not to say")} onChange={(v) => set("race", v || null)} />
           </div>
           <div>
             <Label htmlFor="cluster" hint="Some SIT awards are for one cluster">
               Course cluster
             </Label>
-            <select
+            <Select
               id="cluster"
-              className="field"
               value={p.course_cluster ?? ""}
-              onChange={(e) => set("course_cluster", e.target.value || null)}
-            >
-              <option value="">Skip</option>
-              {(options?.course_clusters ?? []).map((c) => (
-                <option key={c}>{c}</option>
-              ))}
-            </select>
+              options={opts(options?.course_clusters ?? [], "Skip")}
+              onChange={(v) => set("course_cluster", v || null)}
+            />
           </div>
           <div className="sm:col-span-2">
             <Label htmlFor="gpa" hint="Skip if you're incoming">
@@ -393,19 +346,19 @@ export function ProfileForm() {
                 value={p.gpa ?? ""}
                 onChange={(e) => set("gpa", num(e.target.value))}
               />
-              <select
-                aria-label="GPA scale"
-                className="field"
-                style={{ flex: "none", width: "6rem" }}
+              <Select
+                ariaLabel="GPA scale"
+                style={{ flex: "none", width: "7rem" }}
                 value={String(gpaScale(p))}
-                onChange={(e) => set("gpa_scale", Number(e.target.value))}
-              >
-                <option value="5">/ 5.00</option>
-                <option value="4">/ 4.00</option>
-              </select>
+                options={[
+                  { value: "5", label: "/ 5.00" },
+                  { value: "4", label: "/ 4.00" },
+                ]}
+                onChange={(v) => set("gpa_scale", Number(v))}
+              />
             </div>
           </div>
-          <div className="sm:col-span-3">
+          <div className="sm:col-span-2">
             <Label
               htmlFor="highlights"
               hint="CCAs, leadership, volunteering, competitions. Helps us explain how you fit merit-based awards. Don't include your name or NRIC."

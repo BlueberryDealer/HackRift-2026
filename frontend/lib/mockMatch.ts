@@ -1,6 +1,6 @@
-// MOCK MATCHER: a stand-in for the FastAPI POST /match until the backend exists.
-// It follows the same rules as the spec (docs/spec.md §7) so the UI behaves realistically,
-// but the real rules engine, ranking formula and tests live in the backend.
+// The frontend's rules engine: the same rules as backend/scholaria/rules/evaluator.py (test_parity
+// checks they agree award by award). Used when the backend isn't running or can't be reached.
+// Callers pass a sanitised profile (lib/profile.ts) and normalised awards (lib/awardData.ts).
 //
 // Three-valued logic: every check is true (meets), false (doesn't meet) or null (unknown).
 // Any false -> does_not_meet. Otherwise any unknown -> needs_info. Only all-known-true -> likely_meets.
@@ -262,8 +262,10 @@ function evalNode(n: RuleNode, p: StudentProfile, pci: number | null, t: Trace):
   return kids.includes(null) ? null : false;
 }
 
-const lowConfidence = (a: AwardRecord, field: string) =>
-  a.confidence_by_field[field] != null && a.confidence_by_field[field] < CONFIDENCE_GATE;
+const lowConfidence = (a: AwardRecord, field: string) => {
+  const c = a.confidence_by_field?.[field];
+  return c != null && c < CONFIDENCE_GATE;
+};
 
 function checkList(
   label: string,
@@ -335,6 +337,21 @@ export function clustersForProgramme(
   return rules.find((r) => r.keywords.some((k) => l.includes(k)))?.clusters ?? null;
 }
 
+/** An award's programme names in the form's spelling (data/programmes.json), for the student's university:
+ *  "Bachelor of Engineering with Honours in Civil Engineering" -> "Civil Engineering", "Allied Health" -> its
+ *  programmes. Names without an alias stay as they are. Same as expand_programmes in the backend. */
+export function expandProgrammes(
+  programmes: string[] | null,
+  university: string | null,
+  table: ProgrammeClusters | null | undefined,
+): string[] | null {
+  if (programmes == null) return null;
+  const aliases = (university && table?.programme_aliases?.[university]) || {};
+  const out: string[] = [];
+  for (const v of programmes) for (const c of aliases[v.toLowerCase()] ?? [v]) if (!out.includes(c)) out.push(c);
+  return out;
+}
+
 /** The student's cluster: the one they picked, else worked out from their programme, else null (skipped). */
 function studentClusters(p: StudentProfile, table: ProgrammeClusters | null | undefined) {
   if (p.course_cluster) return { clusters: [normaliseCluster(p.course_cluster, table)], derived: false };
@@ -346,7 +363,7 @@ function studentClusters(p: StudentProfile, table: ProgrammeClusters | null | un
  *  say "selected" programmes (those stay needs info even for a student in the right cluster). */
 export function clusterOnly(a: AwardRecord): boolean {
   if (a.programmes != null || !a.course_clusters?.length) return false;
-  return !a.warnings.some((w) => /\bselected\b/i.test(w) && /programme/i.test(w));
+  return !(a.warnings ?? []).some((w) => /\bselected\b/i.test(w) && /programme/i.test(w));
 }
 
 /** An international student who skipped nationality, on an award whose labels we can all read:
@@ -395,7 +412,7 @@ export function needBased(a: AwardRecord, moe?: MoeTiers | null): boolean {
   if (!moe || hasIncomeRule(a.eligibility)) return false;
   const match = new RegExp(moe.need_based_text.match, "i");
   const soft = new RegExp(moe.need_based_text.soft, "i");
-  return [...a.warnings, ...(a.merit_requirements ?? [])].some((t) => match.test(t) && !soft.test(t));
+  return [...(a.warnings ?? []), ...(a.merit_requirements ?? [])].some((t) => match.test(t) && !soft.test(t));
 }
 
 const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
@@ -469,7 +486,7 @@ export function evaluate(
   //    Year, enrolment and course cluster: only checked when the source states them.
   if (!clusterOnly(a)) {
     checks.push(
-      checkList("Programme", a.programmes, p.programme, t, {
+      checkList("Programme", expandProgrammes(a.programmes, p.university, table), p.programme, t, {
         nullIsUnknown: true,
         unsure: lowConfidence(a, "programmes"),
         short: true,

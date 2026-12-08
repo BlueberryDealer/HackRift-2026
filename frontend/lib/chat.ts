@@ -1,6 +1,7 @@
 // Rule-based chat (port of api_chat in backend/scholaria/api.py, same replies). No LLM.
 // Used by app/api/chat when the backend isn't running, so /chat works with plain `npm run dev`.
 import { computePci, evaluate, mockMatch, studentTier, TODAY } from "./mockMatch";
+import { sanitiseProfile } from "./profile";
 import { mergeRules } from "./ranking";
 import type {
   AwardRecord,
@@ -21,6 +22,7 @@ export interface ChatData {
 }
 
 const UNIS: University[] = ["NUS", "NTU", "SMU", "SIT", "SUTD", "SUSS"];
+export const CHAT_MAX_MESSAGE = 1000; // same as MAX_MESSAGE in backend/scholaria/chat.py
 
 const BLANK: StudentProfile = {
   university: null,
@@ -83,9 +85,9 @@ function topFive(profile: StudentProfile, d: ChatData) {
 const words = (s: string, re: RegExp) => s.match(re) ?? [];
 
 export function chatReply(rawMessage: string, given: StudentProfile | null, d: ChatData): ChatResponse {
-  const original = rawMessage.trim();
+  const original = rawMessage.trim().slice(0, CHAT_MAX_MESSAGE);
   const message = original.toLowerCase();
-  let profile: StudentProfile = { ...BLANK, ...(given ?? {}) };
+  let profile: StudentProfile = given ? sanitiseProfile(given) : { ...BLANK };
   const reply = (text: string, extra: Partial<ChatResponse> = {}): ChatResponse => ({
     reply: text,
     profile,
@@ -133,7 +135,7 @@ export function chatReply(rawMessage: string, given: StudentProfile | null, d: C
     !/^(what|how|why|can|do) /.test(message)
   )
     programme = strip(original);
-  if (programme && !isDetail) profile = { ...profile, programme };
+  if (programme && !isDetail) profile = { ...profile, programme: programme.slice(0, 200) };
 
   // 3. Greeting
   if (message.split(/\s+/).some((w) => ["hello", "hi", "hey", "start"].includes(w)))

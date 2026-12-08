@@ -253,6 +253,20 @@ def clusters_for_programme(university: Optional[str], programme: Optional[str], 
     return None
 
 
+def expand_programmes(programmes: Optional[list[str]], university: Optional[str], table: Optional[dict]) -> Optional[list[str]]:
+    """An award's programme names in the form's spelling (data/programmes.json), for the student's university.
+    Names without an alias stay as they are. Same as expandProgrammes in frontend/lib/mockMatch.ts."""
+    if programmes is None:
+        return None
+    aliases = (university and ((table or {}).get("programme_aliases") or {}).get(university)) or {}
+    out: list[str] = []
+    for v in programmes:
+        for c in aliases.get(v.lower(), [v]):
+            if c not in out:
+                out.append(c)
+    return out
+
+
 def cluster_only(a: Award) -> bool:
     """Open to any programme in its clusters: programmes not named, clusters named, and no
     warning says "selected" programmes (those stay needs info even in the right cluster)."""
@@ -371,6 +385,8 @@ def evaluate(
     for crit in FLAT_CRITERIA:
         if crit.record_key == "programmes" and cluster_only(a):
             r = ...
+        elif crit.record_key == "programmes":
+            r = _flat({**a, "programmes": expand_programmes(a.get("programmes"), p.university, table)}, crit, p, pci, t)
         else:
             r = _flat(a, crit, p, pci, t)
         if r is not ...:

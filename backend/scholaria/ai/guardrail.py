@@ -118,6 +118,10 @@ class JevGuardrail(Guardrail):
 
 
 def get_guardrail() -> Guardrail:
+    if config.GUARDRAIL == "fake":  # offline stand-in for CI and e2e tests (ai/fakes.py)
+        from .fakes import FakeGuardrail
+
+        return FakeGuardrail()
     if config.GUARDRAIL in ("off", "none", "0", "false"):
         return NoGuardrail("off")
     if not config.TYPESAFE_API_KEY:

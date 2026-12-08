@@ -3,7 +3,9 @@ from __future__ import annotations
 
 from typing import Any, Literal, Optional
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
+
+from .profile import sanitise_profile
 
 University = Literal["NUS", "NTU", "SMU", "SUTD", "SIT", "SUSS"]
 Citizenship = Literal["Singapore Citizen", "Singapore Permanent Resident", "International Student"]
@@ -11,9 +13,20 @@ MatchStatus = Literal["likely_meets", "needs_info", "does_not_meet"]
 
 
 class StudentProfile(BaseModel):
-    """Every field is optional: a missing answer makes rules that need it unknown, never eligible."""
+    """Every field is optional: a missing answer makes rules that need it unknown, never eligible.
+
+    Built leniently: any answer that is blank, the wrong type or out of range (negative income,
+    household of 0, GPA above its scale, unknown university, ...) becomes None instead of a 422,
+    exactly like frontend/lib/profile.ts. See profile.py."""
 
     model_config = ConfigDict(extra="ignore")
+
+    @model_validator(mode="before")
+    @classmethod
+    def _sanitise(cls, data: Any) -> Any:
+        if isinstance(data, BaseModel):
+            data = data.model_dump()
+        return sanitise_profile(data)
 
     university: Optional[University] = None
     programme: Optional[str] = None

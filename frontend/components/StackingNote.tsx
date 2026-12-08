@@ -47,7 +47,7 @@ export function StackingNote({ awards }: { awards: AwardRecord[] }) {
           const v = verdictFor(a, picks.filter((b) => b.id !== a.id));
           return (
             <li key={a.id} className="flex items-center justify-between gap-3 py-2">
-              <Link href={`/awards/${a.id}`} className="min-w-0 truncate hover:underline">
+              <Link href={`/awards/${encodeURIComponent(a.id)}`} className="min-w-0 truncate hover:underline">
                 {a.name}
               </Link>
               <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium ${LABEL[v].cls}`}>{LABEL[v].text}</span>

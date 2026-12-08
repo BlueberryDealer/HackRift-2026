@@ -43,7 +43,7 @@ export function StackingPanel({ award }: { award: AwardRecord }) {
                 <ul className="list-disc pl-5 text-muted">
                   {rows.map(({ p }) => (
                     <li key={p.id}>
-                      <Link href={`/awards/${p.id}`} className="hover:underline">
+                      <Link href={`/awards/${encodeURIComponent(p.id)}`} className="hover:underline">
                         {p.name}
                       </Link>
                     </li>

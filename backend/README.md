@@ -62,8 +62,10 @@ Shared data files: `data/*_awards.json`, `data/programme_clusters.json`, `data/m
 | `RERANK_PER_TAB` | `5` | How many top awards of each results tab (bursaries & grants, scholarships) Claude reviews in its one call. 5 = only the picks the student sees, to save credits. The old `RERANK_SHORTLIST` (a total) still works and is split in two. |
 | `RERANK_EFFORT` | `low` | Claude effort; `medium` is slower and more thorough |
 | `AI_ENABLED` | `1` | `0` turns the Claude step off |
+| `AI_PROVIDER` | `anthropic` | `fake` = an offline stand-in (`ai/fakes.py`) that writes demo notes without a key. For CI and e2e tests only |
+| `RERANK_TIMEOUT_S` | `50` | Per Claude attempt (the SDK retries once). Keep 2 x this + 2 x `TYPESAFE_TIMEOUT_S` under the frontend's 120 s AI wait |
 | `TYPESAFE_API_KEY` | none | Turns on the Jev guardrail: screens the student's notes before Claude, checks Claude's text before the student. Without it the AI text carries a disclaimer |
-| `GUARDRAIL` | `auto` | `auto` = Jev on when the key is set; `off` = never |
+| `GUARDRAIL` | `auto` | `auto` = Jev on when the key is set; `off` = never; `fake` = always passes (CI only) |
 | `TYPESAFE_BASE_URL` | `https://api.typesafe.ai` | Calls `POST {base}/v1/systemone` (TypeSafe quickstart) |
 | `TYPESAFE_DEFAULT_MODEL` | `jev-latest` | |
 | `CORS_ORIGINS` | `http://localhost:3000` | Only needed if the browser calls the API directly |

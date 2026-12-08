@@ -1,0 +1,392 @@
+{
+  "about": "Programme names for the /check form, grouped by school or faculty (SIT: by cluster).",
+  "source": "MOE Graduate Employment Survey 2024 (data.gov.sg), deduped: honours/non-honours and cum laude rows merged, double degrees kept.",
+  "source_url": "https://data.gov.sg/datasets/d_3c55210de27fcccda2ed0c63fdd2b352/view",
+  "added_from_official_sites": {
+    "NUS": {
+      "note": "Computing and College of Design and Engineering programme pages; MOE CourseFinder (Geospatial Intelligence)",
+      "urls": [
+        "https://www.comp.nus.edu.sg/admissions/programmes",
+        "https://cde.nus.edu.sg/undergraduate/programmes",
+        "https://www.moe.gov.sg/coursefinder/coursedetail/1g-bachelor-of-science-in-geospatial-intelligence"
+      ],
+      "programmes": [
+        "Artificial Intelligence",
+        "Business Artificial Intelligence Systems",
+        "Robotics and Machine Intelligence",
+        "Infrastructure and Project Management",
+        "Environmental and Sustainability Engineering",
+        "Geospatial Intelligence"
+      ]
+    },
+    "SMU": {
+      "note": "named on SMU award pages",
+      "urls": [],
+      "programmes": [
+        "Software Engineering"
+      ]
+    },
+    "SIT": {
+      "note": "SIT undergraduate programmes page (current intake); older names kept for students already enrolled",
+      "urls": [
+        "https://www.singaporetech.edu.sg/undergraduate-programmes",
+        "https://www.singaporetech.edu.sg/undergraduate-programmes/applied-computing-fintech",
+        "https://www.singaporetech.edu.sg/undergraduate-programmes/applied-computing-csm",
+        "https://www.singaporetech.edu.sg/undergraduate-programmes/computing-science"
+      ],
+      "programmes": [
+        "Applied Artificial Intelligence",
+        "Applied Artificial Intelligence and Engineering",
+        "Applied Computing (CSM pathway for working adults)",
+        "Applied Computing (Fintech)",
+        "Aviation Management",
+        "Business and Infocomm Technology",
+        "Civil Engineering",
+        "Communication and Digital Media",
+        "Digital Supply Chain",
+        "Electrical and Electronic Engineering",
+        "Hospitality and Tourism Management",
+        "Infrastructure and Systems Engineering (CSM pathway for working adults)",
+        "Electrical and Electronic Engineering (CSM pathway for working adults)",
+        "Integrated Studies in Technology and Management (Supply Chain)",
+        "Mechanical Engineering",
+        "Nursing",
+        "Robotics Systems",
+        "Sustainable Built Environment",
+        "User Experience and Product Management"
+      ]
+    }
+  },
+  "checked": "2026-12-08",
+  "build": "python3 scripts/build_programmes.py (also writes programme_aliases in programme_clusters.json)",
+  "universities": {
+    "NUS": [
+      {
+        "group": "Arts and Social Sciences",
+        "programmes": [
+          "Arts (all majors)",
+          "Social Sciences (all majors)"
+        ]
+      },
+      {
+        "group": "Business",
+        "programmes": [
+          "Business Administration",
+          "Business Administration (Accountancy)",
+          "Real Estate"
+        ]
+      },
+      {
+        "group": "Computing",
+        "programmes": [
+          "Artificial Intelligence",
+          "Business Analytics",
+          "Business Artificial Intelligence Systems",
+          "Computer Science",
+          "Information Security",
+          "Information Systems"
+        ]
+      },
+      {
+        "group": "Design and Engineering",
+        "programmes": [
+          "Architecture",
+          "Biomedical Engineering",
+          "Chemical Engineering",
+          "Civil Engineering",
+          "Computer Engineering",
+          "Electrical Engineering",
+          "Engineering Science",
+          "Environmental and Sustainability Engineering",
+          "Industrial Design",
+          "Industrial and Systems Engineering",
+          "Infrastructure and Project Management",
+          "Landscape Architecture",
+          "Materials Science and Engineering",
+          "Mechanical Engineering",
+          "Robotics and Machine Intelligence"
+        ]
+      },
+      {
+        "group": "Science",
+        "programmes": [
+          "Science (all other majors)",
+          "Computational Biology",
+          "Data Science and Analytics",
+          "Environmental Studies",
+          "Geospatial Intelligence",
+          "Pharmacy"
+        ]
+      },
+      {
+        "group": "Dentistry",
+        "programmes": [
+          "Dentistry"
+        ]
+      },
+      {
+        "group": "Law",
+        "programmes": [
+          "Law"
+        ]
+      },
+      {
+        "group": "Medicine and Nursing",
+        "programmes": [
+          "Medicine",
+          "Nursing"
+        ]
+      },
+      {
+        "group": "Music",
+        "programmes": [
+          "Music"
+        ]
+      }
+    ],
+    "NTU": [
+      {
+        "group": "Business",
+        "programmes": [
+          "Accountancy",
+          "Accountancy and Business",
+          "Business",
+          "Business and Computer Engineering (Double Degree)",
+          "Business and Computing (Double Degree)"
+        ]
+      },
+      {
+        "group": "Computing and Data Science",
+        "programmes": [
+          "Computer Engineering",
+          "Computer Science",
+          "Data Science and Artificial Intelligence"
+        ]
+      },
+      {
+        "group": "Engineering",
+        "programmes": [
+          "Aerospace Engineering",
+          "Bioengineering",
+          "Chemical and Biomolecular Engineering",
+          "Civil Engineering",
+          "Electrical and Electronic Engineering",
+          "Engineering and Economics (Double Degree)",
+          "Environmental Engineering",
+          "Information Engineering and Media",
+          "Maritime Studies",
+          "Materials Engineering",
+          "Mechanical Engineering"
+        ]
+      },
+      {
+        "group": "Humanities, Arts and Social Sciences",
+        "programmes": [
+          "Art, Design and Media",
+          "Chinese",
+          "Communication Studies",
+          "Economics",
+          "English",
+          "History",
+          "Interdisciplinary Double Major",
+          "Linguistics and Multilingual Studies",
+          "Philosophy",
+          "Psychology",
+          "Public Policy and Global Affairs",
+          "Sociology"
+        ]
+      },
+      {
+        "group": "Science",
+        "programmes": [
+          "Biological and Biomedical Sciences",
+          "Biological Sciences and Psychology",
+          "Biomedical Sciences and Chinese Medicine",
+          "Chemistry and Biological Chemistry",
+          "Environmental Earth Systems Science",
+          "Mathematical Sciences",
+          "Physics and Applied Physics"
+        ]
+      },
+      {
+        "group": "Education (NIE)",
+        "programmes": [
+          "Arts (with Education)",
+          "Science (with Education)",
+          "Sport Science and Management"
+        ]
+      },
+      {
+        "group": "Medicine",
+        "programmes": [
+          "Medicine"
+        ]
+      }
+    ],
+    "SMU": [
+      {
+        "group": "Accountancy",
+        "programmes": [
+          "Accountancy"
+        ]
+      },
+      {
+        "group": "Business",
+        "programmes": [
+          "Business Management"
+        ]
+      },
+      {
+        "group": "Computing and Information Systems",
+        "programmes": [
+          "Computer Science",
+          "Computing and Law",
+          "Information Systems",
+          "Software Engineering"
+        ]
+      },
+      {
+        "group": "Economics",
+        "programmes": [
+          "Economics"
+        ]
+      },
+      {
+        "group": "Law",
+        "programmes": [
+          "Law"
+        ]
+      },
+      {
+        "group": "Social Sciences",
+        "programmes": [
+          "Social Sciences"
+        ]
+      }
+    ],
+    "SUTD": [
+      {
+        "group": "Pillars",
+        "programmes": [
+          "Architecture and Sustainable Design",
+          "Computer Science and Design",
+          "Design and Artificial Intelligence",
+          "Engineering Product Development",
+          "Engineering Systems and Design"
+        ]
+      }
+    ],
+    "SIT": [
+      {
+        "group": "Engineering",
+        "programmes": [
+          "Aerospace Engineering",
+          "Aircraft Systems Engineering",
+          "Civil Engineering",
+          "Computer Engineering",
+          "Digital Supply Chain",
+          "Electrical and Electronic Engineering",
+          "Electrical and Electronic Engineering (CSM pathway for working adults)",
+          "Electrical Power Engineering",
+          "Electronics and Data Engineering",
+          "Infrastructure and Systems Engineering (CSM pathway for working adults)",
+          "Marine Engineering",
+          "Mechanical Design and Manufacturing Engineering",
+          "Mechanical Engineering",
+          "Mechatronics Systems",
+          "Naval Architecture and Marine Engineering",
+          "Offshore Engineering",
+          "Robotics Systems",
+          "Sustainable Built Environment",
+          "Sustainable Infrastructure Engineering (Building Services)",
+          "Sustainable Infrastructure Engineering (Land)",
+          "Systems Engineering (ElectroMechanical Systems)"
+        ]
+      },
+      {
+        "group": "Food, Chemical and Biotechnology",
+        "programmes": [
+          "Chemical Engineering",
+          "Food Technology",
+          "Pharmaceutical Engineering"
+        ]
+      },
+      {
+        "group": "Infocomm Technology",
+        "programmes": [
+          "Applied Artificial Intelligence",
+          "Applied Artificial Intelligence and Engineering",
+          "Applied Computing (CSM pathway for working adults)",
+          "Applied Computing (Fintech)",
+          "Business and Infocomm Technology",
+          "Computer Science in Interactive Media and Game Development",
+          "Computer Science in Real-Time Interactive Simulation",
+          "Computing Science (with University of Glasgow)",
+          "Information and Communications Technology (Information Security)",
+          "Information and Communications Technology (Software Engineering)",
+          "Integrated Studies in Technology and Management (Supply Chain)",
+          "User Experience and Game Design",
+          "User Experience and Product Management"
+        ]
+      },
+      {
+        "group": "Health and Social Sciences",
+        "programmes": [
+          "Diagnostic Radiography",
+          "Dietetics and Nutrition",
+          "Nursing",
+          "Occupational Therapy",
+          "Physiotherapy",
+          "Radiation Therapy",
+          "Speech and Language Therapy"
+        ]
+      },
+      {
+        "group": "Business, Communication and Design",
+        "programmes": [
+          "Accountancy",
+          "Air Transport Management",
+          "Aviation Management",
+          "Communication and Digital Media",
+          "Digital Communications and Integrated Media",
+          "Food Business Management (Baking and Pastry Arts)",
+          "Food Business Management (Culinary Arts)",
+          "Hospitality Business",
+          "Hospitality and Tourism Management"
+        ]
+      },
+      {
+        "group": "Design and Media",
+        "programmes": [
+          "Digital Art and Animation"
+        ]
+      }
+    ],
+    "SUSS": [
+      {
+        "group": "Business",
+        "programmes": [
+          "Accountancy",
+          "Business Analytics",
+          "Finance",
+          "Marketing",
+          "Supply Chain Management"
+        ]
+      },
+      {
+        "group": "Human Development",
+        "programmes": [
+          "Early Childhood Education",
+          "Human Resource Management",
+          "Social Work"
+        ]
+      },
+      {
+        "group": "Law",
+        "programmes": [
+          "Law"
+        ]
+      }
+    ]
+  }
+}

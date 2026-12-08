@@ -47,3 +47,15 @@ describe("formatAmount without a fixed value", () => {
     expect(formatAmount(noted("need-assessed; from S$1,500", "NUS"))).toBe("Depends on financial need");
   });
 });
+
+describe("format edge cases", () => {
+  it("handles unknown amount bases and bad dates", async () => {
+    const { formatAmount, formatDate } = await import("./format");
+    const a = { institution: "SIT", amount: { value: 500, currency: "SGD", basis: "weekly", note: null } } as unknown as Parameters<typeof formatAmount>[0];
+    expect(formatAmount(a)).toBe("S$500");
+    expect(formatDate("not a date")).toBeNull();
+    expect(formatDate(null)).toBeNull();
+    expect(formatDate("2027-03-19")).toMatch(/2027/);
+  });
+});
+

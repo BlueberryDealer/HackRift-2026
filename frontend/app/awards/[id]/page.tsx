@@ -4,7 +4,7 @@ import { CoachPanel } from "@/components/AgentPanels";
 import { StackingPanel } from "@/components/StackingPanel";
 import { BondBadge, DeadlineBadge, TypeBadge } from "@/components/Badges";
 import { getAward } from "@/lib/awards";
-import { formatAmount, institutionLabel } from "@/lib/format";
+import { formatAmount, formatDate, institutionLabel } from "@/lib/format";
 import { describe } from "@/lib/mockMatch";
 import type { AwardRecord, RuleNode } from "@/lib/types";
 import { splitWarnings } from "@/lib/warnings";
@@ -55,9 +55,7 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
   const a = getAward(id);
   if (!a) notFound();
   const { forStudent } = splitWarnings(a.warnings);
-  const retrieved = a.source_retrieved_at
-    ? new Date(a.source_retrieved_at).toLocaleDateString("en-SG", { day: "numeric", month: "short", year: "numeric" })
-    : null;
+  const retrieved = formatDate(a.source_retrieved_at);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 space-y-6">

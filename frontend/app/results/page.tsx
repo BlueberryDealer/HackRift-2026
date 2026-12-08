@@ -268,6 +268,8 @@ function MoreAwards({
     rows.some((r) => r.status === "likely_meets") ? "likely_meets" : "needs_info",
   );
   const [limit, setLimit] = useState(PAGE);
+  const likely = rows.filter((r) => r.status === "likely_meets").length;
+  const needs = rows.length - likely;
   const q = query.trim().toLowerCase();
   const matching = useMemo(
     () =>
@@ -291,22 +293,24 @@ function MoreAwards({
 
   return (
     <section className="space-y-4">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-expanded={open}
-        aria-controls="more-awards"
-        className="flex w-full items-center justify-between rounded-2xl border border-line bg-surface px-4 py-3 text-left font-semibold hover:bg-surface-2"
-      >
-        <span>
-          More {label} ({rows.length})
-          <span className="block text-xs font-normal text-muted">
-            {rows.filter((r) => r.status === "likely_meets").length} likely ·{" "}
-            {rows.filter((r) => r.status === "needs_info").length} need more info
-          </span>
-        </span>
-        <span aria-hidden className={`transition-transform ${open ? "rotate-180" : ""}`}>⌄</span>
-      </button>
+      <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5 space-y-3">
+        <div className="space-y-1">
+          <h2 className="font-serif text-xl font-semibold">Other {label} you could apply for</h2>
+          <p className="text-sm text-muted">
+            Your top 5 are above. These {rows.length} also passed the checks: {likely} likely meet the criteria and{" "}
+            {needs} need you to confirm something first. They&apos;re ranked the same way, so the best ones come first.
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setOpen((o) => !o)}
+          aria-expanded={open}
+          aria-controls="more-awards"
+          className="rounded-full border border-line px-4 py-2 text-sm font-medium hover:bg-surface-2"
+        >
+          {open ? "Hide the list" : `Show all ${rows.length}`}
+        </button>
+      </div>
 
       {open && (
         <div id="more-awards" className="space-y-4">
@@ -337,7 +341,7 @@ function MoreAwards({
                 setQuery(e.target.value);
                 setLimit(PAGE);
               }}
-              placeholder="Search by name or provider"
+              placeholder="Search these by name or provider"
               aria-label={`Search more ${label}`}
               className="field sm:ml-auto sm:max-w-xs"
             />

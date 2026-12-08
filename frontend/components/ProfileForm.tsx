@@ -281,6 +281,33 @@ export function ProfileForm() {
             <span className="text-muted">fill in both to calculate. Leaving it blank is fine; income-based awards will show &quot;needs more info&quot;.</span>
           )}
         </p>
+        <details className="rounded-lg border border-line bg-surface px-3 py-2 text-sm">
+          <summary className="cursor-pointer font-medium text-brand">What counts as household income?</summary>
+          <div className="mt-2 space-y-2 text-muted">
+            <p>
+              <span className="font-medium text-ink">Who:</span> everyone living in your home who earns money. Usually your
+              parents, plus any working siblings or grandparents who live with you. Count yourself if you work.
+            </p>
+            <p>
+              <span className="font-medium text-ink">Which number:</span> each person&apos;s gross monthly pay, the amount{" "}
+              <em>before</em> CPF is taken off. On a payslip it&apos;s the &quot;gross pay&quot; line, not what reaches the
+              bank. Add them all up.
+            </p>
+            <p>
+              <span className="font-medium text-ink">Pay that changes month to month</span> (overtime, commission,
+              self-employed, gig work): use a rough monthly average over the past year.
+            </p>
+            <p>
+              <span className="font-medium text-ink">Household size:</span> everyone living with you, including you and
+              people who don&apos;t earn anything.
+            </p>
+            <p>
+              An estimate is fine here: we only use it to sort awards, and it&apos;s never saved. When you apply, the
+              university asks for documents and works out the exact figure under its own rules, so check edge cases
+              (a parent living elsewhere, rental income) with its financial aid office.
+            </p>
+          </div>
+        </details>
       </div>
 
       <details className="group">

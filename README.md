@@ -18,7 +18,10 @@ What we found while collecting the data (`data/`, collected 8 Oct to 7 Dec 2026)
 
 The students who need aid most are the least likely to have time to read 300 pages.
 
-_Survey evidence: add 1-2 numbers from the team's student survey here (only what was measured)._
+From our student survey (5 students so far, Dec 2026):
+- **3 of 5 aren't sure they got everything they qualified for.** One found out about a scholarship they met the criteria for only after it closed; two still don't know.
+- **2 of 5 found at least one award only because a senior or coursemate sent them the link.** One gave up after 40 minutes because they couldn't work out how to count household income.
+- **3 of 5 said a one-page checker would help**, especially one that shows which awards are still open, what documents to prepare, and needs no account.
 
 ## What it does
 

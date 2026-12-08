@@ -32,3 +32,16 @@ python scripts/extract_awards.py --uni sit --only bond-free --limit 10 --terms-r
 python scripts/extract_awards.py --uni sit --limit 50 --terms-reviewed                   # first 50 pages
 ```
 At a 3-second delay, all 321 pages take about 16 minutes to fetch. Extraction is one Claude call per page, plus up to 4 short classification calls.
+
+## Removed on 7 Dec 2026 (discontinued)
+- **SYNthesize Bursary (SIT):** the page returns 403. It is still in Daryl's data/sit_sample.json, which was left untouched.
+- **SMU Study Award Tiers 1-2-3A:** the page returns 403.
+- **SIMPDF Study Award (SUSS):** it is no longer on the SUSS page.
+
+See MANUAL_REVIEW.md.
+
+## SIT blocks automated access (checked 7 Dec 2026)
+- **What scripts get:** www.singaporetech.edu.sg sits behind Imperva Incapsula bot protection. A non-browser request receives a ~212-byte JavaScript challenge page (`_Incapsula_Resource`, `noindex,nofollow`) in place of the page content. That is why the script reported that the pages had "almost no text". The pages are not JS-rendered in the normal sense.
+- **What the script does:** it detects these challenge pages, never caches them, stops the SIT host and writes every SIT page to `data/raw/sit_manual.json` for manual entry. **Do not try to get around the challenge.** Enter SIT records by hand from a normal browser, or ask SIT for the data.
+- **robots.txt:** it does not disallow the financial-aid pages, but the bot wall makes SIT's intent clear.
+- **SYNthesize Bursary:** removed from `data/sources/sit.json`. Browsers also get a 403 for it.

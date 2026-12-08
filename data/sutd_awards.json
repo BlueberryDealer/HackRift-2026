@@ -18,7 +18,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -57,7 +59,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students in any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -74,7 +77,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -93,8 +97,12 @@
     "application_url": null,
     "amount": null,
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -117,7 +125,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2024 to 2026 looks out of date; do not assume the next cycle"
+      "academic_year 2024 to 2026 looks out of date; do not assume the next cycle",
+      "preference for Singapore Citizens and PRs"
     ],
     "evidence_by_field": {
       "name": "AM Family Capital Foundation – SUTD Bursary",
@@ -133,7 +142,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/am-family-capital-foundation-sutd-bursary/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/am-family-capital-foundation-sutd-bursary/",
+      "citizenship": "any nationality, with preference for Singapore Citizens and PRs",
+      "programmes": "Full-time undergraduates enrolled in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -150,7 +161,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "citizenship": 0.85,
+      "programmes": 0.85
     }
   },
   {
@@ -172,7 +185,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -209,7 +224,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "provider": "provide financial assistance to deserving students pursuing their studies at SUTD"
+      "provider": "provide financial assistance to deserving students pursuing their studies at SUTD",
+      "programmes": "Full-time SUTD undergraduate students in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -226,7 +242,8 @@
       "stacking_allowed": 0.85,
       "stacking_note": 0.85,
       "provider": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -334,7 +351,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -373,7 +392,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "enrolled in any year of study and in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -392,7 +412,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -415,7 +436,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -451,7 +474,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
-      "conditions_url": "Char Yong (Dabu) Association – SUTD Bursary Award"
+      "conditions_url": "Char Yong (Dabu) Association – SUTD Bursary Award",
+      "programmes": "Full-time SUTD undergraduate students enrolled in any year of study in any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -466,7 +490,8 @@
       "stacking_allowed": 0.95,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -489,7 +514,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -526,7 +553,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment."
+      "stacking_note": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
+      "programmes": "Full-time SUTD undergraduate students enrolled in any year of study in any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -543,7 +571,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -565,7 +594,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -588,7 +619,8 @@
       "'Since Academic Year 2023' indicates when the award was established, not the current academic year, so academic_year is left blank.",
       "Page says 'any year of study' but gives no specific years, so study_year is left empty.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Chong Yee Temple – SUTD Bursary Award",
@@ -604,7 +636,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/chong-yee-temple-sutd-bursary-award/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/chong-yee-temple-sutd-bursary-award/",
+      "programmes": "Full-time undergraduate students enrolled in any year of study at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -621,7 +654,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -729,7 +763,9 @@
       "Singapore Permanent Resident",
       "Citizen of any other ASEAN nation"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -767,7 +803,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students enrolled in any year of study in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -784,7 +821,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -893,7 +931,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -917,7 +957,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2019 to 2022 looks out of date; do not assume the next cycle"
+      "academic_year 2019 to 2022 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Decision Science Agency – SUTD Study Award",
@@ -935,7 +976,8 @@
       "merit_requirements": "Active Fifth Row/CCA and community involvement",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -954,7 +996,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -977,10 +1020,12 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -997,7 +1042,9 @@
       "Page says 'Since Academic Year 2022' but does not state the current academic year.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Deutsche Bank Study Award",
@@ -1012,7 +1059,9 @@
       "merit_requirements": "Good academic standing",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/deutsche-bank-study-award/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/deutsche-bank-study-award/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1028,7 +1077,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -1050,7 +1101,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1089,7 +1142,8 @@
       "merit_requirements": "Demonstrated financial need, with monthly Per Income Capita (PCI) within the latest limit set by the Ministry of Education",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduate students enrolled in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1107,7 +1161,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1129,7 +1184,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1166,7 +1223,8 @@
       "merit_requirements": "Good academic standing",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year of study and in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1182,7 +1240,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1204,7 +1263,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1244,7 +1305,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduates enrolled in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1262,7 +1324,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1285,10 +1348,12 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -1307,7 +1372,9 @@
       "Preference criteria (junior/senior, healthcare-related) are not hard eligibility requirements",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Irene Tan Liang Kheng Empowerment Award",
@@ -1321,7 +1388,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
-      "provider": "to provide financial assistance to deserving students pursuing their studies at SUTD"
+      "provider": "to provide financial assistance to deserving students pursuing their studies at SUTD",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1336,7 +1405,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.8,
       "provider": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -1359,11 +1430,16 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Good academic standing",
@@ -1388,7 +1464,9 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year Academic Years 2020 to 2027 looks out of date; do not assume the next cycle"
+      "academic_year Academic Years 2020 to 2027 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "IWA Gyan Jyoti Study Award",
@@ -1403,7 +1481,9 @@
       "merit_requirements": "Good academic standing",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1419,7 +1499,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -1442,7 +1524,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1465,7 +1549,8 @@
       "Provider/donor is not explicitly named beyond the award being established in honour of the late Mrs Kathy Goh.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Kathy Goh – SUTD Bursary",
@@ -1480,7 +1565,8 @@
       "merit_requirements": "Possess good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students enrolled in the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1496,7 +1582,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -1519,7 +1606,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1556,7 +1645,8 @@
       "merit_requirements": "Demonstrated financial need, namely students with monthly household per capita income or gross household income",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate student in any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1572,7 +1662,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1595,7 +1686,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1634,7 +1727,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time SUTD students in any year of study and any degree programme"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -1651,7 +1745,8 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1673,10 +1768,12 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -1699,7 +1796,8 @@
       "Page says 'Since Academic Year 2014'; no current academic year stated.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Linn In Hua Bursary Award",
@@ -1712,7 +1810,9 @@
       "duration_years": "The award is tenable for 1 academic year.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/linn-in-hua-bursary-award/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/linn-in-hua-bursary-award/",
+      "programmes": "SUTD undergraduates in any year of study, pursuing any degree programme at the University",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1726,7 +1826,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -1748,7 +1850,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1770,7 +1874,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2017 to 2027 looks out of date; do not assume the next cycle"
+      "academic_year 2017 to 2027 looks out of date; do not assume the next cycle",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Lions Community Service Foundation Bursary",
@@ -1787,7 +1892,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Source URL provided: lions-community-service-foundation-bursary-award"
+      "conditions_url": "Source URL provided: lions-community-service-foundation-bursary-award",
+      "programmes": "Full-time undergraduate students enrolled in the University"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -1805,7 +1911,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -1910,8 +2017,12 @@
     "application_url": null,
     "amount": null,
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -1932,7 +2043,8 @@
       "No application dates or application URL stated on the page.",
       "The page says 'Since Academic Year 2020' but gives no specific academic year for current applications.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "preference for Malaysians"
     ],
     "evidence_by_field": {
       "name": "Loo Geok Eng Foundation – SUTD Bursary Award",
@@ -1948,7 +2060,8 @@
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "citizenship": "Any nationality, with preference for Malaysians",
-      "conditions_url": "Loo Geok Eng Foundation – SUTD Bursary Award"
+      "conditions_url": "Loo Geok Eng Foundation – SUTD Bursary Award",
+      "programmes": "Full-time undergraduates enrolled in any year of study in any programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -1963,9 +2076,10 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
-      "citizenship": 0.5,
+      "citizenship": 0.85,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -1987,7 +2101,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2008,7 +2124,8 @@
       "'Since Academic Year 2014' is the start of the award, not the current academic year.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Mapletree Bursary Award",
@@ -2025,7 +2142,8 @@
       "merit_requirements": "If there are 2 or more candidates of equal merit, priority will be given to the one with greater financial need.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2043,7 +2161,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2065,7 +2184,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2087,7 +2208,8 @@
       "Merit criteria for selection are not specified beyond 'equal merit' tie-breaker.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Mapletree – Paul Ma Kah Woh Bursary",
@@ -2104,7 +2226,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mapletree-paul-ma-kah-woh-bursary/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/mapletree-paul-ma-kah-woh-bursary/",
+      "programmes": "Full-time undergraduates in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2122,7 +2245,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2144,7 +2268,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2164,7 +2290,8 @@
       "Page says 'Since Academic Year 2023' but gives no specific current academic year.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Mapletree – Tsang Yam Pui Bursary",
@@ -2180,7 +2307,8 @@
       "merit_requirements": "If there are 2 or more candidates of equal merit, priority will be given to the one with greater financial need.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2197,7 +2325,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2219,7 +2348,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2258,7 +2389,8 @@
       "merit_requirements": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate, enrolled in any year of study in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2275,7 +2407,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2298,7 +2431,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2339,7 +2474,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Natalie Agus – SUTD Bursary"
+      "conditions_url": "Natalie Agus – SUTD Bursary",
+      "programmes": "Full-time undergraduates who are enrolled in any year of study in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2357,7 +2493,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2379,7 +2516,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2418,7 +2557,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate student in any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2435,7 +2575,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2458,7 +2599,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2495,7 +2638,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "eligibility_json": "Singapore Citizens or Singapore Permanent Resident",
-      "provider": "Full-time undergraduate students of the University in any year of study"
+      "provider": "Full-time undergraduate students of the University in any year of study",
+      "programmes": "Full-time undergraduate students of the University in any year of study in any degree programme"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -2511,7 +2655,8 @@
       "stacking_allowed": 0.95,
       "eligibility_json": 0.85,
       "provider": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2533,7 +2678,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2568,7 +2715,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students in any year of study and enrolled in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2583,7 +2731,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2605,7 +2754,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2627,7 +2778,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2022 to 2025 looks out of date; do not assume the next cycle"
+      "academic_year 2022 to 2025 looks out of date; do not assume the next cycle",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Regent Group – SUTD Bursary",
@@ -2643,7 +2795,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students of the University in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2660,7 +2813,8 @@
       "bond_years": 0.95,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2769,7 +2923,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2790,7 +2946,8 @@
       "No application dates or application URL stated.",
       "Award stated as 'Since Academic Year 2020'; no specific current academic year given.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Samir Arora – SUTD Bursary",
@@ -2804,7 +2961,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "merit_requirements": "Good academic standing",
-      "conditions_url": "Samir Arora – SUTD Bursary"
+      "conditions_url": "Samir Arora – SUTD Bursary",
+      "programmes": "Full-time undergraduate students in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2819,7 +2977,8 @@
       "stacking_allowed": 0.9,
       "merit_requirements": 0.9,
       "conditions_url": 0.3,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2841,7 +3000,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2877,7 +3038,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/shree-lakshminarayan-temple-sutd-bursary-grant"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/shree-lakshminarayan-temple-sutd-bursary-grant",
+      "programmes": "Full-time undergraduate at SUTD in any year and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2895,7 +3057,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
       "conditions_url": 1.0,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -2917,7 +3080,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -2937,7 +3102,8 @@
       "'Since Academic Year 2021' indicates when the bursary was established, not the current academic year; no current academic year stated.",
       "Study year is 'any year of study', so left empty.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Sing Lun – SUTD Bursary",
@@ -2953,7 +3119,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Sing Lun – SUTD Bursary"
+      "conditions_url": "Sing Lun – SUTD Bursary",
+      "programmes": "Full-time undergraduates in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -2970,7 +3137,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -2992,7 +3160,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3033,7 +3203,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Singapore Leong Khay Huay Kuan Bursary"
+      "conditions_url": "Singapore Leong Khay Huay Kuan Bursary",
+      "programmes": "Full-time undergraduates in any year of study pursuing any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -3052,7 +3223,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3074,7 +3246,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3109,7 +3283,8 @@
       "merit_requirements": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year of study pursuing any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -3124,7 +3299,8 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3147,7 +3323,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3169,7 +3347,8 @@
       "Academic year only given as 'Since Academic Year 2024'; no specific year stated for the award.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "SM Jaleel Foundation – SUTD Bursary Award",
@@ -3185,7 +3364,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Not holding a scholarship concurrently and not a recipient of SM Jaleel Foundation – Mendaki Scholarship"
+      "stacking_note": "Not holding a scholarship concurrently and not a recipient of SM Jaleel Foundation – Mendaki Scholarship",
+      "programmes": "Full-time undergraduate students with preference given to students pursuing the Design and Artificial Intelligence"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3202,7 +3382,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -3224,7 +3405,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3262,7 +3445,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/soh-bin-seng-sutd-bursary/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/soh-bin-seng-sutd-bursary/",
+      "programmes": "Full-time undergraduate students enrolled in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3280,7 +3464,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3302,7 +3487,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3342,7 +3529,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sri-gnanananda-giri-peetam-sutd-bursary-award/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/sri-gnanananda-giri-peetam-sutd-bursary-award/",
+      "programmes": "Full-time SUTD undergraduate in any year of study and any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3361,7 +3549,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3383,7 +3572,9 @@
     "citizenship": [
       "Malaysian"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3422,7 +3613,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduates in any year and enrolled in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3438,7 +3630,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3460,7 +3653,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3497,7 +3692,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "enrolled in any year of study in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3515,7 +3711,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3537,7 +3734,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3559,7 +3758,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2024 looks out of date; do not assume the next cycle"
+      "academic_year 2024 looks out of date; do not assume the next cycle",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "SUTD Bursary III",
@@ -3575,7 +3775,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students enrolled in any year of study at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3592,7 +3793,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -3615,7 +3817,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3636,7 +3840,8 @@
       "Page says 'Since Academic Year 2014' but gives no current academic year.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "SUTD Study Award",
@@ -3653,7 +3858,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "SUTD Study Award"
+      "conditions_url": "SUTD Study Award",
+      "programmes": "Full-time undergraduate students enrolled in any year of study at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3671,7 +3877,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -3693,7 +3900,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3734,7 +3943,8 @@
       "merit_requirements": "Good academic standing",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate students enrolled in any degree programmes"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3751,7 +3961,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3773,7 +3984,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3810,7 +4023,8 @@
       "amount_basis": "The value of each award shall be determined by the University in its sole discretion",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduate students at the University in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3827,7 +4041,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3849,7 +4064,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3888,7 +4105,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Tan Kong Piat – SUTD Bursary"
+      "conditions_url": "Tan Kong Piat – SUTD Bursary",
+      "programmes": "Full-time undergraduate in any year and in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3907,7 +4125,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -3930,7 +4149,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -3949,7 +4170,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2019 to 2022 looks out of date; do not assume the next cycle"
+      "academic_year 2019 to 2022 looks out of date; do not assume the next cycle",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Tan Wu Hao – SUTD Bursary",
@@ -3965,7 +4187,8 @@
       "eligibility_json": "monthly Per Capita Income of S$2,250 and below",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year of study at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -3982,7 +4205,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -4004,7 +4228,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4028,7 +4254,8 @@
       "'Active in Fifth Row and community service involvement' is a preferred, subjective criterion",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "The MCF – L Solomon Lodge Wandailan Hardship Grant",
@@ -4044,7 +4271,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-mcf-l-solomon-lodge-wandailan-hardship-grant/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/the-mcf-l-solomon-lodge-wandailan-hardship-grant/",
+      "programmes": "Full-time undergraduate students of the University in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4061,7 +4289,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
       "conditions_url": 1.0,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -4083,7 +4312,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4122,7 +4353,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "The Ngee Ann Kongsi Bursary"
+      "conditions_url": "The Ngee Ann Kongsi Bursary",
+      "programmes": "Full-time undergraduate in any year of study and any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4140,7 +4372,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4159,8 +4392,12 @@
     "application_url": null,
     "amount": null,
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4180,7 +4417,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2024 to 2025 looks out of date; do not assume the next cycle"
+      "academic_year 2024 to 2025 looks out of date; do not assume the next cycle",
+      "preference for Singapore Citizens and PRs"
     ],
     "evidence_by_field": {
       "name": "Thekchen Choling Singapore – SUTD Bursary",
@@ -4194,7 +4432,8 @@
       "eligibility_json": "Demonstrated financial need with monthly Per Capita Income of S$2,500 and below",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "citizenship": "All nationalities, with preference for Singapore Citizens and Singapore Permanent Residents"
+      "citizenship": "All nationalities, with preference for Singapore Citizens and Singapore Permanent Residents",
+      "programmes": "Full-time undergraduates in any degree programme and in any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4208,8 +4447,9 @@
       "eligibility_json": 0.95,
       "bond_years": 0.95,
       "stacking_allowed": 0.9,
-      "citizenship": 0.6,
-      "stacking": 0.5
+      "citizenship": 0.85,
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4231,7 +4471,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4270,7 +4512,8 @@
       "merit_requirements": "The recipient must have taken up the Tuition Grant Scheme by the Singapore Government during enrolment.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduate in any degree programme and any year of study"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4288,7 +4531,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4310,7 +4554,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4345,7 +4591,8 @@
       "merit_requirements": "Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "pursuing any degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4360,7 +4607,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.85,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4382,7 +4630,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4418,7 +4668,8 @@
       "merit_requirements": "Good academic standing",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "provider": "to deserving undergraduates pursing their studies at SUTD"
+      "provider": "to deserving undergraduates pursing their studies at SUTD",
+      "programmes": "Full-time undergraduates in any year of study and in any degree programme"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -4434,7 +4685,8 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "provider": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4457,7 +4709,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4497,7 +4751,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/worldwide-hotels-choo-chong-ngen-bursary-award/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/study-bursary-awards/worldwide-hotels-choo-chong-ngen-bursary-award/",
+      "programmes": "enrolled in any year of study and in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -4516,7 +4771,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -4539,7 +4795,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4561,7 +4819,8 @@
       "Page says 'Since Academic Year 2022' only; no specific current academic year given.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Yangzheng Foundation Study Award",
@@ -4579,7 +4838,8 @@
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "warnings": "within the latest limit set by the Ministry of Education",
-      "conditions_url": "Yangzheng Foundation Study Award"
+      "conditions_url": "Yangzheng Foundation Study Award",
+      "programmes": "Full-time undergraduates in any year of study and degree programme at SUTD"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4598,7 +4858,8 @@
       "stacking_note": 0.95,
       "warnings": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -4620,7 +4881,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4638,7 +4901,9 @@
       "Refund is required if the student withdraws or is terminated from studies; this is not a bond.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "programmes still unknown: source restricts programmes without naming them ('specific programme')",
+      "programme rule is 'MOE-subsidised programmes', which covers SUTD's full-time undergraduate degrees; set to ANY (confidence 0.6)"
     ],
     "evidence_by_field": {
       "name": "There are two government bursary schemes available:",
@@ -4653,7 +4918,8 @@
       "enrolment_status": "All full-time undergraduate students who are Singapore Citizens",
       "eligibility_json": "Gross Monthly Household Per Capita Income (PCI)* | S$2,251 to S$3,000",
       "stacking_allowed": "Students must not concurrently hold other scholarship, study award/grant or bursary in the same year of award as the Higher Education Bursary.",
-      "stacking_note": "Students must not concurrently hold the Higher Education Community Bursary and the Higher Education Bursary."
+      "stacking_note": "Students must not concurrently hold the Higher Education Community Bursary and the Higher Education Bursary.",
+      "programmes": "Programme eligibility is only described as 'MOE-subsidised programmes'"
     },
     "confidence_by_field": {
       "name": 0.7,
@@ -4669,7 +4935,8 @@
       "eligibility_json": 0.7,
       "stacking_allowed": 0.8,
       "stacking_note": 0.9,
-      "stacking": 0.4
+      "stacking": 0.4,
+      "programmes": 0.6
     }
   },
   {
@@ -4692,7 +4959,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4717,7 +4986,8 @@
       "Amount is 'up to' S$5,000; basis (per year/one-off) is not stated.",
       "Overseas ASEAN markets beyond the five named are considered case by case.",
       "needs info: eligibility below confidence gate or missing evidence",
-      "needs info: amount below confidence gate or missing evidence"
+      "needs info: amount below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Singapore International Chamber of Commerce (SICC) ASEAN Internship Programme",
@@ -4728,7 +4998,8 @@
       "citizenship": "Singapore Citizens or Singapore Permanent Residents",
       "enrolment_status": "Full-time SUTD undergraduate students who are",
       "eligibility_json": "Good academic standing of at least CGPA 3.5",
-      "merit_requirements": "Priority will be given to students with demonstrated financial need of monthly household PCI (Per Capital Income) of S$2,500 and below"
+      "merit_requirements": "Priority will be given to students with demonstrated financial need of monthly household PCI (Per Capital Income) of S$2,500 and below",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.7,
@@ -4739,7 +5010,8 @@
       "citizenship": 0.9,
       "enrolment_status": 0.9,
       "eligibility_json": 0.85,
-      "merit_requirements": 0.9
+      "merit_requirements": 0.9,
+      "programmes": 0.6
     }
   },
   {
@@ -4761,7 +5033,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -4779,7 +5053,8 @@
       "No application needed; eligible students are notified via email, so no application dates or URL.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "SUTD Community Grant",
@@ -4793,7 +5068,8 @@
       "stacking_allowed": "Must not hold any form of financial aid or scholarship",
       "stacking_note": "Must not hold any form of financial aid or scholarship",
       "provider": "The SUTD Community Grant introduced in AY2020",
-      "conditions_url": "SUTD Community Grant"
+      "conditions_url": "SUTD Community Grant",
+      "programmes": "Existing full-time undergraduates enrolled between AY2022 and AY2024"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4808,7 +5084,8 @@
       "stacking_note": 0.9,
       "provider": 0.6,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -4830,10 +5107,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -4855,7 +5134,9 @@
       "Recipient must take up the Tuition Grant Scheme to enjoy subsidised fees.",
       "Premature termination may incur repayment on a case-by-case basis, although no bond is attached.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Rainmaker Scholarship",
@@ -4870,7 +5151,9 @@
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-rainmaker-scholarship/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/sutd-rainmaker-scholarship/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4886,7 +5169,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -4908,10 +5193,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -4933,7 +5220,9 @@
       "Service obligation of at least 20 hours to the University.",
       "SUTD may impose repayment on a case-by-case basis if the scholarship is terminated prematurely.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Trailblazers Scholarship",
@@ -4948,7 +5237,9 @@
       "merit_requirements": "The recipient is required to achieve and maintain good academic standing.",
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -4964,7 +5255,9 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -4986,10 +5279,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -5010,7 +5305,9 @@
       "Scholarship may be withdrawn, and SUTD may impose repayment case-by-case if recipient terminates prematurely.",
       "No dollar amount given for tuition coverage.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Design·AI Innovation & Venture Exploration (DIVE) Scholarship",
@@ -5025,7 +5322,9 @@
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "warnings": "Application for the scholarships is made at the same time as application for admission to SUTD."
+      "warnings": "Application for the scholarships is made at the same time as application for admission to SUTD.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5041,7 +5340,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "warnings": 0.8,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -5063,10 +5364,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -5087,7 +5390,9 @@
       "Recipient must take up the Tuition Grant Scheme (TGS) to enjoy subsidised fees; amount is not stated as a fixed value.",
       "SUTD may impose repayment on a case-by-case basis if the scholarship is terminated prematurely.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Valour Scholarship",
@@ -5101,7 +5406,9 @@
       "merit_requirements": "have excelled internationally in sports, arts, or other non-academic pursuits",
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5116,7 +5423,9 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -5138,10 +5447,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -5162,7 +5473,9 @@
       "No monetary amount stated; the award covers subsidised tuition fees.",
       "Duration is stated as up to four years (normal duration of the degree programme).",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Undergraduate Scholarship",
@@ -5175,7 +5488,9 @@
       "merit_requirements": "Recipients are required to complete at least 20 hours of service to the University.",
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5189,7 +5504,9 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -5211,10 +5528,12 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -5238,7 +5557,9 @@
       "PCI of $2,500 and below is only a special-consideration criterion, not a strict cut-off.",
       "Merit criteria are subjective (leadership potential, passion, character, etc.).",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "A C Toh – SUTD Scholarship",
@@ -5252,7 +5573,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/a-c-toh-scholarship/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/a-c-toh-scholarship/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5267,7 +5590,9 @@
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -5377,7 +5702,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -5420,7 +5747,8 @@
       "merit_requirements": "Demonstrated passion in the area of sustainability",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time first-year undergraduate student enrolled in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5437,7 +5765,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -5459,7 +5788,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -5489,7 +5820,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2016 looks out of date; do not assume the next cycle"
+      "academic_year 2016 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "AMP-LBKM – SUTD Scholarship",
@@ -5506,7 +5838,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "allowed to hold the Mendaki Tertiary Tuition Fee Subsidy (TTFS) provided by Yayasan Mendaki",
-      "conditions_url": "AMP-LBKM — SUTD Scholarship"
+      "conditions_url": "AMP-LBKM — SUTD Scholarship",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -5524,7 +5857,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -5548,7 +5882,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -5574,7 +5910,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2025 to 2028 looks out of date; do not assume the next cycle"
+      "academic_year 2025 to 2028 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "AT Capital – SUTD Sustainability Scholarship",
@@ -5590,7 +5927,8 @@
       "merit_requirements": "have demonstrated financial need, with monthly Per Income Capita (PCI)",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -5607,7 +5945,8 @@
       "bond_years": 0.95,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -5892,10 +6231,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -5916,7 +6257,9 @@
       "Merit criteria ('outstanding', 'passion for technology and design') are vague with no numeric thresholds",
       "Academic year only given as 'Since Academic Year 2025'; no specific intake year stated",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Chong Tow Chong – SUTD Scholarship",
@@ -5929,7 +6272,9 @@
       "merit_requirements": "Recipients are required to complete at least 20 hours of service to the University.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -5943,7 +6288,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -5962,8 +6309,12 @@
     "application_url": null,
     "amount": null,
     "duration_years": 4.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -5988,7 +6339,8 @@
       "Good academic standing is not quantified (no GPA stated).",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "Singapore Citizens get preference"
     ],
     "evidence_by_field": {
       "name": "Choo-Lim SUTD Sustainability Scholarship",
@@ -6004,7 +6356,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "warnings": "Preference will be given to Singapore Citizens."
+      "warnings": "Preference will be given to Singapore Citizens.",
+      "citizenship": "Preference will be given to Singapore Citizens. (preference, not a restriction)",
+      "programmes": "Full-time undergraduate students enrolled in any year of study in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6021,7 +6375,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "warnings": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "citizenship": 0.7,
+      "programmes": 0.85
     }
   },
   {
@@ -6392,10 +6748,12 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -6417,7 +6775,8 @@
       "Existing students are invited to apply via MyPortal; no application URL given",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Hokkien Foundation – SUTD Scholarship",
@@ -6431,7 +6790,9 @@
       "merit_requirements": "Possess good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "study_year": "Enrolled in any year of study in any undergraduate degree programme at SUTD"
+      "study_year": "Enrolled in any year of study in any undergraduate degree programme at SUTD",
+      "programmes": "Enrolled in any year of study in any undergraduate degree programme at SUTD",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6446,7 +6807,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "study_year": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -6477,7 +6840,7 @@
     "study_year": [
       1
     ],
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -6501,7 +6864,8 @@
       "Enrolment status (full-time/part-time) is not stated.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Keppel Care Foundation – SUTD Scholarship",
@@ -6519,7 +6883,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Keppel Care Foundation – SUTD Scholarship"
+      "conditions_url": "Keppel Care Foundation – SUTD Scholarship",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6538,7 +6903,8 @@
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -6561,13 +6927,18 @@
       "Singapore Citizen",
       "International Student"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
     ],
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Have good academic standing",
@@ -6581,14 +6952,14 @@
     "warnings": [
       "Amount differs by citizenship: S$15,000 (Singapore Citizen) vs S$30,000 (International Student) per year; amount_value left unset.",
       "Priority given to those with financial need, with PCI within the latest limit set by MOE; no numeric PCI threshold stated.",
-      "Female-only restriction stated but no schema field for gender; not captured in eligibility_json.",
       "Recipient must have taken up the Tuition Grant Scheme, which may conflict with international student eligibility.",
       "Good academic standing is vague; no GPA specified.",
       "No application dates or deadline stated; apply when applying for admission to SUTD.",
       "Scholarship may require 20 hours of service to the University.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Kewalram Chanrai Group Scholarship for Women",
@@ -6604,7 +6975,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "eligibility_json": "Full-time female students enrolled in their first year of study",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kewalram-chanrai-group-scholarship-for-women/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/kewalram-chanrai-group-scholarship-for-women/",
+      "gender": "Full-time female students enrolled in their first year of study",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6621,7 +6994,8 @@
       "stacking_allowed": 0.9,
       "eligibility_json": 0.8,
       "conditions_url": 0.8,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -6643,7 +7017,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -6686,7 +7062,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "KKH – SUTD Scholarship"
+      "conditions_url": "KKH – SUTD Scholarship",
+      "programmes": "Full-time undergraduate students of any nationality, enrolled in any degree programme"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -6703,7 +7080,8 @@
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -6726,7 +7104,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -6750,7 +7130,8 @@
       "Provider/donor not named in text (the 'made possible by' section appears to be an image/logo).",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "Kwan Im Thong Hood Cho Temple Scholarship",
@@ -6765,7 +7146,8 @@
       "merit_requirements": "Possess strong leadership potential, integrity, good character, strong moral values and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates in any year or programme of study at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6781,7 +7163,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -6827,7 +7210,8 @@
       "SUTD may impose repayment on a case-by-case basis if the recipient terminates the scholarship prematurely.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "programmes still unknown: source restricts programmes without naming them ('engineering degree programmes')"
     ],
     "evidence_by_field": {
       "name": "Low Ming Wah — SUTD Scholarship",
@@ -6886,7 +7270,9 @@
       "Singapore Permanent Resident",
       "International Student"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -6932,7 +7318,8 @@
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/low-tuck-kwong-foundation-sustainability-scholarship/",
-      "duration_years": "The Scholarship is tenable for up to 8 academic terms"
+      "duration_years": "The Scholarship is tenable for up to 8 academic terms",
+      "programmes": "Full-time first year undergraduate student enrolled in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -6951,7 +7338,8 @@
       "stacking_note": 0.9,
       "conditions_url": 1.0,
       "duration_years": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -7147,10 +7535,12 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -7172,7 +7562,9 @@
       "Page says 'Since Academic Year 2014' (start year of the scholarship), not a specific intake year.",
       "Scholarships are competitive and SUTD may choose not to award if there are no candidates of sufficient merit.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Mr and Mrs Tan Tuck Meng – SUTD Scholarship",
@@ -7187,7 +7579,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Mr and Mrs Tan Tuck Meng – SUTD Scholarship"
+      "conditions_url": "Mr and Mrs Tan Tuck Meng – SUTD Scholarship",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -7203,7 +7597,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 1.0,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -7322,8 +7718,11 @@
       1,
       2
     ],
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Good academic standing",
@@ -7339,14 +7738,14 @@
     "review_status": "needs_review",
     "warnings": [
       "No application dates stated; eligible existing students are invited to apply via MyPortal.",
-      "Eligibility limited to female undergraduates per overview; gender is not a supported rule field so it is not in eligibility_json.",
       "Study years given as 'Freshmore or Sophomore year', mapped to years 1 and 2.",
       "'Good academic standing' is vague; no GPA threshold stated.",
       "Page may require repayment on a case-by-case basis if the recipient terminates prematurely, despite no bond.",
       "Academic year not stated.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "PayPal — SUTD Women Luminaries Programme",
@@ -7362,7 +7761,8 @@
       "merit_requirements": "possess strong leadership potential, integrity, good character, community spirit and upholds strong moral values",
       "bond_years": "No bond is required under the terms of this Programme.",
       "stacking_allowed": "Recipients shall not, concurrently with this programme, hold any other scholarships, awards, bursaries, grants",
-      "eligibility_json": "open to Singapore Citizens and Singapore Permanent Residents who are in their Freshmore or Sophomore year"
+      "eligibility_json": "open to Singapore Citizens and Singapore Permanent Residents who are in their Freshmore or Sophomore year",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -7379,7 +7779,8 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.9,
       "eligibility_json": 0.85,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -7401,7 +7802,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -7429,7 +7832,8 @@
       "No application URL given on the page.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Piak Boon Pin – SUTD Scholarship",
@@ -7446,7 +7850,8 @@
       "merit_requirements": "Possesses leadership potential, good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -7464,7 +7869,8 @@
       "bond_years": 0.95,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6
     }
   },
   {
@@ -7486,10 +7892,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -7509,7 +7917,9 @@
       "Page says 'Since Academic Year 2011' but gives no current academic year.",
       "Repayment may be imposed case-by-case if the scholarship is terminated prematurely.",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Prima – SUTD Scholarship",
@@ -7525,7 +7935,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "warnings": "within the latest limit set by the Ministry of Education"
+      "warnings": "within the latest limit set by the Ministry of Education",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -7542,7 +7954,9 @@
       "stacking_allowed": 0.85,
       "stacking_note": 0.85,
       "warnings": 0.8,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -7658,10 +8072,12 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -7684,7 +8100,9 @@
       "Page says 'up to 4 academic years'; duration may be shorter depending on programme",
       "Premature termination may lead to repayment imposed case by case",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Rock – SUTD Scholarship",
@@ -7698,7 +8116,9 @@
       "merit_requirements": "Possess leadership potential and uphold strong values (passion, integrity, moral character and good conduct)",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "conditions_url": "Rock – SUTD Scholarship"
+      "conditions_url": "Rock – SUTD Scholarship",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -7713,7 +8133,9 @@
       "bond_years": 1.0,
       "stacking_allowed": 0.95,
       "conditions_url": 0.6,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -7837,7 +8259,7 @@
     "study_year": [
       2
     ],
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -7859,7 +8281,8 @@
       "Possible repayment on premature termination, decided case by case.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Sing Lun – SUTD Scholarship",
@@ -7876,7 +8299,8 @@
       "merit_requirements": "Good academic standing Good moral character and community spirit",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -7894,7 +8318,8 @@
       "bond_years": 0.97,
       "stacking_allowed": 0.95,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -7917,7 +8342,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       2
@@ -7965,7 +8392,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "application_url": "Existing students who are eligible will be invited to apply via MyPortal."
+      "application_url": "Existing students who are eligible will be invited to apply via MyPortal.",
+      "programmes": "Full-time second year undergraduates of the University in any degree programme"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -7984,7 +8412,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "application_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -8019,6 +8448,9 @@
     ],
     "enrolment_status": "full-time",
     "race": null,
+    "gender": [
+      "female"
+    ],
     "eligibility": null,
     "merit_requirements": [
       "Have outstanding academic results",
@@ -8036,7 +8468,6 @@
     "review_status": "needs_review",
     "warnings": [
       "No application dates given; eligible existing students are invited to apply via MyPortal",
-      "Female applicants only; no field for gender in the schema so not captured in eligibility_json",
       "Recipient must have taken up the Tuition Grant Scheme",
       "Merit criteria are subjective and no GPA threshold is stated",
       "Page says 'Since Academic Year 2014' but no current academic year is given",
@@ -8060,7 +8491,8 @@
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "eligibility_json": "Female Singapore Citizens",
-      "conditions_url": "Singtel – SUTD Women in Tech Scholarship"
+      "conditions_url": "Singtel – SUTD Women in Tech Scholarship",
+      "gender": "Female Singapore Citizens"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8101,10 +8533,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -8126,7 +8560,9 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2023 to 2031 looks out of date; do not assume the next cycle"
+      "academic_year 2023 to 2031 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Temasek Foundation – G Muthukumarasamy Scholarship",
@@ -8142,7 +8578,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-g-muthukumarasamy-scholarship/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-g-muthukumarasamy-scholarship/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8159,7 +8597,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.7,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -8181,10 +8621,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -8206,7 +8648,9 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: stacking below confidence gate or missing evidence",
-      "academic_year 2023 to 2031 looks out of date; do not assume the next cycle"
+      "academic_year 2023 to 2031 looks out of date; do not assume the next cycle",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "Temasek Foundation – RKS Nachiappan Scholarship",
@@ -8222,7 +8666,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-rks-nachiappan-scholarship/"
+      "conditions_url": "Source URL: https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/temasek-foundation-rks-nachiappan-scholarship/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -8239,7 +8685,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.8,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -8261,10 +8709,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -8287,7 +8737,9 @@
       "Page says 'Since Academic Year 2015'; no current academic year stated",
       "Amount is 'up to 4 academic years'; exact duration may vary",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "The Ngee Ann Kongsi – SUTD Scholarship",
@@ -8302,7 +8754,9 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/the-ngee-ann-kongsi-sutd-scholarship/"
+      "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/the-ngee-ann-kongsi-sutd-scholarship/",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8318,7 +8772,9 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.8,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -8341,7 +8797,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": [
       1
@@ -8382,7 +8840,7 @@
       "citizenship": "Singaporean Citizen or Singapore Permanent Resident",
       "study_year": "Full-time first-year undergraduate enrolled in any degree programme at the University",
       "enrolment_status": "Full-time first-year undergraduate enrolled in any degree programme at the University",
-      "programmes": "enrolled in any degree programme at the University",
+      "programmes": "Full-time first-year undergraduate enrolled in any degree programme at the University",
       "eligibility_json": "Singaporean Citizen or Singapore Permanent Resident",
       "merit_requirements": "Per Capita Income is at S$2,500 per month or less",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
@@ -8400,7 +8858,7 @@
       "citizenship": 0.95,
       "study_year": 0.95,
       "enrolment_status": 0.95,
-      "programmes": 0.8,
+      "programmes": 0.85,
       "eligibility_json": 0.9,
       "merit_requirements": 0.9,
       "bond_years": 1.0,
@@ -8428,7 +8886,9 @@
     "citizenship": [
       "ANY"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -8471,7 +8931,8 @@
       "merit_requirements": "Active in Fifth Row and demonstrate leadership potential and community involvement",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduate students in any year and enrolled in any undergraduate degree programme"
     },
     "confidence_by_field": {
       "name": 0.95,
@@ -8489,7 +8950,8 @@
       "bond_years": 0.95,
       "stacking_allowed": 0.85,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -8512,7 +8974,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -8557,7 +9021,8 @@
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "stacking_allowed": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
       "stacking_note": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
-      "conditions_url": "Yangzheng Foundation – SUTD Scholarship"
+      "conditions_url": "Yangzheng Foundation – SUTD Scholarship",
+      "programmes": "Full-time undergraduates in any degree programme at the University"
     },
     "confidence_by_field": {
       "name": 0.98,
@@ -8575,7 +9040,8 @@
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
       "conditions_url": 0.5,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.85
     }
   },
   {
@@ -8598,10 +9064,12 @@
       "Singapore Permanent Resident",
       "International Student"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -8623,7 +9091,9 @@
       "Allowance amount of S$10,000 is annual; tuition coverage value not stated numerically.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Rainmaker (International) Scholarship",
@@ -8638,7 +9108,9 @@
       "merit_requirements": "demonstrate strong leadership capabilities and potential;",
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8654,7 +9126,9 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.9,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -8677,10 +9151,12 @@
       "Singapore Permanent Resident",
       "International Student"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": [
@@ -8703,7 +9179,9 @@
       "Required documents not stated.",
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "name": "SUTD Trailblazers (International) Scholarship",
@@ -8718,7 +9196,9 @@
       "merit_requirements": "demonstrate strong leadership capabilities and potential;",
       "bond_years": "No bond is attached to the Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
-      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking_note": "Recipients may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8734,7 +9214,9 @@
       "bond_years": 0.98,
       "stacking_allowed": 0.85,
       "stacking_note": 0.9,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -8846,7 +9328,9 @@
       "Singapore Permanent Resident",
       "International Student of ASEAN nationality (except Singapore)"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -8874,7 +9358,8 @@
       "needs info: eligibility below confidence gate or missing evidence",
       "needs info: amount below confidence gate or missing evidence",
       "needs info: bond_years below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence"
+      "needs info: stacking below confidence gate or missing evidence",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "name": "ASEAN Undergraduate Scholarship",
@@ -8890,7 +9375,8 @@
       "merit_requirements": "show exemplary Co-Curricular Activities records",
       "bond_years": "No bond is required under the terms of this Scholarship.",
       "stacking_allowed": "Recipients may not, without the approval of the University, hold concurrently any other scholarships, bursaries or university loans.",
-      "stacking_note": "Concurrent holding of the LKY-STEP Award is allowed for SPRs only."
+      "stacking_note": "Concurrent holding of the LKY-STEP Award is allowed for SPRs only.",
+      "programmes": "full-time MOE-subsidised undergraduate degree programmes"
     },
     "confidence_by_field": {
       "name": 1.0,
@@ -8907,7 +9393,8 @@
       "bond_years": 0.55,
       "stacking_allowed": 0.9,
       "stacking_note": 0.95,
-      "stacking": 0.5
+      "stacking": 0.5,
+      "programmes": 0.7
     }
   },
   {
@@ -8934,7 +9421,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -8967,7 +9456,8 @@
     "warnings": [
       "quantum table is labelled AY2025",
       "applied for through the SUTD Financial Aid application; dates not stated",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Are Singapore Citizens (SC);",
@@ -8977,7 +9467,8 @@
       "duration_years": "The grant is tenable for a maximum of four years (8 academic terms)",
       "bond_years": "There is also no bond attached to the award.",
       "stacking": "Must not concurrently hold a scholarship, unless approved by SUTD;",
-      "required_documents": "Recipients will be required to provide supporting income documents"
+      "required_documents": "Recipients will be required to provide supporting income documents",
+      "programmes": "open to full-time undergraduates"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -8987,7 +9478,8 @@
       "duration_years": 0.85,
       "bond_years": 0.85,
       "stacking": 0.85,
-      "required_documents": 0.85
+      "required_documents": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -9015,7 +9507,9 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -9039,7 +9533,8 @@
       "listed as 'SUTD Bursary Award' on the directory, titled 'SUTD Bursary I' on its page",
       "must have taken up the MOE Tuition Grant",
       "no application dates on page",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen or Singapore Permanent Resident",
@@ -9049,7 +9544,8 @@
       "duration_years": "The award is tenable for 1 academic year.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "merit_requirements": "Good record of active Fifth Row and community involvement",
-      "stacking": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking": "The recipient may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduate students"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -9059,7 +9555,8 @@
       "duration_years": 0.85,
       "bond_years": 0.85,
       "merit_requirements": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -9086,7 +9583,9 @@
     "citizenship": [
       "Malaysian"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -9107,7 +9606,8 @@
     "warnings": [
       "PCI limit is S$2,500 or the prevailing MOE limit",
       "must have taken up the MOE Tuition Grant",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Malaysian",
@@ -9116,7 +9616,8 @@
       "amount": "valued at S$10,000 per academic year",
       "duration_years": "tenable for 1 academic year",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
-      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants"
+      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants",
+      "programmes": "Full-time undergraduates"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -9125,7 +9626,8 @@
       "amount": 0.85,
       "duration_years": 0.85,
       "bond_years": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.7
     }
   },
   {
@@ -9152,7 +9654,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -9178,7 +9682,8 @@
       "must have taken up the MOE Tuition Grant",
       "amount is a cap, not a fixed sum",
       "verified verbatim against the live official page in a browser on 2026-12-07",
-      "income cap is 'within the latest limit set by the Ministry of Education' (no number on page)"
+      "income cap is 'within the latest limit set by the Ministry of Education' (no number on page)",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen who are either Malay, Indian, or Eurasian, as stated in the identity card",
@@ -9188,7 +9693,8 @@
       "duration_years": "The award is tenable for 1 academic year.",
       "bond_years": "There is no bond to be fulfilled towards the donor.",
       "merit_requirements": "Good academic standing",
-      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants."
+      "stacking": "may not, without the approval of the University, hold concurrently any other scholarships or grants.",
+      "programmes": "Full-time undergraduates"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -9198,7 +9704,8 @@
       "duration_years": 0.85,
       "bond_years": 0.85,
       "merit_requirements": 0.85,
-      "stacking": 0.85
+      "stacking": 0.85,
+      "programmes": 0.7
     }
   }
 ]

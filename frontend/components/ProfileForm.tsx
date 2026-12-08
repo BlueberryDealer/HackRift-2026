@@ -6,11 +6,15 @@ import { api, profileStore } from "@/lib/api";
 import { computePci } from "@/lib/mockMatch";
 import {
   CITIZENSHIPS,
+  GENDERS,
   HOUSING_TYPES,
+  NATIONALITIES,
   RACES,
   UNIVERSITIES,
   type Citizenship,
   type FormOptions,
+  type Gender,
+  type Nationality,
   type StudentProfile,
   type University,
 } from "@/lib/types";
@@ -26,6 +30,11 @@ const EMPTY: StudentProfile = {
   first_degree: true,
   housing_type: null,
   race: null,
+  nationality: null,
+  gender: null,
+  course_cluster: null,
+  gpa: null,
+  highlights: null,
 };
 
 // Synthetic demo profile from the execution plan (never a real student).
@@ -150,7 +159,11 @@ export function ProfileForm() {
             id="cit"
             className="field"
             value={p.citizenship ?? ""}
-            onChange={(e) => set("citizenship", (e.target.value || null) as Citizenship | null)}
+            onChange={(e) => {
+              const c = (e.target.value || null) as Citizenship | null;
+              set("citizenship", c);
+              if (c !== "International Student") set("nationality", null);
+            }}
           >
             <option value="">Select…</option>
             {CITIZENSHIPS.map((c) => (
@@ -158,6 +171,25 @@ export function ProfileForm() {
             ))}
           </select>
         </div>
+
+        {p.citizenship === "International Student" && (
+          <div>
+            <Label htmlFor="nat" hint="Some awards are only for certain nationalities or regions">
+              Nationality
+            </Label>
+            <select
+              id="nat"
+              className="field"
+              value={p.nationality ?? ""}
+              onChange={(e) => set("nationality", (e.target.value || null) as Nationality | null)}
+            >
+              <option value="">Prefer not to say</option>
+              {NATIONALITIES.map((n) => (
+                <option key={n}>{n}</option>
+              ))}
+            </select>
+          </div>
+        )}
 
         <fieldset>
           <legend className="block text-sm font-medium mb-1">Study mode</legend>
@@ -181,6 +213,25 @@ export function ProfileForm() {
             ))}
           </div>
         </fieldset>
+
+        <div>
+          <Label htmlFor="gender" hint="Only used for awards limited to one gender">
+            Gender
+          </Label>
+          <select
+            id="gender"
+            className="field"
+            value={p.gender ?? ""}
+            onChange={(e) => set("gender", (e.target.value || null) as Gender | null)}
+          >
+            <option value="">Prefer not to say</option>
+            {GENDERS.map((g) => (
+              <option key={g} value={g}>
+                {g === "female" ? "Female" : "Male"}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       <div className="rounded-xl bg-surface-2 p-4 space-y-4">
@@ -266,6 +317,55 @@ export function ProfileForm() {
                 <option key={r}>{r}</option>
               ))}
             </select>
+          </div>
+          <div>
+            <Label htmlFor="cluster" hint="Some SIT awards are for one cluster">
+              Course cluster
+            </Label>
+            <select
+              id="cluster"
+              className="field"
+              value={p.course_cluster ?? ""}
+              onChange={(e) => set("course_cluster", e.target.value || null)}
+            >
+              <option value="">Skip</option>
+              {(options?.course_clusters ?? []).map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <Label htmlFor="gpa" hint="On your university's own scale. Skip if you're incoming">
+              GPA
+            </Label>
+            <input
+              id="gpa"
+              className="field"
+              type="number"
+              inputMode="decimal"
+              min={0}
+              max={5}
+              step={0.01}
+              placeholder="e.g. 3.4"
+              value={p.gpa ?? ""}
+              onChange={(e) => set("gpa", num(e.target.value))}
+            />
+          </div>
+          <div className="sm:col-span-2">
+            <Label
+              htmlFor="highlights"
+              hint="CCAs, leadership, volunteering, competitions. Helps the AI judge merit criteria; never changes eligibility. No names or NRIC."
+            >
+              Anything else about you
+            </Label>
+            <textarea
+              id="highlights"
+              className="field min-h-20"
+              maxLength={1000}
+              placeholder="e.g. Vice-captain of the robotics CCA, 60 hours tutoring at a community centre"
+              value={p.highlights ?? ""}
+              onChange={(e) => set("highlights", e.target.value || null)}
+            />
           </div>
         </div>
       </details>

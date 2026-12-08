@@ -57,3 +57,21 @@ python scripts/extract_awards.py --load data/*_awards.json                # vali
 - The Jev call shape follows the `langchain-typesafe` docs (`TypeSafeClassifier`, `Choice`). It is not tested with a live key, so check it against docs.typesafe.ai. Any Jev error falls back to Claude.
 - Model refusals and truncated outputs are logged to `data/raw/<uni>_failed.json` and skipped. No server-side fallback model is set.
 - Merge rule: re-running writes by `id`, so hand-made records with the same id get overwritten. Keep hand-made ones in a separate file if you want to protect them.
+
+## Removed on 7 Dec 2026 (discontinued)
+- **SYNthesize Bursary (SIT):** the page returns 403. It is still in Daryl's data/sit_sample.json, which was left untouched.
+- **SMU Study Award Tiers 1-2-3A:** the page returns 403.
+- **SIMPDF Study Award (SUSS):** it is no longer on the SUSS page.
+
+See MANUAL_REVIEW.md.
+
+## Fix 7 Dec 2026: structured-output union limit
+The Claude API rejects a structured-output schema with more than 16 nullable/union parameters. `ExtractedAward` had 21. Its fields are now non-nullable with sentinels: `""` for text, `[]` for lists, `-1` for numbers and `"unknown"` for choices. `to_record()` converts the sentinels back to null, so `AwardRecord` and the stored data are unchanged. The schema now has 0 unions; you can check this with `anthropic.lib._parse._transform.transform_schema`. `load_dotenv()` is optional and is skipped when python-dotenv isn't installed. `data/sources/sutd.json` now also includes the 49 SUTD-administered scholarship pages.
+
+## Fetch behaviour (7 Dec 2026)
+- **403:** a single 403 skips that page. Three 403s in a row stop the host.
+- **Stop at once:** any 401 or 429, or a bot-protection challenge page, stops the host.
+- **Delay:** 3 s between requests by default, 6 s for SIT.
+- **`--resume`:** skips pages that already have a record with the same `source_url`.
+- **Approved records** are never overwritten by a new extraction.
+- **Manual entry:** pages with almost no text, or not fetched because their host was stopped, are listed in `data/raw/<uni>_manual.json` for manual entry. Any existing record for those pages is kept.

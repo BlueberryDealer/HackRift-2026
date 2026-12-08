@@ -1,0 +1,631 @@
+{
+  "generated": "2026-12-07",
+  "rule": "Awards listed under the SIT Forward SITizen Initiative take the scheme rules from sit-forward-sitizen-initiative. Fills null eligibility/citizenship only.",
+  "counts": {
+    "eligibility": 10,
+    "citizenship": 10,
+    "eligibility_corrected": 1
+  },
+  "patches": [
+    {
+      "id": "sit-quantedge-foundation-forward-sitizen-award",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-quantedge-foundation-forward-sitizen-award",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-dou-yee-enterprises-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-dou-yee-enterprises-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-kewalram-chanrai-group-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-kewalram-chanrai-group-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-kkh-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-kkh-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-kwai-fong-raymond-goh-study-grant",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-kwai-fong-raymond-goh-study-grant",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-t-t-j-design-and-engineering-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-t-t-j-design-and-engineering-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-teo-hock-chwee-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-teo-hock-chwee-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-loke-cheng-kim-foundation-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-loke-cheng-kim-foundation-forward-sitizen-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-treetop-veritas-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-treetop-veritas-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-wilmar-bursary",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "all": [
+          {
+            "field": "citizenship",
+            "op": "in",
+            "value": [
+              "Singapore Citizen"
+            ]
+          },
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" \"Has monthly per capita income not exceeding S$750;\" \"Lives in a HDB flat that is no larger than a 4-room type HDB flat;\" (Forward SITizen Initiative eligibility; this award is listed under the initiative) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": [
+        "Forward SITizen Initiative award: scheme rules apply (SC, PCI <= S$750, HDB flat no larger than 4-room, MOE Tuition Grant, entered Year 1 on or after AY2023); rule tree copied from sit-forward-sitizen-initiative",
+        "scheme page says 'per capita income' in one place and 'household PCI' in the FAQ",
+        "read via a summarising web fetch on 2026-12-07; spot-check the quotes against the live page"
+      ]
+    },
+    {
+      "id": "sit-wilmar-bursary",
+      "file": "sit_awards.json",
+      "field": "citizenship",
+      "status": "found",
+      "value": [
+        "Singapore Citizen"
+      ],
+      "confidence": 0.75,
+      "evidence": "\"Is a Singapore Citizen;\" (Forward SITizen Initiative eligibility) [source: https://www.singaporetech.edu.sg/admissions/financial-aid/forward-sitizen-initiative]",
+      "warnings": []
+    },
+    {
+      "id": "sit-forward-sitizen-initiative",
+      "file": "sit_awards.json",
+      "field": "eligibility",
+      "status": "corrected",
+      "expect": {
+        "all": [
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-room",
+              "HDB 2-room",
+              "HDB 3-room",
+              "HDB 4-room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "value": {
+        "all": [
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 750
+          },
+          {
+            "field": "housing_type",
+            "op": "in",
+            "value": [
+              "HDB 1-2 room",
+              "HDB 3 room",
+              "HDB 4 room"
+            ]
+          },
+          {
+            "field": "first_degree",
+            "op": "==",
+            "value": true
+          }
+        ],
+        "any": null
+      },
+      "confidence": 0.75,
+      "evidence": "Has monthly per capita income not exceeding S$750;",
+      "warnings": [
+        "housing values renamed to the form options (HDB 1-2 room / 3 room / 4 room) so the rule can match"
+      ]
+    }
+  ]
+}

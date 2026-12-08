@@ -1,0 +1,173 @@
+[
+  {
+    "id": "any-lky-step-award",
+    "name": "Lee Kuan Yew Scholarship to Encourage Upgrading (LKY-STEP) Award",
+    "institution": "ANY",
+    "institutions": [
+      "NUS",
+      "NTU",
+      "SMU",
+      "SUTD",
+      "SIT",
+      "SUSS"
+    ],
+    "provider": "National University of Singapore (page host)",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/lky-step-award",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "2026/2027",
+    "application_open": "2026-05-11",
+    "application_deadline": "2026-06-02",
+    "application_url": null,
+    "amount": {
+      "value": 3500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "S$3,500 one-time cash award; recipients without another scholarship get tuition (after MOE Tuition Grant) waived by their university"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding local polytechnic diploma (preferably Diploma with Merit)",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester",
+      "selection interview in June"
+    ],
+    "bond_years": 0.0,
+    "stacking": {
+      "allowed_with_other_awards": true,
+      "note": "may be held with other scholarships or bursaries"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "polytechnic diploma holders only: the form has no qualification field",
+      "AY2026/27 window (11 May-2 Jun 2026) has passed; NTU is the AY2026/27 secretariat",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "S$3,500 one-time cash award",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Matriculating into a full-time undergraduate degree programme at NUS/ NTU/ SMU/ SUTD/ SIT/ SUSS in the year of application",
+      "enrolment_status": "Matriculating into a full-time undergraduate degree programme at NUS/ NTU/ SMU/ SUTD/ SIT/ SUSS in the year of application",
+      "study_year": "freshmen scholarship: Matriculating into a full-time undergraduate degree programme at NUS/ NTU/ SMU/ SUTD/ SIT/ SUSS in the year of application",
+      "merit_requirements": "Possess outstanding local Polytechnic Diploma (preferably Diploma with Merit)",
+      "bond_years": "Bond-free scholarship",
+      "stacking": "Scholarship recipients may concurrently hold other scholarships or bursaries.",
+      "application_deadline": "Application period is from 11 May 2026 to 2 Jun 2026."
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "application_deadline": 0.9
+    }
+  },
+  {
+    "id": "any-university-engineering-scholarship",
+    "name": "University Engineering Scholarship",
+    "institution": "ANY",
+    "institutions": [
+      "NUS",
+      "NTU",
+      "SUTD",
+      "SIT"
+    ],
+    "provider": "National University of Singapore (page host)",
+    "type": "scholarship",
+    "source_url": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-citizens/university-engineering-scholarship",
+    "source_retrieved_at": "2026-12-07",
+    "conditions_url": null,
+    "academic_year": "2026/2027",
+    "application_open": "2026-05-05",
+    "application_deadline": "2026-05-22",
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "subsidised tuition (after MOE Tuition Grant) + S$5,800 annual living allowance + S$2,000 one-time computer allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Permanent Resident"
+    ],
+    "programmes": [
+      "Engineering",
+      "Computing",
+      "Technology",
+      "Science (SIT only)"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding local polytechnic diploma (preferably Diploma with Merit)",
+      "strong leadership qualities",
+      "good CCA record",
+      "keep GPA 3.50+ each semester",
+      "selection interview in mid-June"
+    ],
+    "bond_years": 4.0,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "no other scholarship, bursary, grant or award at the same time without NUS approval"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "tenable for the normal candidature period (length depends on programme)",
+      "polytechnic diploma holders only: the form has no qualification field",
+      "AY2026 window (5-22 May 2026) has passed",
+      "verified verbatim against the live official page in a browser on 2026-12-07"
+    ],
+    "evidence_by_field": {
+      "amount": "Subsidised tuition fees (after MOE Tuition Grant Subsidy) S$5,800 annual living allowance S$2,000 one-time computer allowance",
+      "citizenship": "Singapore Citizens or Singapore Permanent Residents",
+      "programmes": "Matriculating into a full-time Engineering or Technology-related undergraduate degree programme at NUS/NTU/SUTD/SIT in the year of application",
+      "enrolment_status": "Matriculating into a full-time Engineering or Technology-related undergraduate degree programme at NUS/NTU/SUTD/SIT in the year of application",
+      "study_year": "freshmen scholarship: Matriculating into a full-time Engineering or Technology-related undergraduate degree programme at NUS/NTU/SUTD/SIT in the year of application",
+      "merit_requirements": "Possess outstanding local Polytechnic Diploma (preferably Diploma with Merit)",
+      "bond_years": "Scholarship recipients are required to serve a 4-year scholarship bond by working in an Engineering/Technology-related field in Singapore",
+      "stacking": "Scholarship recipients may not concurrently hold any other scholarship, fellowship, bursary, grant, award, allowance, waiver or free aid without prior approval",
+      "application_deadline": "The application period is from 5 May 2026 to 22 May 2026."
+    },
+    "confidence_by_field": {
+      "amount": 0.9,
+      "citizenship": 0.95,
+      "programmes": 0.9,
+      "enrolment_status": 0.9,
+      "study_year": 0.85,
+      "merit_requirements": 0.85,
+      "bond_years": 0.9,
+      "stacking": 0.9,
+      "application_deadline": 0.9
+    }
+  }
+]

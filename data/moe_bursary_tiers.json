@@ -1,0 +1,19 @@
+{
+  "about": "MOE government bursary income tiers for university (PSEI) students, from AY2026. Shared by the frontend matcher (frontend/lib/mockMatch.ts) and the backend evaluator (backend/scholaria/rules/moe.py).",
+  "academic_year": "AY2026",
+  "source_url": "https://www.moe.gov.sg/news/press-releases/20251016-moe-financial-assistance-schemes-to-benefit-an-additional-31000-students",
+  "checked": "2026-12-08",
+  "rule": "A student is in a tier if their monthly gross household income (GHI) OR per capita income (PCI) is within its range; the best (lowest-numbered) tier applies. Above tier 4 on both = not eligible for government bursaries.",
+  "tiers": [
+    { "tier": 1, "pci_max": 1000, "ghi_max": 4000 },
+    { "tier": 2, "pci_max": 1375, "ghi_max": 5500 },
+    { "tier": 3, "pci_max": 2250, "ghi_max": 9000 },
+    { "tier": 4, "pci_max": 3000, "ghi_max": 12000 }
+  ],
+  "need_score_by_tier": { "1": 10, "2": 7.5, "3": 5, "4": 2.5 },
+  "need_based_text": {
+    "about": "An award with no income rule in its eligibility tree is need-based when one of its warnings or merit requirements matches `match` and doesn't match `soft` (preferences stay soft criteria for the AI).",
+    "match": "need-based|financially disadvantaged|depends on (the level of )?financial need|demonstrated financial need",
+    "soft": "prefer|priority|special consideration|equal merit"
+  }
+}

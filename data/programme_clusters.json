@@ -1,0 +1,53 @@
+{
+  "about": "Which course cluster each university programme sits in, so the student needn't pick a cluster as well as a programme. Shared by the frontend mock matcher (frontend/lib/mockMatch.ts) and the backend evaluator.",
+  "match": "Normalise the programme name to lower case. The first rule whose keywords contain a substring of it wins. Names starting with 'master' get no cluster. No rule = unknown (null).",
+  "checked": "2026-12-07",
+  "sources": [
+    "https://singaporetech.edu.sg/media/cluster-brochure-eng",
+    "https://www.singaporetech.edu.sg/media/cluster-brochure-fcb",
+    "https://singaporetech.edu.sg/media/cluster-brochure-hss",
+    "https://www.singaporetech.edu.sg/media/cluster-brochure-bcd",
+    "https://www.singaporetech.edu.sg/undergraduate-programmes/infocomm-technology"
+  ],
+  "notes": "Computer Engineering is listed under both Engineering (cluster brochure) and Infocomm Technology (programme page). Older programme names (Sustainable Built Environment, Marine Engineering, Aviation Management, Hospitality and Tourism Management, Communication and Digital Media) follow the cluster of their current equivalent. Not mapped: Digital Art and Animation, master's programmes.",
+  "cluster_aliases": {
+    "ict": "Infocomm Technology",
+    "infocomm": "Infocomm Technology",
+    "infocomm technology": "Infocomm Technology",
+    "information and communication technology": "Infocomm Technology",
+    "information and communications technology": "Infocomm Technology",
+    "engineering": "Engineering",
+    "eng": "Engineering",
+    "hss": "Health and Social Sciences",
+    "health and social sciences": "Health and Social Sciences",
+    "health and social science": "Health and Social Sciences",
+    "fcb": "Food, Chemical and Biotechnology",
+    "food chemical and biotechnology": "Food, Chemical and Biotechnology",
+    "bcd": "Business, Communication and Design",
+    "business communication and design": "Business, Communication and Design",
+    "dsb": "Business, Communication and Design",
+    "design and specialised businesses": "Business, Communication and Design"
+  },
+  "universities": {
+    "SIT": [
+      { "keywords": ["computer engineering", "computing engineering"], "clusters": ["Engineering", "Infocomm Technology"] },
+      { "keywords": ["chemical engineering", "food technology", "pharmaceutical engineering"], "clusters": ["Food, Chemical and Biotechnology"] },
+      {
+        "keywords": ["applied artificial intelligence", "applied computing", "business and infocomm", "interactive media and game", "real-time interactive simulation", "computing science", "information and communication", "user experience", "technology and management"],
+        "clusters": ["Infocomm Technology"]
+      },
+      {
+        "keywords": ["nursing", "occupational therapy", "physiotherapy", "diagnostic radiography", "radiation therapy", "speech and language", "dietetics", "allied health"],
+        "clusters": ["Health and Social Sciences"]
+      },
+      {
+        "keywords": ["accountancy", "air transport management", "aviation management", "digital communications and integrated media", "communication and digital media", "hospitality", "food business management", "culinary", "baking and pastry"],
+        "clusters": ["Business, Communication and Design"]
+      },
+      {
+        "keywords": ["civil engineering", "sustainable infrastructure", "sustainable built environment", "electrical power", "electrical and electronic", "electronics and data", "naval architecture", "marine engineering", "mechanical design", "mechanical engineering", "mechatronics", "robotics systems", "aerospace engineering", "aircraft systems", "digital supply chain"],
+        "clusters": ["Engineering"]
+      }
+    ]
+  }
+}

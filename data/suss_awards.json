@@ -24,10 +24,12 @@
       "Singapore Citizen",
       "Singapore Permanent Resident"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": null,
     "merit_requirements": null,
@@ -39,15 +41,21 @@
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "apply 1-30 June (year not stated)",
       "earlier read of page said cGPA >= 2.0 and per-semester basis: unconfirmed",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "citizenship": "you must be a Singapore Citizen or Permanent Resident with financial needs",
-      "amount": "Each study grant is valued at S$1,000 each"
+      "amount": "Each study grant is valued at S$1,000 each",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
-      "amount": 0.85
+      "amount": 0.85,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -71,8 +79,12 @@
       "note": null
     },
     "duration_years": null,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "ANY"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -90,17 +102,23 @@
     "warnings": [
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "closing date not stated",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "you must have a monthly household per capita income (PCI) of less than S$2,500",
       "amount": "The award will support full-time students with a study grants of S$1,000 each",
-      "enrolment_status": "The award will support full-time students with a study grants of S$1,000 each"
+      "enrolment_status": "The award will support full-time students with a study grants of S$1,000 each",
+      "citizenship": "No citizenship rule on the award page or shared terms page",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
       "amount": 0.85,
-      "enrolment_status": 0.85
+      "enrolment_status": 0.85,
+      "citizenship": 0.6,
+      "programmes": 0.6
     }
   },
   {
@@ -124,11 +142,16 @@
       "note": "for one academic year, paid as a S$2,400 lump sum"
     },
     "duration_years": 1.0,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "field": "pci_monthly_sgd",
@@ -144,17 +167,25 @@
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "apply 1-30 June (year not stated)",
       "never previously awarded; current SC/PR undergraduates (from page summary)",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "Monthly household Per Capita Income (PCI) of $0",
       "amount": "This award is valued at S$200 per month for one academic year",
-      "duration_years": "This award is valued at S$200 per month for one academic year"
+      "duration_years": "This award is valued at S$200 per month for one academic year",
+      "citizenship": "\"Current Full-Time Undergraduates who are Singapore Citizens or Permanent Residents\" [source: https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid]",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
       "amount": 0.85,
-      "duration_years": 0.85
+      "duration_years": 0.85,
+      "citizenship": 0.75,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -181,7 +212,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "ANY",
@@ -201,19 +234,22 @@
       "windows: 1-28 Feb (Jan semester), 1-31 Aug (Jul semester); year not stated",
       "PCI cap from page summary, not a verbatim quote",
       "max 20 grants per semester",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "citizenship": "Available to full-time and part-time undergraduate students who are Singapore Citizens (SC)",
       "enrolment_status": "Available to full-time and part-time undergraduate students who are Singapore Citizens (SC)",
       "amount": "Reimbursement Amount: Up to S$500",
-      "eligibility": "PCI ≤ S$1,000 (summary)"
+      "eligibility": "PCI ≤ S$1,000 (summary)",
+      "programmes": "No programme rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "citizenship": 0.85,
       "enrolment_status": 0.85,
       "amount": 0.85,
-      "eligibility": 0.65
+      "eligibility": 0.65,
+      "programmes": 0.6
     }
   },
   {
@@ -240,10 +276,12 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "all": [
@@ -277,15 +315,21 @@
       "also: HDB flat no larger than 4-room and no private property",
       "apply 1-30 June (year not stated)",
       "PCI <= $750 tied to pre-AY2026 HECB Tier 1",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "Gross monthly household Per Capita Income (PCI) of not more than $750 and must concurrently hold",
-      "amount": "It will cover costs for the Tuition fees (excluding deferred/repeat course fees, re-sit fees,"
+      "amount": "It will cover costs for the Tuition fees (excluding deferred/repeat course fees, re-sit fees,",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
-      "amount": 0.85
+      "amount": 0.85,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -309,11 +353,15 @@
       "note": "S$3,750 per semester"
     },
     "duration_years": null,
-    "citizenship": null,
-    "programmes": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "field": "pci_monthly_sgd",
@@ -329,15 +377,23 @@
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "final-year Singapore Citizen first-degree students; interview (from page summary)",
       "closing date not stated",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "Monthly household per capita income (PCI) must not exceed S$2,500",
-      "amount": "Study Awards valued at S$7,500 each to students with financial needs"
+      "amount": "Study Awards valued at S$7,500 each to students with financial needs",
+      "citizenship": "\"Final year undergraduate Singapore Citizens students pursing their first degree\" [source: https://suss.edu.sg/full-time-undergraduate/admissions/financial-aid]",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
-      "amount": 0.85
+      "amount": 0.85,
+      "citizenship": 0.75,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -364,7 +420,9 @@
     "citizenship": [
       "Singapore Citizen"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
     "enrolment_status": "full-time",
@@ -386,21 +444,24 @@
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "priority to the Hokkien dialect group (preference, not a restriction)",
       "same donor also funds bursaries at SUTD and NUS",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "source states only the level of study (full-time undergraduate), with no programme limit"
     ],
     "evidence_by_field": {
       "eligibility": "Monthly household per capita income (PCI) must not exceed S$1,000",
       "amount": "Bursary awards valued at S$3,000 each to deserving full-time undergraduates",
       "enrolment_status": "Bursary awards valued at S$3,000 each to deserving full-time undergraduates",
       "citizenship": "Singapore Leong Khay Huay Kuan Bursary (for Singapore Citizens only)",
-      "stacking": "no other bursaries, scholarships, or study awards (summary)"
+      "stacking": "no other bursaries, scholarships, or study awards (summary)",
+      "programmes": "Bursary awards valued at S$3,000 each to deserving full-time undergraduates"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
       "amount": 0.85,
       "enrolment_status": 0.85,
       "citizenship": 0.85,
-      "stacking": 0.65
+      "stacking": 0.65,
+      "programmes": 0.7
     }
   },
   {
@@ -424,7 +485,9 @@
       "note": "each academic year for 4 years"
     },
     "duration_years": 4.0,
-    "citizenship": null,
+    "citizenship": [
+      "ANY"
+    ],
     "programmes": [
       "Bachelor of Social Work"
     ],
@@ -432,7 +495,7 @@
     "study_year": [
       1
     ],
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "field": "pci_monthly_sgd",
@@ -447,21 +510,27 @@
     "warnings": [
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "new BSW students in first semester; interview in mid-August (from page summary)",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "Monthly household per capita income (PCI) must not exceed S$1,100",
       "amount": "awarded the amount of $3,000 in each academic year throughout the 4 years",
       "duration_years": "awarded the amount of $3,000 in each academic year throughout the 4 years",
       "programmes": "New Bachelor of Social Work students (summary)",
-      "study_year": "first semester (summary)"
+      "study_year": "first semester (summary)",
+      "citizenship": "No citizenship rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
       "amount": 0.85,
       "duration_years": 0.85,
       "programmes": 0.7,
-      "study_year": 0.7
+      "study_year": 0.7,
+      "citizenship": 0.6,
+      "enrolment_status": 0.6
     }
   },
   {
@@ -489,10 +558,12 @@
       "Singapore Citizen",
       "Malaysian"
     ],
-    "programmes": null,
+    "programmes": [
+      "ANY"
+    ],
     "course_clusters": null,
     "study_year": null,
-    "enrolment_status": null,
+    "enrolment_status": "ANY",
     "race": null,
     "eligibility": {
       "field": "pci_monthly_sgd",
@@ -509,19 +580,25 @@
     "warnings": [
       "all SUSS full-time schemes sit on one long page; per-scheme deep links not available",
       "closing date not stated",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
+      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
     ],
     "evidence_by_field": {
       "eligibility": "Monthly household per capita income (PCI) of less than S$1,000",
       "amount": "Each study award is valued at S$3,000 each",
       "citizenship": "SC or Malaysian citizens (summary)",
-      "merit_requirements": "cGPA ≥ 3.0 (summary)"
+      "merit_requirements": "cGPA ≥ 3.0 (summary)",
+      "programmes": "No programme rule on the award page or shared terms page",
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
     },
     "confidence_by_field": {
       "eligibility": 0.85,
       "amount": 0.85,
       "citizenship": 0.65,
-      "merit_requirements": 0.65
+      "merit_requirements": 0.65,
+      "programmes": 0.6,
+      "enrolment_status": 0.6
     }
   }
 ]

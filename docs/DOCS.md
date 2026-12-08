@@ -1,4 +1,4 @@
-# OpenDoors AI: Project Documentation <!-- TODO: confirm final name -->
+# Scholaria: Project Documentation
 
 Contents: [Problem and users](#1-problem-and-users) · [Existing solutions](#2-existing-solutions) · [Architecture](#3-architecture) · [AI design](#4-ai-design-and-why-its-meaningful) · [Data pipeline](#5-data-pipeline) · [Key decisions](#6-key-decisions) · [Limitations](#7-limitations) · [Impact evidence](#8-impact-evidence) · [Next steps](#9-next-steps) · [Demo video script](#appendix-demo-video-script-2-3-min)
 
@@ -17,7 +17,7 @@ TODO: 2-3 survey findings that confirm the problem (see section 8).
 | BrightSparks | Scholarship listings and articles | You search and read yourself; no eligibility check against your situation |
 | ScholarshipGuide | Directory of scholarships | Same; little coverage of bursaries and grants |
 | University portals | Each uni's own award list | One uni at a time, inconsistent formats, no ranking |
-| **OpenDoors AI** | Checks eligibility for you across all six unis, ranks a top 5, explains and coaches | |
+| **Scholaria** | Checks eligibility for you across all six unis, ranks a top 5, explains and coaches | |
 
 TODO: verify the gaps above against each site before submission.
 

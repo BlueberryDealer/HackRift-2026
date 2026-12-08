@@ -1,6 +1,7 @@
 
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { api, profileStore } from "@/lib/api";
 import type { ChatScheme, StudentProfile } from "@/lib/types";
@@ -29,14 +30,17 @@ export default function ChatPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
+  // Start from the form's answers if the student filled it in. The chat only reads them: its own
+  // changes stay in this page, so it never overwrites or clears what /check and /results use.
+  const [fromForm, setFromForm] = useState(false);
   useEffect(() => {
-    profileStore.clear();
-    setProfile(null);
-    }, []);
+    const saved = profileStore.load();
+    setProfile(saved);
+    setFromForm(!!saved?.university);
+  }, []);
 
   function startNewChat() {
-    setProfile(null);
-    profileStore.clear();
+    setProfile(profileStore.load());
     setInput("");
     setError("");
 
@@ -69,10 +73,7 @@ export default function ChatPage() {
     try {
       const response = await api.chat(question, profile);
       // Save the updated student profile returned by the backend
-    if (response.profile) {
-    setProfile(response.profile);
-    profileStore.save(response.profile);
-    }
+      if (response.profile) setProfile(response.profile);
 
       setMessages((previous) => [
         ...previous,
@@ -110,7 +111,7 @@ export default function ChatPage() {
         </h1>
         <p className="max-w-2xl text-muted">
           Not sure which financial schemes you can apply for? Tell me about
-          your situation and I'll help you explore relevant assistance.
+          your situation and I&apos;ll help you explore relevant assistance.
         </p>
       </div>
 
@@ -119,7 +120,9 @@ export default function ChatPage() {
         <div>
             <h2 className="font-medium">Your conversation</h2>
             <p className="text-xs text-muted">
-            Rule-based financial assistance recommendations
+            {fromForm
+              ? `Using your answers from the form (${profile?.university ?? ""}). Nothing is saved.`
+              : "Rule-based financial assistance recommendations. Nothing is saved."}
             </p>
         </div>
 
@@ -151,7 +154,7 @@ export default function ChatPage() {
             >
               <div className="max-w-[90%] space-y-3 sm:max-w-[85%]">
                 <div
-                  className={`rounded-2xl px-4 py-3 text-sm leading-relaxed ${
+                  className={`whitespace-pre-line rounded-2xl px-4 py-3 text-sm leading-relaxed ${
                     message.role === "user"
                       ? "rounded-br-sm bg-brand text-brand-ink"
                       : "rounded-bl-sm bg-surface-2 text-ink"
@@ -173,12 +176,16 @@ export default function ChatPage() {
                             className={`rounded-full px-2.5 py-1 text-xs ${
                               scheme.status === "likely_meets"
                                 ? "bg-ok-bg text-ok"
-                                : "bg-info-bg text-info"
+                                : scheme.status === "needs_info"
+                                  ? "bg-info-bg text-info"
+                                  : "bg-no-bg text-no"
                             }`}
                           >
                             {scheme.status === "likely_meets"
                               ? "Likely meets"
-                              : "Needs more information"}
+                              : scheme.status === "needs_info"
+                                ? "Needs more information"
+                                : "Doesn't match your details"}
                           </span>
                         </div>
 
@@ -227,6 +234,12 @@ export default function ChatPage() {
                         </div>
 
                         <div className="mt-4 flex flex-wrap gap-4 text-sm">
+                          <Link
+                            href={`/awards/${encodeURIComponent(scheme.id)}`}
+                            className="font-medium underline underline-offset-4"
+                          >
+                            Rules and evidence
+                          </Link>
                           {scheme.source_url && (
                             <a
                               href={scheme.source_url}

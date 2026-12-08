@@ -354,7 +354,7 @@ export function clusterOnly(a: AwardRecord): boolean {
 const nationalitySkipped = (labels: string[], p: StudentProfile) =>
   p.citizenship === "International Student" && !p.nationality && labels.every((l) => parseCitizenship(l).kind !== "unknown");
 
-interface Evaluation {
+export interface Evaluation {
   result: MatchResult;
   hiddenBy: OptionalField[]; // non-empty = left out because the student skipped these optional questions
 }
@@ -401,7 +401,7 @@ export function needBased(a: AwardRecord, moe?: MoeTiers | null): boolean {
 const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
   tier?.tier && moe ? (moe.need_score_by_tier[String(tier.tier)] ?? 0) : 0;
 
-function evaluate(
+export function evaluate(
   a: AwardRecord,
   p: StudentProfile,
   pci: number | null,

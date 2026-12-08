@@ -19,6 +19,7 @@ import logging
 import re
 import threading
 from collections import OrderedDict
+from functools import lru_cache
 from typing import Any, Callable, Optional
 
 from .. import config
@@ -241,10 +242,18 @@ def apply_ai(
 ModelCall = Callable[[str, str], RerankOutput]  # (system, user_content) -> parsed output
 
 
+@lru_cache(maxsize=1)
+def _client(api_key: str, timeout: float):
+    """One SDK client per key/timeout, reused across searches (keeps its connection pool warm)."""
+    import anthropic
+
+    return anthropic.Anthropic(api_key=api_key, timeout=timeout, max_retries=1)
+
+
 def anthropic_call(system: str, user: str) -> RerankOutput:
     import anthropic
 
-    client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY, timeout=config.RERANK_TIMEOUT_S, max_retries=1)
+    client = _client(config.ANTHROPIC_API_KEY or "", config.RERANK_TIMEOUT_S)
     kwargs: dict[str, Any] = dict(
         model=config.MODEL,
         max_tokens=16000,
@@ -285,7 +294,25 @@ def rerank(
     guardrail: Optional[Guardrail] = None,
     allow_demote: bool = True,
 ) -> tuple[list[MatchResult], AIInfo]:
-    """Rerank the top of `results` with Claude. Falls back to `results` unchanged on any failure."""
+    """Rerank the top of `results` with Claude. Falls back to `results` unchanged on any failure,
+    including a bug or a bad guardrail answer after the call: the AI step must never break a search."""
+    try:
+        return _rerank(profile, pci, results, awards, call=call, guardrail=guardrail, allow_demote=allow_demote)
+    except Exception as e:  # noqa: BLE001
+        log.exception("AI step failed, using formula ranking")
+        return results, AIInfo(used=False, model=config.MODEL, note=f"AI unavailable ({type(e).__name__}); showing the formula ranking")
+
+
+def _rerank(
+    profile: StudentProfile,
+    pci: Optional[float],
+    results: list[MatchResult],
+    awards: dict[str, dict],
+    *,
+    call: Optional[ModelCall],
+    guardrail: Optional[Guardrail],
+    allow_demote: bool,
+) -> tuple[list[MatchResult], AIInfo]:
     shortlist = shortlist_ids(results, awards, config.RERANK_PER_TAB)
     if not shortlist:
         return results, AIInfo(used=False, note="nothing to rank")
@@ -367,3 +394,34 @@ def output_text(out: RerankOutput) -> str:
         if p.coach:
             parts += [*p.coach.documents, *p.coach.essay_tips, p.coach.next_step]
     return "\n".join(parts)[:12000]
+
+
+# ---------- the Advisor service (what the API depends on) ----------
+class Advisor:
+    """The AI step behind one interface: rerank-and-explain with an injectable model call and guardrail.
+
+    `call=None` means the real Claude call (needs ANTHROPIC_API_KEY); tests and CI pass a fake.
+    Every failure inside falls back to the rules' ranking, so the API never fails because of the AI."""
+
+    def __init__(self, call: Optional[ModelCall] = None, guardrail: Optional[Guardrail] = None, model: Optional[str] = None):
+        self.call, self.guardrail, self.model = call, guardrail, model or config.MODEL
+
+    @property
+    def enabled(self) -> bool:
+        return config.AI_ENABLED and (self.call is not None or bool(config.ANTHROPIC_API_KEY))
+
+    def review(
+        self, profile: StudentProfile, pci: Optional[float], results: list[MatchResult], awards: dict[str, dict]
+    ) -> tuple[list[MatchResult], AIInfo]:
+        if not config.AI_ENABLED:
+            return results, AIInfo(used=False, note="AI turned off (AI_ENABLED=0)")
+        return rerank(profile, pci, results, awards, call=self.call, guardrail=self.guardrail)
+
+
+def get_advisor() -> Advisor:
+    """The Advisor for the configured AI_PROVIDER: anthropic (default) or fake (offline, for CI)."""
+    if config.AI_PROVIDER == "fake":
+        from .fakes import fake_model_call
+
+        return Advisor(call=fake_model_call)
+    return Advisor()

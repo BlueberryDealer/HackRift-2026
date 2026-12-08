@@ -1,0 +1,65 @@
+[
+ {
+  "message": "hello",
+  "profile": null
+ },
+ {
+  "message": "   ",
+  "profile": null
+ },
+ {
+  "message": "What bursaries can I apply for?",
+  "profile": null
+ },
+ {
+  "message": "I'm studying at SIT",
+  "profile": null
+ },
+ {
+  "message": "Software Engineering",
+  "profile": {
+   "university": "SIT"
+  }
+ },
+ {
+  "message": "I'm studying at NUS taking Computer Science",
+  "profile": null
+ },
+ {
+  "message": "Find financial assistance for me",
+  "profile": {
+   "university": "SMU",
+   "programme": "Economics",
+   "monthly_household_income_sgd": 3000,
+   "household_size": 3
+  }
+ },
+ {
+  "message": "tell me about the Higher Education Bursary",
+  "profile": null
+ },
+ {
+  "message": "tell me about zzzz qqqq",
+  "profile": null
+ },
+ {
+  "message": "what is the weather",
+  "profile": null
+ },
+ {
+  "message": "Show me bursaries",
+  "profile": {
+   "university": "Harvard",
+   "household_size": 0,
+   "gpa": 99
+  }
+ },
+ {
+  "message": "Find bursaries for me",
+  "profile": "garbage"
+ },
+ {
+  "message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "profile": null
+ }
+]

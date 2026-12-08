@@ -20,6 +20,8 @@ DATA_DIR = Path(os.getenv("SCHOLARIA_DATA_DIR", REPO_ROOT / "data"))
 TODAY = os.getenv("SCHOLARIA_TODAY", "2026-12-07")
 
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY") or None
+# anthropic (default) = Claude; fake = an offline stand-in (ai/fakes.py) for CI and e2e tests, no key needed.
+AI_PROVIDER = os.getenv("AI_PROVIDER", "anthropic").strip().lower()
 MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
 AI_ENABLED = _bool("AI_ENABLED", True)
 # Claude (and the Jev checks on its text) reviews only the top RERANK_PER_TAB awards of each results tab
@@ -31,7 +33,9 @@ RERANK_PER_TAB = int(os.getenv("RERANK_PER_TAB") or (int(_legacy) // 2 if _legac
 # set AI_REORDER=1 to let it reorder within each status again (the old behaviour), e.g. to compare.
 AI_REORDER = _bool("AI_REORDER", False)
 RERANK_EFFORT = os.getenv("RERANK_EFFORT", "low")  # low keeps the one rerank call fast
-RERANK_TIMEOUT_S = float(os.getenv("RERANK_TIMEOUT_S", "60"))
+# Per attempt; the SDK retries once. Keep 2 x this + 2 x TYPESAFE_TIMEOUT_S under the frontend's
+# AI wait (frontend/app/api/match/route.ts, 120 s), or the frontend gives up first.
+RERANK_TIMEOUT_S = float(os.getenv("RERANK_TIMEOUT_S", "50"))
 RERANK_CACHE_SIZE = int(os.getenv("RERANK_CACHE_SIZE", "256"))
 
 # Jev (TypeSafe AI) guardrail. GUARDRAIL=auto (default) turns it on when TYPESAFE_API_KEY is set;

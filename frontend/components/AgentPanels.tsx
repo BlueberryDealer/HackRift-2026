@@ -40,7 +40,7 @@ export function AdvisorPanel({
   result?: MatchResult;
   checks?: string[];
 }) {
-  const quote = ["eligibility", "amount"].map((k) => evidenceView(award.evidence_by_field[k])).find((e) => e?.kind === "quote");
+  const quote = ["eligibility", "amount"].map((k) => evidenceView(award.evidence_by_field?.[k])).find((e) => e?.kind === "quote");
   const passes = result?.reasons.filter((r) => r.startsWith("✓")).map(plainReason) ?? [];
   const gpa = result?.rank_factors?.some((f) => f.label === "Strong GPA for merit awards");
   if (gpa) passes.push("Strong GPA for a merit award (the provider still decides)");

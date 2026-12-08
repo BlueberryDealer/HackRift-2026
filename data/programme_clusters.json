@@ -30,24 +30,541 @@
   },
   "universities": {
     "SIT": [
-      { "keywords": ["computer engineering", "computing engineering"], "clusters": ["Engineering", "Infocomm Technology"] },
-      { "keywords": ["chemical engineering", "food technology", "pharmaceutical engineering"], "clusters": ["Food, Chemical and Biotechnology"] },
       {
-        "keywords": ["applied artificial intelligence", "applied computing", "business and infocomm", "interactive media and game", "real-time interactive simulation", "computing science", "information and communication", "user experience", "technology and management"],
-        "clusters": ["Infocomm Technology"]
+        "keywords": [
+          "computer engineering",
+          "computing engineering"
+        ],
+        "clusters": [
+          "Engineering",
+          "Infocomm Technology"
+        ]
       },
       {
-        "keywords": ["nursing", "occupational therapy", "physiotherapy", "diagnostic radiography", "radiation therapy", "speech and language", "dietetics", "allied health"],
-        "clusters": ["Health and Social Sciences"]
+        "keywords": [
+          "chemical engineering",
+          "food technology",
+          "pharmaceutical engineering"
+        ],
+        "clusters": [
+          "Food, Chemical and Biotechnology"
+        ]
       },
       {
-        "keywords": ["accountancy", "air transport management", "aviation management", "digital communications and integrated media", "communication and digital media", "hospitality", "food business management", "culinary", "baking and pastry"],
-        "clusters": ["Business, Communication and Design"]
+        "keywords": [
+          "applied artificial intelligence",
+          "applied computing",
+          "business and infocomm",
+          "interactive media and game",
+          "real-time interactive simulation",
+          "computing science",
+          "information and communication",
+          "user experience",
+          "technology and management"
+        ],
+        "clusters": [
+          "Infocomm Technology"
+        ]
       },
       {
-        "keywords": ["civil engineering", "sustainable infrastructure", "sustainable built environment", "electrical power", "electrical and electronic", "electronics and data", "naval architecture", "marine engineering", "mechanical design", "mechanical engineering", "mechatronics", "robotics systems", "aerospace engineering", "aircraft systems", "digital supply chain"],
-        "clusters": ["Engineering"]
+        "keywords": [
+          "nursing",
+          "occupational therapy",
+          "physiotherapy",
+          "diagnostic radiography",
+          "radiation therapy",
+          "speech and language",
+          "dietetics",
+          "allied health"
+        ],
+        "clusters": [
+          "Health and Social Sciences"
+        ]
+      },
+      {
+        "keywords": [
+          "accountancy",
+          "air transport management",
+          "aviation management",
+          "digital communications and integrated media",
+          "communication and digital media",
+          "hospitality",
+          "food business management",
+          "culinary",
+          "baking and pastry"
+        ],
+        "clusters": [
+          "Business, Communication and Design"
+        ]
+      },
+      {
+        "keywords": [
+          "civil engineering",
+          "sustainable infrastructure",
+          "sustainable built environment",
+          "electrical power",
+          "electrical and electronic",
+          "electronics and data",
+          "naval architecture",
+          "marine engineering",
+          "mechanical design",
+          "mechanical engineering",
+          "mechatronics",
+          "robotics systems",
+          "aerospace engineering",
+          "aircraft systems",
+          "digital supply chain",
+          "infrastructure and systems",
+          "offshore",
+          "electromechanical"
+        ],
+        "clusters": [
+          "Engineering"
+        ]
       }
     ]
+  },
+  "programme_aliases_about": "Award programme names (lower case) -> names in data/programmes.json, per student university. Both matchers swap an award's programme names for these before the programme check. Built by scripts/build_programmes.py.",
+  "programme_aliases": {
+    "NUS": {
+      "computing": [
+        "Artificial Intelligence",
+        "Business Analytics",
+        "Business Artificial Intelligence Systems",
+        "Computer Science",
+        "Information Security",
+        "Information Systems"
+      ],
+      "engineering": [
+        "Biomedical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Computer Engineering",
+        "Electrical Engineering",
+        "Engineering Science",
+        "Environmental and Sustainability Engineering",
+        "Industrial and Systems Engineering",
+        "Materials Science and Engineering",
+        "Mechanical Engineering",
+        "Robotics and Machine Intelligence",
+        "Infrastructure and Project Management"
+      ],
+      "engineering (excluding infrastructure and project management)": [
+        "Biomedical Engineering",
+        "Chemical Engineering",
+        "Civil Engineering",
+        "Computer Engineering",
+        "Electrical Engineering",
+        "Engineering Science",
+        "Environmental and Sustainability Engineering",
+        "Industrial and Systems Engineering",
+        "Materials Science and Engineering",
+        "Mechanical Engineering",
+        "Robotics and Machine Intelligence"
+      ],
+      "science (excluding environmental studies and pharmacy)": [
+        "Science (all other majors)",
+        "Computational Biology",
+        "Data Science and Analytics",
+        "Geospatial Intelligence"
+      ],
+      "technology": [
+        "Artificial Intelligence",
+        "Business Analytics",
+        "Business Artificial Intelligence Systems",
+        "Computer Science",
+        "Information Security",
+        "Information Systems"
+      ]
+    },
+    "NTU": {
+      "computing": [
+        "Computer Engineering",
+        "Computer Science",
+        "Data Science and Artificial Intelligence",
+        "Business and Computing (Double Degree)"
+      ],
+      "engineering": [
+        "Aerospace Engineering",
+        "Bioengineering",
+        "Chemical and Biomolecular Engineering",
+        "Civil Engineering",
+        "Electrical and Electronic Engineering",
+        "Engineering and Economics (Double Degree)",
+        "Environmental Engineering",
+        "Information Engineering and Media",
+        "Materials Engineering",
+        "Mechanical Engineering",
+        "Computer Engineering"
+      ],
+      "technology": [
+        "Computer Engineering",
+        "Computer Science",
+        "Data Science and Artificial Intelligence",
+        "Business and Computing (Double Degree)"
+      ]
+    },
+    "SMU": {
+      "bachelor of laws": [
+        "Law"
+      ],
+      "business": [
+        "Business Management"
+      ],
+      "business (finance major, wealth management track)": [
+        "Business Management"
+      ],
+      "computing": [
+        "Computer Science",
+        "Computing and Law",
+        "Information Systems",
+        "Software Engineering"
+      ],
+      "computing & law": [
+        "Computing and Law"
+      ],
+      "technology": [
+        "Computer Science",
+        "Computing and Law",
+        "Information Systems",
+        "Software Engineering"
+      ]
+    },
+    "SUTD": {
+      "architecture and sustainable design (asd)": [
+        "Architecture and Sustainable Design"
+      ],
+      "asd": [
+        "Architecture and Sustainable Design"
+      ],
+      "bachelor of engineering (computer science and design)": [
+        "Computer Science and Design"
+      ],
+      "bachelor of engineering (engineering product development)": [
+        "Engineering Product Development"
+      ],
+      "bachelor of engineering (engineering systems and design)": [
+        "Engineering Systems and Design"
+      ],
+      "bachelor of science (design and artificial intelligence)": [
+        "Design and Artificial Intelligence"
+      ],
+      "computer science and design (csd)": [
+        "Computer Science and Design"
+      ],
+      "computer science and design (csd) - security track": [
+        "Computer Science and Design"
+      ],
+      "computing": [
+        "Computer Science and Design"
+      ],
+      "csd": [
+        "Computer Science and Design"
+      ],
+      "design and artificial intelligence (dai)": [
+        "Design and Artificial Intelligence"
+      ],
+      "engineering": [
+        "Engineering Product Development",
+        "Engineering Systems and Design"
+      ],
+      "engineering product development (epd)": [
+        "Engineering Product Development"
+      ],
+      "engineering systems and design (esd)": [
+        "Engineering Systems and Design"
+      ],
+      "engineering systems and design (supply chain & logistics track)": [
+        "Engineering Systems and Design"
+      ],
+      "epd": [
+        "Engineering Product Development"
+      ],
+      "esd": [
+        "Engineering Systems and Design"
+      ],
+      "healthcare engineering design track (engineering product development pillar)": [
+        "Engineering Product Development"
+      ],
+      "technology": [
+        "Computer Science and Design"
+      ]
+    },
+    "SIT": {
+      "allied health": [
+        "Diagnostic Radiography",
+        "Dietetics and Nutrition",
+        "Occupational Therapy",
+        "Physiotherapy",
+        "Radiation Therapy",
+        "Speech and Language Therapy"
+      ],
+      "bachelor of accountancy with honours": [
+        "Accountancy"
+      ],
+      "bachelor of business administration food business management (baking and pastry arts)": [
+        "Food Business Management (Baking and Pastry Arts)"
+      ],
+      "bachelor of business administration food business management (culinary arts)": [
+        "Food Business Management (Culinary Arts)"
+      ],
+      "bachelor of business administration in food business management": [
+        "Food Business Management (Baking and Pastry Arts)",
+        "Food Business Management (Culinary Arts)"
+      ],
+      "bachelor of business administration in food business management (baking and pastry arts)": [
+        "Food Business Management (Baking and Pastry Arts)"
+      ],
+      "bachelor of business administration in food business management (culinary arts)": [
+        "Food Business Management (Culinary Arts)"
+      ],
+      "bachelor of business in accountancy with honours": [
+        "Accountancy"
+      ],
+      "bachelor of business in aviation management": [
+        "Aviation Management"
+      ],
+      "bachelor of business in communication and digital media": [
+        "Communication and Digital Media"
+      ],
+      "bachelor of business in hospitality and tourism management": [
+        "Hospitality and Tourism Management"
+      ],
+      "bachelor of business in hospitality and tourism management (htm) with honours": [
+        "Hospitality and Tourism Management"
+      ],
+      "bachelor of business in hospitality and tourism management with honours": [
+        "Hospitality and Tourism Management"
+      ],
+      "bachelor of business with honours in accountancy": [
+        "Accountancy"
+      ],
+      "bachelor of electronics and data engineering": [
+        "Electronics and Data Engineering"
+      ],
+      "bachelor of engineering (honours) in electrical and electronic engineering": [
+        "Electrical and Electronic Engineering"
+      ],
+      "bachelor of engineering with honours in aircraft systems engineering": [
+        "Aircraft Systems Engineering"
+      ],
+      "bachelor of engineering with honours in chemical engineering": [
+        "Chemical Engineering"
+      ],
+      "bachelor of engineering with honours in civil engineering": [
+        "Civil Engineering"
+      ],
+      "bachelor of engineering with honours in civil engineering (4-year)": [
+        "Civil Engineering"
+      ],
+      "bachelor of engineering with honours in computer engineering": [
+        "Computer Engineering"
+      ],
+      "bachelor of engineering with honours in electrical and electronic engineering": [
+        "Electrical and Electronic Engineering"
+      ],
+      "bachelor of engineering with honours in electrical and electronic engineering (via competency-based stackable micro-credential pathway)": [
+        "Electrical and Electronic Engineering (CSM pathway for working adults)"
+      ],
+      "bachelor of engineering with honours in electrical power engineering": [
+        "Electrical Power Engineering"
+      ],
+      "bachelor of engineering with honours in information and communication technology (information security)": [
+        "Information and Communications Technology (Information Security)"
+      ],
+      "bachelor of engineering with honours in information and communications technology (information security)": [
+        "Information and Communications Technology (Information Security)"
+      ],
+      "bachelor of engineering with honours in information and communications technology (software engineering)": [
+        "Information and Communications Technology (Software Engineering)"
+      ],
+      "bachelor of engineering with honours in mechanical design and manufacturing engineering": [
+        "Mechanical Design and Manufacturing Engineering"
+      ],
+      "bachelor of engineering with honours in mechanical engineering": [
+        "Mechanical Engineering"
+      ],
+      "bachelor of engineering with honours in mechatronics systems": [
+        "Mechatronics Systems"
+      ],
+      "bachelor of engineering with honours in naval architecture and marine engineering": [
+        "Naval Architecture and Marine Engineering"
+      ],
+      "bachelor of engineering with honours in sustainable built environment": [
+        "Sustainable Built Environment"
+      ],
+      "bachelor of fine arts in digital art and animation": [
+        "Digital Art and Animation"
+      ],
+      "bachelor of food technology": [
+        "Food Technology"
+      ],
+      "bachelor of food technology with honours": [
+        "Food Technology"
+      ],
+      "bachelor of hospitality business with honours": [
+        "Hospitality Business"
+      ],
+      "bachelor of integrated studies (honours) in business and infocomm technology": [
+        "Business and Infocomm Technology"
+      ],
+      "bachelor of integrated studies (honours) in business and infocomm technology (hospitality and tourism management & artificial intelligence)": [
+        "Business and Infocomm Technology"
+      ],
+      "bachelor of integrated studies (honours) in business and infocomm technology (hospitality and tourism management and artificial intelligence)": [
+        "Business and Infocomm Technology"
+      ],
+      "bachelor of mechanical design and manufacturing engineering": [
+        "Mechanical Design and Manufacturing Engineering"
+      ],
+      "bachelor of science in applied computing (via the competency-based stackable micro-credential pathway)": [
+        "Applied Computing (CSM pathway for working adults)"
+      ],
+      "bachelor of science in nursing": [
+        "Nursing"
+      ],
+      "bachelor of science with honours in air transport management": [
+        "Air Transport Management"
+      ],
+      "bachelor of science with honours in applied artificial intelligence": [
+        "Applied Artificial Intelligence"
+      ],
+      "bachelor of science with honours in applied computing": [
+        "Applied Computing (Fintech)"
+      ],
+      "bachelor of science with honours in computer science in interactive media and game development": [
+        "Computer Science in Interactive Media and Game Development"
+      ],
+      "bachelor of science with honours in computer science in real-time interactive simulation": [
+        "Computer Science in Real-Time Interactive Simulation"
+      ],
+      "bachelor of science with honours in computing engineering": [
+        "Computer Engineering"
+      ],
+      "bachelor of science with honours in computing science": [
+        "Computing Science (with University of Glasgow)"
+      ],
+      "bachelor of science with honours in diagnostic radiography": [
+        "Diagnostic Radiography"
+      ],
+      "bachelor of science with honours in dietetics and nutrition": [
+        "Dietetics and Nutrition"
+      ],
+      "bachelor of science with honours in nursing": [
+        "Nursing"
+      ],
+      "bachelor of science with honours in nursing (post-registration)": [
+        "Nursing"
+      ],
+      "bachelor of science with honours in occupational therapy": [
+        "Occupational Therapy"
+      ],
+      "bachelor of science with honours in physiotherapy": [
+        "Physiotherapy"
+      ],
+      "bachelor of science with honours in speech and language therapy": [
+        "Speech and Language Therapy"
+      ],
+      "bsc (hons) dietetics and nutrition": [
+        "Dietetics and Nutrition"
+      ],
+      "bsc (hons) digital communications and integrated media": [
+        "Digital Communications and Integrated Media"
+      ],
+      "computing": [
+        "Applied Artificial Intelligence",
+        "Applied Computing (CSM pathway for working adults)",
+        "Applied Computing (Fintech)",
+        "Computing Science (with University of Glasgow)",
+        "Computer Science in Interactive Media and Game Development",
+        "Computer Science in Real-Time Interactive Simulation",
+        "Information and Communications Technology (Information Security)",
+        "Information and Communications Technology (Software Engineering)"
+      ],
+      "computing science": [
+        "Computing Science (with University of Glasgow)"
+      ],
+      "culinary institute of america's bachelor of business administration (bba) in food business management (culinary arts)": [
+        "Food Business Management (Culinary Arts)"
+      ],
+      "electrical and electronic engineering (competency-based stackable micro-credential pathway)": [
+        "Electrical and Electronic Engineering (CSM pathway for working adults)"
+      ],
+      "engineering": [
+        "Aerospace Engineering",
+        "Aircraft Systems Engineering",
+        "Civil Engineering",
+        "Computer Engineering",
+        "Electrical and Electronic Engineering",
+        "Electrical and Electronic Engineering (CSM pathway for working adults)",
+        "Electrical Power Engineering",
+        "Electronics and Data Engineering",
+        "Infrastructure and Systems Engineering (CSM pathway for working adults)",
+        "Marine Engineering",
+        "Mechanical Design and Manufacturing Engineering",
+        "Mechanical Engineering",
+        "Mechatronics Systems",
+        "Naval Architecture and Marine Engineering",
+        "Offshore Engineering",
+        "Robotics Systems",
+        "Sustainable Infrastructure Engineering (Building Services)",
+        "Sustainable Infrastructure Engineering (Land)",
+        "Systems Engineering (ElectroMechanical Systems)",
+        "Chemical Engineering",
+        "Pharmaceutical Engineering",
+        "Applied Artificial Intelligence and Engineering"
+      ],
+      "food business management": [
+        "Food Business Management (Baking and Pastry Arts)",
+        "Food Business Management (Culinary Arts)"
+      ],
+      "information and communications technology in information security": [
+        "Information and Communications Technology (Information Security)"
+      ],
+      "information and communications technology in software engineering": [
+        "Information and Communications Technology (Software Engineering)"
+      ],
+      "nursing (pre-registration and specialty training)": [
+        "Nursing"
+      ],
+      "science (sit only)": [
+        "Applied Artificial Intelligence",
+        "Applied Computing (CSM pathway for working adults)",
+        "Applied Computing (Fintech)",
+        "Computing Science (with University of Glasgow)",
+        "Computer Science in Interactive Media and Game Development",
+        "Computer Science in Real-Time Interactive Simulation",
+        "Diagnostic Radiography",
+        "Dietetics and Nutrition",
+        "Nursing",
+        "Occupational Therapy",
+        "Physiotherapy",
+        "Radiation Therapy",
+        "Speech and Language Therapy",
+        "Air Transport Management",
+        "Food Technology"
+      ],
+      "technology": [
+        "Applied Artificial Intelligence",
+        "Applied Computing (CSM pathway for working adults)",
+        "Applied Computing (Fintech)",
+        "Computing Science (with University of Glasgow)",
+        "Computer Science in Interactive Media and Game Development",
+        "Computer Science in Real-Time Interactive Simulation",
+        "Information and Communications Technology (Information Security)",
+        "Information and Communications Technology (Software Engineering)"
+      ]
+    },
+    "SUSS": {
+      "bachelor of social work": [
+        "Social Work"
+      ],
+      "computing": [
+        "Business Analytics"
+      ],
+      "technology": [
+        "Business Analytics"
+      ]
+    }
   }
 }

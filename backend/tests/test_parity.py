@@ -1,8 +1,10 @@
 """The Python evaluator must agree with frontend/lib/mockMatch.ts, award by award, on the real data.
 
-At test time this runs the TS matcher (via Vitest) on the current data/*.json for 80 varied profiles,
+At test time this runs the TS matcher (via Vitest) on the current data/*.json for 120 varied profiles,
 then runs the Python evaluator on the same data and compares status, score, reason text and counts.
-So it keeps working when the award data changes. It is skipped if Node or the frontend's
+So it keeps working when the award data changes. It also checks the edge cases both sides must handle
+the same way: odd profiles (profile.py / profile.ts), malformed award records (normalise.py /
+awardData.ts) and the rule-based chat (chat.py / chat.ts). It is skipped if Node or the frontend's
 node_modules aren't there (run `cd frontend && npm install` once).
 """
 import hashlib
@@ -14,8 +16,10 @@ from pathlib import Path
 
 import pytest
 
-from scholaria.data import load_awards, moe_tiers, programme_clusters, ranking_rules
+from scholaria.chat import ChatService
+from scholaria.data import AwardRepository, load_awards, moe_tiers, programme_clusters, ranking_rules
 from scholaria.models import StudentProfile
+from scholaria.normalise import normalise_award
 from scholaria.rules.evaluator import match
 
 FX = Path(__file__).parent / "fixtures"
@@ -40,18 +44,83 @@ def ts_results(tmp_path):
     return json.loads(out.read_text())
 
 
-def test_parity_with_frontend_matcher(tmp_path):
-    expected = ts_results(tmp_path)
+@pytest.fixture(scope="module")
+def ts(tmp_path_factory):
+    return ts_results(tmp_path_factory.mktemp("parity"))
+
+
+def _rows(got):
+    return [[r.award_id, r.status, r.score, digest(r.reasons, r.missing)] for r in got["results"]]
+
+
+def _same(i, got, exp):
+    assert got["pci_monthly_sgd"] == exp["pci_monthly_sgd"], i
+    assert got["moe_tier"] == exp["moe_tier"], i
+    rows, exp_rows = _rows(got), exp["results"]
+    if rows != exp_rows:
+        diff = next(j for j, (x, y) in enumerate(zip(rows + [None] * 999, exp_rows + [None] * 999)) if x != y)
+        pytest.fail(f"profile {i}: first difference at result {diff}: python={rows[diff:diff+1]} ts={exp_rows[diff:diff+1]}")
+    assert got["counts"] == exp["counts"], i
+
+
+def _match(raw, awards):
+    return match(StudentProfile.model_validate(raw), awards, programme_clusters(), moe_tiers(), ranking_rules())
+
+
+def test_parity_with_frontend_matcher(ts):
     profiles = json.loads((FX / "parity_profiles.json").read_text())
     awards = load_awards()  # fresh read, same files and order as the TS side
-    assert len(profiles) == len(expected) == 80
-    for i, (p, exp) in enumerate(zip(profiles, expected)):
-        got = match(StudentProfile(**p), awards, programme_clusters(), moe_tiers(), ranking_rules())
-        assert got["pci_monthly_sgd"] == exp["pci_monthly_sgd"], i
-        assert got["moe_tier"] == exp["moe_tier"], i
-        rows = [[r.award_id, r.status, r.score, digest(r.reasons, r.missing)] for r in got["results"]]
-        exp_rows = exp["results"]
-        if rows != exp_rows:
-            diff = next(j for j, (x, y) in enumerate(zip(rows + [None] * 999, exp_rows + [None] * 999)) if x != y)
-            pytest.fail(f"profile {i}: first difference at result {diff}: python={rows[diff:diff+1]} ts={exp_rows[diff:diff+1]}")
-        assert got["counts"] == exp["counts"], i
+    assert len(profiles) == len(ts["main"]) == 120
+    for i, (p, exp) in enumerate(zip(profiles, ts["main"])):
+        _same(i, _match(p, awards), exp)
+
+
+def test_parity_on_odd_profiles(ts):
+    """Negative income, household of 0, GPA above its scale, wrong types...: cleaned the same way, same results."""
+    odd = json.loads((FX / "parity_odd_profiles.json").read_text())
+    awards = load_awards()
+    assert len(odd) == len(ts["odd_profiles"])
+    for i, (raw, exp) in enumerate(zip(odd, ts["odd_profiles"])):
+        assert StudentProfile.model_validate(raw).model_dump() == exp["profile"], i
+        _same(i, _match(raw, awards), exp["match"])
+
+
+def test_parity_on_malformed_awards(ts):
+    raw = json.loads((FX / "odd_awards.json").read_text())
+    by_id: dict = {}
+    dropped = 0
+    for r in raw:
+        a = normalise_award(r)
+        if a is None:
+            dropped += 1
+        else:
+            by_id[a["id"]] = a
+    py_awards = list(by_id.values())
+    exp = ts["odd_awards"]
+    assert dropped == exp["dropped"]
+    # TS keeps every record in the file order (no dedupe in normaliseAwards); dedupe like the loaders do.
+    ts_by_id = {a["id"]: a for a in exp["normalised"]}
+    assert list(ts_by_id) == list(by_id)
+    for k, a in by_id.items():
+        assert a == ts_by_id[k], k
+    profiles = json.loads((FX / "parity_profiles.json").read_text())[:20]
+    for i, (p, e) in enumerate(zip(profiles, exp["results"])):
+        _same(i, _match(p, py_awards), e)
+
+
+def test_parity_of_chat_replies(ts):
+    chats = json.loads((FX / "parity_chat.json").read_text())
+    svc = ChatService(AwardRepository())
+    assert len(chats) == len(ts["chat"])
+    for i, (c, exp) in enumerate(zip(chats, ts["chat"])):
+        given = StudentProfile.model_validate(c["profile"]) if c["profile"] is not None else None
+        r = svc.reply(c["message"], given)
+        got = {
+            "reply": r["reply"],
+            "university": r["profile"]["university"],
+            "programme": r["profile"]["programme"],
+            "schemes": [[x["id"], x["status"]] for x in r["schemes"]],
+            "suggestions": r["suggestions"],
+            "pci_monthly_sgd": r["pci_monthly_sgd"],
+        }
+        assert got == exp, (i, c["message"][:40])

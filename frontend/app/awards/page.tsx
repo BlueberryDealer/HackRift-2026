@@ -9,8 +9,9 @@ export const metadata: Metadata = {
 };
 
 // Public list of every award. No student details: search and filters stay in the browser.
-export default async function AwardsPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+export default async function AwardsPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const { q } = await searchParams;
+  const query = typeof q === "string" ? q.slice(0, 200) : ""; // ?q=a&q=b arrives as an array
   const awards: BrowseAward[] = getAwards().map((a) => ({
     id: a.id,
     name: a.name,
@@ -40,7 +41,7 @@ export default async function AwardsPage({ searchParams }: { searchParams: Promi
           </Link>
         </p>
       </div>
-      <AwardBrowser awards={awards} initialQuery={q ?? ""} />
+      <AwardBrowser awards={awards} initialQuery={query} />
     </div>
   );
 }

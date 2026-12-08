@@ -223,10 +223,17 @@ export interface MoeTier {
 export interface ProgrammeClusters {
   cluster_aliases: Record<string, string>; // lower-case key -> canonical cluster name
   universities: Record<string, { keywords: string[]; clusters: string[] }[]>; // first rule whose keyword is in the programme name wins
+  programme_aliases?: Record<string, Record<string, string[]>>; // uni -> lower-case award programme name -> names in data/programmes.json
+}
+
+export interface ProgrammeGroup {
+  group: string; // school or faculty (SIT: cluster)
+  programmes: string[];
 }
 
 export interface FormOptions {
-  programmes: Record<University, string[]>;
+  programmes: Record<University, string[]>; // every name in programme_groups, in the same order
+  programme_groups: Record<University, ProgrammeGroup[]>; // data/programmes.json
   course_clusters: string[];
 }
 

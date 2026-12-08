@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { BondBadge, DeadlineBadge, TypeBadge } from "@/components/Badges";
+import { Select } from "@/components/Select";
 import { deadlineState, formatAmount, institutionLabel } from "@/lib/format";
 import { yearlyAmount } from "@/lib/ranking";
 import { UNIVERSITIES, type AwardRecord, type AwardType } from "@/lib/types";
@@ -102,26 +103,26 @@ export function AwardBrowser({ awards, initialQuery }: { awards: BrowseAward[]; 
               onChange={(e) => touch(setQuery)(e.target.value)}
             />
           </label>
-          <label className="block">
-            <span className="sr-only">University</span>
-            <select className="field" value={uni} onChange={(e) => touch(setUni)(e.target.value)}>
-              <option value="all">All universities</option>
-              {UNIVERSITIES.map((u) => (
-                <option key={u} value={u}>
-                  {u}
-                </option>
-              ))}
-              <option value="ANY">Open to all universities</option>
-            </select>
-          </label>
-          <label className="block">
-            <span className="sr-only">Sort by</span>
-            <select className="field" value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
-              <option value="amount">Sort: highest amount</option>
-              <option value="name">Sort: A to Z</option>
-              <option value="deadline">Sort: earliest deadline</option>
-            </select>
-          </label>
+          <Select
+            ariaLabel="University"
+            value={uni}
+            options={[
+              { value: "all", label: "All universities" },
+              ...UNIVERSITIES.map((u) => ({ value: u, label: u })),
+              { value: "ANY", label: "Open to all universities" },
+            ]}
+            onChange={(v) => touch(setUni)(v)}
+          />
+          <Select
+            ariaLabel="Sort by"
+            value={sort}
+            options={[
+              { value: "amount", label: "Sort: highest amount" },
+              { value: "name", label: "Sort: A to Z" },
+              { value: "deadline", label: "Sort: earliest deadline" },
+            ]}
+            onChange={(v) => setSort(v as Sort)}
+          />
         </div>
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <div role="group" aria-label="Award type" className="flex flex-wrap gap-2">

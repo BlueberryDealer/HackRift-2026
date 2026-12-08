@@ -1,0 +1,1840 @@
+[
+ {
+  "id": "odd-good",
+  "name": "Odd Test Bursary",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-1",
+  "name": "Odd Test Award 1",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": null,
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-2",
+  "name": "Odd Test Award 2",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": null,
+   "basis": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-3",
+  "name": "Odd Test Award 3",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": "2000",
+   "basis": "per_year"
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-4",
+  "name": "Odd Test Award 4",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": -5,
+   "basis": "weekly"
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-5",
+  "name": "Odd Test Award 5",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": "lots",
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-6",
+  "name": "Odd Test Award 6",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": null,
+  "evidence_by_field": null,
+  "confidence_by_field": null
+ },
+ {
+  "id": "odd-7",
+  "name": "Odd Test Award 7",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": "Singapore Citizen",
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-8",
+  "name": "Odd Test Award 8",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": null,
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-9",
+  "name": "Odd Test Award 9",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   null,
+   3,
+   "Singapore Permanent Resident"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-10",
+  "name": "Odd Test Award 10",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": "Software Engineering",
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-11",
+  "name": "Odd Test Award 11",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": null,
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-12",
+  "name": "Odd Test Award 12",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "field": "pci_monthly_sgd",
+   "op": "<=<",
+   "value": 1200
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-13",
+  "name": "Odd Test Award 13",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": null
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-14",
+  "name": "Odd Test Award 14",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": "PCI below 1200",
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-15",
+  "name": "Odd Test Award 15",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": [
+   1,
+   "2",
+   3.5,
+   4
+  ],
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-16",
+  "name": "Odd Test Award 16",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": "two",
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": -1,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-17",
+  "name": "Odd Test Award 17",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "31/01/2027",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-18",
+  "name": "Odd Test Award 18",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": 12,
+  "application_deadline": "not a date",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-19",
+  "name": "Odd Test Award 19",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  },
+  "gender": [
+   "female",
+   "robot"
+  ]
+ },
+ {
+  "id": "odd-20",
+  "name": "Odd Test Award 20",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  },
+  "gender": []
+ },
+ {
+  "id": "odd-21",
+  "name": "Odd Test Award 21",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": {
+   "allowed_with_other_awards": "yes",
+   "note": 5
+  },
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-22",
+  "name": "Odd Test Award 22",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "sometimes",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-23",
+  "name": "Odd Test Award 23",
+  "institution": "ANY",
+  "institutions": [
+   "NUS",
+   "MIT"
+  ],
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-24",
+  "name": "Odd Test Award 24",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "scholarship",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": "Strong results",
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-25",
+  "name": "Odd Test Award 25",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": "high",
+   "citizenship": 0.2
+  }
+ },
+ {
+  "id": "odd-26",
+  "name": "Odd Test Award 26",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "amount": 2000,
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-27",
+  "name": "Odd Test Award 27",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": null,
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "weird",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-28",
+  "name": "  Padded Name  ",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": null,
+  "name": "Odd Test Award 29",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-30",
+  "name": "",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-31",
+  "name": "Odd Test Award 31",
+  "institution": "Harvard",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-32",
+  "name": "Odd Test Award 32",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "loan",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ {
+  "id": "odd-33",
+  "name": "Odd Test Award 33",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": null,
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ },
+ "not a record",
+ null,
+ 7,
+ {
+  "id": "odd-1",
+  "name": "Odd Test Award 1 (later copy wins)",
+  "institution": "SIT",
+  "institutions": null,
+  "provider": "Test Fund",
+  "type": "bursary",
+  "source_url": "https://example.org/award",
+  "source_retrieved_at": "2026-12-01",
+  "conditions_url": null,
+  "academic_year": null,
+  "application_open": null,
+  "application_deadline": "2027-01-31",
+  "application_url": null,
+  "amount": {
+   "value": 2000,
+   "currency": "SGD",
+   "basis": "per_year",
+   "note": null
+  },
+  "duration_years": 1,
+  "citizenship": [
+   "Singapore Citizen"
+  ],
+  "programmes": [
+   "ANY"
+  ],
+  "course_clusters": null,
+  "study_year": null,
+  "enrolment_status": "full-time",
+  "race": null,
+  "eligibility": {
+   "all": [
+    {
+     "field": "pci_monthly_sgd",
+     "op": "<=",
+     "value": 1200
+    }
+   ]
+  },
+  "merit_requirements": null,
+  "bond_years": 0,
+  "stacking": null,
+  "required_documents": null,
+  "review_status": "approved",
+  "warnings": [],
+  "evidence_by_field": {
+   "eligibility": "PCI of $1,200 or less"
+  },
+  "confidence_by_field": {
+   "eligibility": 0.9
+  }
+ }
+]

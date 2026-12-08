@@ -3,54 +3,20 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AwardCard } from "@/components/AwardCard";
-import { api, coachStore, picksStore, profileStore } from "@/lib/api";
+import { picksStore, profileStore } from "@/lib/api";
+import { useMatch, type AiState } from "@/lib/useMatch";
 import { PrintPlan } from "@/components/PrintPlan";
 import { StackingNote } from "@/components/StackingNote";
 import { yearlyAmount } from "@/lib/ranking";
-import { RESULT_TABS, tabOf, type AwardRecord, type CoachPlan, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
-
-type AiState = "loading" | "done" | "off";
+import { RESULT_TABS, tabOf, type AwardRecord, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
 
 export default function ResultsPage() {
   const [profile, setProfile] = useState<StudentProfile | null | undefined>(undefined);
-  const [data, setData] = useState<MatchResponse | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [aiState, setAiState] = useState<AiState>("loading");
   const [tab, setTab] = useState<ResultTab>("bursaries_grants");
-
-  // Two steps: the rules-only ranking shows at once, then the AI rerank (one Claude call on the
-  // backend, a few seconds) replaces it with Claude's order and a reason per pick.
-  useEffect(() => {
-    const p = profileStore.load();
-    setProfile(p);
-    if (!p) return;
-    let cancelled = false;
-    api
-      .match(p, { ai: false })
-      .then((d) => {
-        if (cancelled) return;
-        setData((cur) => cur ?? d);
-        if (d.engine !== "backend") setAiState("off"); // mock matcher: no AI step
-      })
-      .catch((e: Error) => !cancelled && setError(e.message));
-    api
-      .match(p, { ai: true })
-      .then((d) => {
-        if (cancelled) return;
-        if (d.ai?.used) setData(d);
-        else setData((cur) => cur ?? d);
-        setAiState(d.ai?.used ? "done" : "off");
-        // The Coach's plans for the top picks, for the award pages.
-        const plans: Record<string, CoachPlan> = {};
-        for (const r of d.ai?.used ? d.results : []) if (r.ai?.coach) plans[r.award_id] = r.ai.coach;
-        if (Object.keys(plans).length) coachStore.save(plans);
-        else coachStore.clear();
-      })
-      .catch(() => !cancelled && setAiState("off"));
-    return () => {
-      cancelled = true;
-    };
-  }, []);
+  useEffect(() => setProfile(profileStore.load()), []);
+  // Two steps (lib/useMatch.ts): the rules-only ranking shows at once, then the AI step adds the
+  // Advisor's notes and the Coach's plans. Either step can fail without breaking the page.
+  const { data, error, aiState, retry } = useMatch(profile);
 
   // Remember the top picks of both tabs for the Stacking Advisor on each award page.
   useEffect(() => {
@@ -64,14 +30,37 @@ export default function ResultsPage() {
   if (profile === null) {
     return (
       <Shell>
+        <h1 className="font-serif text-3xl">Your matches</h1>
         <p>
-          No answers yet. <Link href="/check" className="text-brand underline">Start here</Link>.
+          No answers yet, so there&apos;s nothing to match.{" "}
+          <Link href="/check" className="text-brand underline">Check your eligibility</Link> first. It takes about two minutes.
         </p>
       </Shell>
     );
   }
-  if (error) return <Shell><p className="text-no">Couldn&apos;t load results: {error}</p></Shell>;
-  if (!data || !profile) return <Shell><p className="text-muted">Finding awards that match your answers…</p></Shell>;
+  if (error && !data)
+    return (
+      <Shell>
+        <div role="alert" className="rounded-2xl border border-line bg-surface p-5 space-y-3">
+          <p className="font-medium">We couldn&apos;t load your matches.</p>
+          <p className="text-sm text-muted">{error}</p>
+          <div className="flex gap-3 text-sm">
+            <button type="button" onClick={retry} className="rounded-full bg-brand text-brand-ink px-4 py-2 font-medium">
+              Try again
+            </button>
+            <Link href="/check" className="rounded-full border border-line px-4 py-2 font-medium hover:bg-surface-2">
+              Edit profile
+            </Link>
+          </div>
+        </div>
+      </Shell>
+    );
+  if (!data || !profile)
+    return (
+      <Shell>
+        <p className="text-muted" role="status">Finding awards that match your answers…</p>
+      </Shell>
+    );
 
   // /match returns only awards that aren't "does not meet", every likely-meets ranked first.
   // Each tab keeps that order (and the AI's order within a status) for its own award types.
@@ -94,8 +83,6 @@ export default function ResultsPage() {
   // The most any single likely award pays a year. Not a total: most awards can't be held together.
   const bestYearly = Math.max(0, ...likelyAll.map((r) => yearlyAmount(data.awards[r.award_id]) ?? 0));
   const when = applyWindow(profile.university);
-
-  const { likely: likelyHere, biggest } = biggestAward(shown, data.awards);
 
   return (
     <>

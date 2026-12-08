@@ -20,19 +20,26 @@ export function formatAmount(a: AwardRecord): string {
     tuition_based: " + tuition",
     other: "",
   };
-  return v + (amt.basis ? basis[amt.basis] : "");
+  return v + (amt.basis ? (basis[amt.basis] ?? "") : "");
 }
 
 export type DeadlineState = "open" | "closed" | "unknown";
 
 export function deadlineState(a: AwardRecord): { state: DeadlineState; label: string; stale: boolean } {
-  const stale = a.warnings.some((w) => /20(1\d|2[0-4])\b|stale|outdated|old /i.test(w));
-  if (!a.application_deadline) return { state: "unknown", label: "Deadline not published", stale };
-  const d = new Date(a.application_deadline + "T00:00:00");
-  const label = d.toLocaleDateString("en-SG", { day: "numeric", month: "short", year: "numeric" });
+  const stale = (a.warnings ?? []).some((w) => /20(1\d|2[0-4])\b|stale|outdated|old /i.test(w));
+  const label = a.application_deadline ? formatDate(a.application_deadline) : null;
+  if (!a.application_deadline || !label) return { state: "unknown", label: "Deadline not published", stale };
   return a.application_deadline >= TODAY
     ? { state: "open", label: `Closes ${label}`, stale }
     : { state: "closed", label: `Closed ${label}`, stale };
+}
+
+/** "19 Mar 2027" for a YYYY-MM-DD date (or an ISO timestamp), or null if it isn't a real date. */
+export function formatDate(iso: string | null | undefined): string | null {
+  if (!iso) return null;
+  const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(iso) ? `${iso}T00:00:00` : iso);
+  if (Number.isNaN(d.getTime())) return null;
+  return d.toLocaleDateString("en-SG", { day: "numeric", month: "short", year: "numeric" });
 }
 
 export const STATUS_TEXT: Record<MatchStatus, string> = {

@@ -1,0 +1,119 @@
+# Scholaria CI: unit tests, TS/Python parity, lint, and Playwright end-to-end tests in two modes.
+# No API keys are needed or used: Claude and Jev are replaced by offline stand-ins
+# (AI_PROVIDER=fake, GUARDRAIL=fake, see backend/scholaria/ai/fakes.py) or mocked in unit tests.
+name: CI
+
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+    branches: [main, "feature/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+  PYTHON_VERSION: "3.12"
+  NODE_VERSION: "22"
+  # Make sure nothing real is ever called from CI.
+  ANTHROPIC_API_KEY: ""
+  TYPESAFE_API_KEY: ""
+
+jobs:
+  backend:
+    name: Backend tests (pytest + parity)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install
+        run: |
+          pip install -r backend/requirements.txt
+          npm ci --prefix frontend
+      - name: pytest (test_parity runs the TS matcher too)
+        run: python -m pytest backend/tests -q
+
+  frontend:
+    name: Frontend tests (lint, vitest, typecheck)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - name: npm test (includes tsc --noEmit)
+        run: npm test
+
+  e2e:
+    name: Playwright (${{ matrix.mode }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    needs: [frontend]
+    strategy:
+      fail-fast: false
+      matrix:
+        # fallback: the backend is down, every route must fall back to the built-in rules.
+        # backend: FastAPI with the offline AI stand-ins, so the Advisor and Coach paths run.
+        mode: [fallback, backend]
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      E2E_MODE: ${{ matrix.mode }}
+      PYTHON: python
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@v5
+        if: matrix.mode == 'backend'
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install
+        run: |
+          npm ci
+          if [ "$E2E_MODE" = backend ]; then pip install -r ../backend/requirements.txt; fi
+      - name: Install Playwright's Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Build
+        run: npm run build
+      - name: Run Playwright
+        run: npx playwright test
+      - name: Upload the Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ matrix.mode }}
+          path: |
+            frontend/playwright-report/
+            frontend/test-results/
+          retention-days: 14

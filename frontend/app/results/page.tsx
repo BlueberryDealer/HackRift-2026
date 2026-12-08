@@ -95,6 +95,8 @@ export default function ResultsPage() {
   const bestYearly = Math.max(0, ...likelyAll.map((r) => yearlyAmount(data.awards[r.award_id]) ?? 0));
   const when = applyWindow(profile.university);
 
+  const { likely: likelyHere, biggest } = biggestAward(shown, data.awards);
+
   return (
     <>
     <PrintPlan data={data} profile={profile} />

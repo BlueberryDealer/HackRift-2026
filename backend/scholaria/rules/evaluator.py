@@ -25,6 +25,7 @@ from .. import config
 from ..models import MatchResult, MatchStatus, StudentProfile
 from .fields import FIELDS, OPTIONAL_FIELDS, Tri, match_citizenship, nationality_skipped, spec
 from .moe import need_based, need_bonus, student_tier
+from .ranking import merge_rules, rank_factors, yearly_amount
 
 CONFIDENCE_GATE = 0.6
 Award = dict[str, Any]
@@ -306,6 +307,7 @@ def evaluate(
     table: Optional[dict] = None,
     moe: Optional[dict] = None,
     tier: Optional[dict] = None,
+    rules: Optional[dict] = None,
 ) -> Evaluation:
     t = Trace()
     checks: list[Tri] = []
@@ -403,44 +405,34 @@ def evaluate(
 
     status: MatchStatus = "does_not_meet" if False in checks else "needs_info" if None in checks else "likely_meets"
     hidden_by = list(dict.fromkeys(t.skipped)) if status == "needs_info" else []
+    pts, factors = rank_factors(
+        a, p, status, t.reasons, t.missing, need_bonus(tier, moe) if is_need else 0.0, tier, rules or merge_rules(None)
+    )
     return Evaluation(
         MatchResult(
             award_id=a["id"],
             status=status,
-            score=score(a, status, need_bonus(tier, moe) if is_need else 0.0),
+            score=pts if status != "does_not_meet" else 0.0,
             reasons=t.reasons,
             missing=t.missing,
+            rank_factors=factors if status != "does_not_meet" else [],
         ),
         hidden_by,
     )
 
 
-# ---------- ranking (transparent formula, no LLM) ----------
-def score(a: Award, status: MatchStatus, need: float = 0.0) -> float:
-    """Fit first, then yearly value, bond, whether the window is still open, and (need-based awards
-    with no stated cap) a need bonus from the student's MOE tier: lower tier = higher need."""
-    s = 100.0 if status == "likely_meets" else 50.0 if status == "needs_info" else 0.0
-    amt = a.get("amount")
-    if amt and amt.get("value") is not None:
-        v, basis = amt["value"], amt.get("basis")
-        yearly = v * 12 if basis == "per_month" else v * 2 if basis == "per_semester" else v
-        s += min(25, yearly / 1000)
-    elif amt and amt.get("basis") == "tuition_based":
-        s += 20
-    if a.get("bond_years"):
-        s -= 5 * a["bond_years"]
-    if a.get("application_deadline"):
-        s += 5 if a["application_deadline"] >= config.TODAY else -15
-    s += need
-    return _round(s, 1)
-
-
+# ---------- ranking (rules in data/ranking_rules.json, see ranking.py; no LLM) ----------
 TIER = {"likely_meets": 0, "needs_info": 1, "does_not_meet": 2}
 
 
-def rank(results: list[MatchResult]) -> list[MatchResult]:
-    """Every likely_meets before every needs_info (whatever the bond or amount), then by score."""
-    return sorted(results, key=lambda r: (TIER[r.status], -r.score))
+def rank(results: list[MatchResult], awards: dict[str, Award]) -> list[MatchResult]:
+    """Every likely_meets before every needs_info, then points, then yearly amount, then name."""
+
+    def key(r: MatchResult):
+        a = awards[r.award_id]
+        return (TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
+
+    return sorted(results, key=key)
 
 
 def match(
@@ -448,13 +440,15 @@ def match(
     awards: list[Award] | tuple[Award, ...],
     programme_clusters: Optional[dict] = None,
     moe_tiers: Optional[dict] = None,
+    ranking_rules: Optional[dict] = None,
 ) -> dict[str, Any]:
     """Deterministic match. Returns the MatchResponse fields (minus `ai`).
     `programme_clusters` = data/programme_clusters.json; without it clusters can't be derived from the programme.
     `moe_tiers` = data/moe_bursary_tiers.json; without it need-based awards aren't checked against income."""
     pci = compute_pci(profile)
     tier = student_tier(profile, pci, moe_tiers)
-    evals = [evaluate(a, profile, pci, programme_clusters, moe_tiers, tier) for a in awards]
+    rules = merge_rules(ranking_rules)
+    evals = [evaluate(a, profile, pci, programme_clusters, moe_tiers, tier, rules) for a in awards]
     hidden = [e for e in evals if e.hidden_by]
     shown = [e.result for e in evals if not e.hidden_by]
 
@@ -465,8 +459,8 @@ def match(
     for e in hidden:
         for f in e.hidden_by:
             hidden_by_field[f] = hidden_by_field.get(f, 0) + 1
-    results = rank([r for r in shown if r.status != "does_not_meet"])
     by_id = {a["id"]: a for a in awards}
+    results = rank([r for r in shown if r.status != "does_not_meet"], by_id)
     return {
         "pci_monthly_sgd": pci,
         "moe_tier": tier,

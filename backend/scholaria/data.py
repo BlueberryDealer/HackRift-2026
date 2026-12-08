@@ -61,3 +61,10 @@ def moe_tiers() -> dict[str, Any] | None:
     """data/moe_bursary_tiers.json: MOE AY2026 government bursary tiers (shared with the frontend)."""
     f = config.DATA_DIR / "moe_bursary_tiers.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+@lru_cache(maxsize=1)
+def ranking_rules() -> dict[str, Any] | None:
+    """data/ranking_rules.json: the points used to rank awards (shared with the frontend)."""
+    f = config.DATA_DIR / "ranking_rules.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None

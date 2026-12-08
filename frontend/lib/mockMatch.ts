@@ -18,9 +18,11 @@ import {
   type MoeTiers,
   type Nationality,
   type ProgrammeClusters,
+  type RankingRules,
   type RuleNode,
   type StudentProfile,
 } from "./types";
+import { mergeRules, rankFactors, yearlyAmount } from "./ranking";
 
 type Tri = boolean | null;
 
@@ -406,6 +408,7 @@ function evaluate(
   table?: ProgrammeClusters | null,
   moe?: MoeTiers | null,
   tier: MoeTier | null = null,
+  rules: RankingRules = mergeRules(null),
 ): Evaluation {
   const t: Trace = { reasons: [], missing: [], skipped: [] };
   const checks: Tri[] = [];
@@ -539,33 +542,36 @@ function evaluate(
   const status: MatchStatus = checks.includes(false) ? "does_not_meet" : checks.includes(null) ? "needs_info" : "likely_meets";
   // Skipped an optional question this award depends on (and nothing already rules it out): leave it out.
   const hiddenBy = status === "needs_info" ? [...new Set(t.skipped)] : [];
+  const [pts, factors] = rankFactors(a, p, status, t.reasons, t.missing, isNeed ? needBonus(tier, moe) : 0, tier, rules, TODAY);
   return {
-    result: { award_id: a.id, status, score: score(a, status, isNeed ? needBonus(tier, moe) : 0), reasons: t.reasons, missing: t.missing },
+    result: {
+      award_id: a.id,
+      status,
+      score: status !== "does_not_meet" ? pts : 0,
+      reasons: t.reasons,
+      missing: t.missing,
+      rank_factors: status !== "does_not_meet" ? factors : [],
+    },
     hiddenBy,
   };
 }
 
-/** Transparent ranking: fit first, then yearly value, bond, whether the window is still open, and (need-based
- *  awards with no stated cap) a need bonus from the student's MOE tier: lower tier = higher need. */
-function score(a: AwardRecord, status: MatchStatus, need = 0): number {
-  let s = status === "likely_meets" ? 100 : status === "needs_info" ? 50 : 0;
-  const amt = a.amount;
-  if (amt?.value != null) {
-    const yearly =
-      amt.basis === "per_month" ? amt.value * 12 : amt.basis === "per_semester" ? amt.value * 2 : amt.value;
-    s += Math.min(25, yearly / 1000);
-  } else if (amt?.basis === "tuition_based") s += 20;
-  if (a.bond_years) s -= 5 * a.bond_years;
-  if (a.application_deadline) s += a.application_deadline >= TODAY ? 5 : -15;
-  s += need;
-  return Math.round(s * 10) / 10;
-}
-
 const TIER: Record<MatchStatus, number> = { likely_meets: 0, needs_info: 1, does_not_meet: 2 };
+const cmp = (x: string, y: string) => (x < y ? -1 : x > y ? 1 : 0);
 
-/** Every likely_meets before every needs_info (whatever the bond or amount), then by score. */
-export function rank(results: MatchResult[]): MatchResult[] {
-  return [...results].sort((x, y) => TIER[x.status] - TIER[y.status] || y.score - x.score);
+/** Every likely_meets before every needs_info, then points (data/ranking_rules.json), then yearly amount, then name. */
+export function rank(results: MatchResult[], awards: Map<string, AwardRecord>): MatchResult[] {
+  return [...results].sort((x, y) => {
+    const a = awards.get(x.award_id)!;
+    const b = awards.get(y.award_id)!;
+    return (
+      TIER[x.status] - TIER[y.status] ||
+      y.score - x.score ||
+      (yearlyAmount(b) ?? 0) - (yearlyAmount(a) ?? 0) ||
+      cmp(a.name, b.name) ||
+      cmp(x.award_id, y.award_id)
+    );
+  });
 }
 
 /** `programmeClusters` = data/programme_clusters.json; without it the cluster can't be worked out from the programme.
@@ -575,17 +581,19 @@ export function mockMatch(
   awards: AwardRecord[],
   programmeClusters?: ProgrammeClusters | null,
   moeTiers?: MoeTiers | null,
+  rankingRules?: Partial<RankingRules> | null,
 ): MatchResponse {
   const pci = computePci(profile);
   const tier = studentTier(profile, pci, moeTiers);
-  const evals = awards.map((a) => evaluate(a, profile, pci, programmeClusters, moeTiers, tier));
+  const rules = mergeRules(rankingRules);
+  const evals = awards.map((a) => evaluate(a, profile, pci, programmeClusters, moeTiers, tier, rules));
   const hidden = evals.filter((e) => e.hiddenBy.length);
   const shown = evals.filter((e) => !e.hiddenBy.length).map((e) => e.result);
   const count = (s: MatchStatus) => shown.filter((r) => r.status === s).length;
   const hidden_by_field: Partial<Record<OptionalField, number>> = {};
   for (const e of hidden) for (const f of e.hiddenBy) hidden_by_field[f] = (hidden_by_field[f] ?? 0) + 1;
-  const results = rank(shown.filter((r) => r.status !== "does_not_meet"));
   const byId = new Map(awards.map((a) => [a.id, a]));
+  const results = rank(shown.filter((r) => r.status !== "does_not_meet"), byId);
   return {
     pci_monthly_sgd: pci,
     moe_tier: tier,

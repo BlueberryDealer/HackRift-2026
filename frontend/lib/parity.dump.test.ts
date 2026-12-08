@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { it } from "vitest";
 import { mockMatch } from "./mockMatch";
-import type { AwardRecord, MoeTiers, ProgrammeClusters, StudentProfile } from "./types";
+import type { AwardRecord, MoeTiers, ProgrammeClusters, RankingRules, StudentProfile } from "./types";
 
 const ROOT = path.resolve(__dirname, "..", "..");
 const FILES = ["cross_uni_awards.json", "nus_awards.json", "ntu_awards.json", "smu_awards.json", "sutd_awards.json", "sit_awards.json", "suss_awards.json"];
@@ -21,10 +21,11 @@ it.runIf(process.env.PARITY === "1")("dump parity fixture", () => {
   const awards = [...byId.values()];
   const table = JSON.parse(readFileSync(path.join(ROOT, "data", "programme_clusters.json"), "utf-8")) as ProgrammeClusters;
   const moe = JSON.parse(readFileSync(path.join(ROOT, "data", "moe_bursary_tiers.json"), "utf-8")) as MoeTiers;
+  const rules = JSON.parse(readFileSync(path.join(ROOT, "data", "ranking_rules.json"), "utf-8")) as Partial<RankingRules>;
   const fx = path.join(ROOT, "backend", "tests", "fixtures");
   const profiles = JSON.parse(readFileSync(path.join(fx, "parity_profiles.json"), "utf-8")) as StudentProfile[];
   const out = profiles.map((p) => {
-    const r = mockMatch(p, awards, table, moe);
+    const r = mockMatch(p, awards, table, moe, rules);
     // Compact: id, status, score, and a hash of the reason/missing text (the full text is ~1.7 MB).
     const results = r.results.map((x) => [x.award_id, x.status, x.score, digest(x.reasons, x.missing)]);
     return { pci_monthly_sgd: r.pci_monthly_sgd, moe_tier: r.moe_tier, counts: r.counts, results };

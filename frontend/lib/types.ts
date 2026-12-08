@@ -118,12 +118,31 @@ export interface StudentProfile {
 // ---------- the contract the FastAPI POST /match should return ----------
 export type MatchStatus = "likely_meets" | "needs_info" | "does_not_meet";
 
+/** One line of the ranking explanation (lib/ranking.ts, backend/scholaria/rules/ranking.py). */
+export interface RankFactor {
+  label: string;
+  points: number;
+}
+
+/** data/ranking_rules.json: the points used to rank awards. */
+export interface RankingRules {
+  status_base: { likely_meets: number; needs_info: number };
+  amount: { points_per_1000_a_year: number; max_points: number; covers_tuition: number };
+  targeting: { programme: number; course_cluster: number; year_of_study: number; own_university: number; income_test_passed: number };
+  bond_per_year: number;
+  deadline: { open: number; closed: number };
+  merit_competitive: number;
+  to_confirm: { per_item: number; max_penalty: number };
+  not_reviewed: number;
+}
+
 export interface MatchResult {
   award_id: string;
   status: MatchStatus;
   score: number;
   reasons: string[]; // why it meets / doesn't meet
   missing: string[]; // what we'd need to know to decide
+  rank_factors?: RankFactor[]; // what moved it up or down in the ranking (rules, not AI)
   ai?: AIReview | null; // set by the backend's Claude step for shortlisted awards
 }
 

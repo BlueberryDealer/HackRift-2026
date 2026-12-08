@@ -76,12 +76,19 @@ class AIReview(BaseModel):
     demoted: bool = False  # True = was likely_meets, moved to needs_info because of a quoted missed rule
 
 
+class RankFactor(BaseModel):
+    """One line of the ranking explanation: what moved this award up or down, and by how many points."""
+    label: str
+    points: float
+
+
 class MatchResult(BaseModel):
     award_id: str
     status: MatchStatus
     score: float
     reasons: list[str]
     missing: list[str]
+    rank_factors: list[RankFactor] = []
     ai: Optional[AIReview] = None
 
 

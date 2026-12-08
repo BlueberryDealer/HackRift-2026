@@ -27,6 +27,9 @@ AI_ENABLED = _bool("AI_ENABLED", True)
 # RERANK_SHORTLIST (old name, a total) still works if set: it is split between the two tabs.
 _legacy = os.getenv("RERANK_SHORTLIST")
 RERANK_PER_TAB = int(os.getenv("RERANK_PER_TAB") or (int(_legacy) // 2 if _legacy else 5))
+# The order comes from the ranking rules (data/ranking_rules.json). Claude only explains its picks;
+# set AI_REORDER=1 to let it reorder within each status again (the old behaviour), e.g. to compare.
+AI_REORDER = _bool("AI_REORDER", False)
 RERANK_EFFORT = os.getenv("RERANK_EFFORT", "low")  # low keeps the one rerank call fast
 RERANK_TIMEOUT_S = float(os.getenv("RERANK_TIMEOUT_S", "60"))
 RERANK_CACHE_SIZE = int(os.getenv("RERANK_CACHE_SIZE", "256"))

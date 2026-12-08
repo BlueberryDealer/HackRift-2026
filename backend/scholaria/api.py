@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from . import config
 from .ai.guardrail import get_guardrail
 from .ai.reranker import rerank
-from .data import awards_by_id, get_awards, moe_tiers, programme_clusters, stats
+from .data import awards_by_id, get_awards, moe_tiers, programme_clusters, ranking_rules, stats
 from .models import MatchResponse, StudentProfile
 from .rules.evaluator import match
 
@@ -35,7 +35,7 @@ def health() -> dict:
 def api_match(profile: StudentProfile, ai: bool = Query(True, description="run the Claude rerank step")) -> MatchResponse:
     """Rules decide eligibility; then (if ai) Claude reranks the shortlist and explains each pick.
     Nothing is stored or logged about the student."""
-    res = match(profile, get_awards(), programme_clusters(), moe_tiers())
+    res = match(profile, get_awards(), programme_clusters(), moe_tiers(), ranking_rules())
     info = None
     if ai:
         results, info = rerank(profile, res["pci_monthly_sgd"], res["results"], awards_by_id())

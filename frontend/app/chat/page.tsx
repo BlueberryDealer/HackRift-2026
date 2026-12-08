@@ -320,7 +320,13 @@ export default function ChatPage() {
         </form>
       </section>
 
-      <p className="mt-4 text-xs leading-relaxed text-muted">
+      <p className="mt-4 text-sm">
+        Prefer to look through everything yourself?{" "}
+        <Link href="/awards" className="font-medium underline underline-offset-4">
+          Browse all awards →
+        </Link>
+      </p>
+      <p className="mt-2 text-xs leading-relaxed text-muted">
         Scholaria provides guidance based on published scheme criteria and
         available records. Recommendations are not guarantees of approval.
         Always verify eligibility and document requirements with the official

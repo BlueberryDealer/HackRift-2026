@@ -165,6 +165,7 @@ Before you start: run the frontend (and the backend with an API key if you want 
 | 1:00-1:30 | Top 5 | #1 card: "Ranked up for: Only for your programme…" → **Why this?** | "Every rank is explained: these points come from a rules file anyone can read, not from an AI." |
 | 1:30-1:50 | Honesty | **Scholarships** tab → Sang Nila Utama: "Needs more info" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match. Unknown is never eligible." |
 | 1:50-2:10 | Evidence | **Details & how to apply** on any card → criteria with quotes and confidence | "Every rule comes with the quote from the official page and a confidence score." |
+| (optional, +10 s) | Browse | **Browse awards** in the top bar → search "engineering" → tick **Deadline still open** | "No details at all? Search all 515 awards and filter by uni, type, open deadline or bond." |
 | 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 92 tests; the frontend and backend agree on 515 awards × 80 students." |
 | 2:35-3:00 | Impact + next | Slide | User-try numbers, next steps (polytechnics, reminders, aid offices editing their own data), team. |
 

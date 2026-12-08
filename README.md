@@ -31,6 +31,8 @@ From our student survey (5 students so far, Dec 2026):
 4. **Rule-based ranking** gives your **top 5** in each tab (bursaries & grants, scholarships). Every card says why it ranks where it does ("Only for your programme +12", "2-year bond −10").
 5. **Award pages** show each rule with the quote from the official page it came from, plus a document checklist and timing advice.
 6. **AI explanations (optional).** With an API key, one Claude call writes a plain-language reason for each top pick and judges soft criteria. It never decides eligibility or order.
+7. **Browse all awards** at `/awards`: search all 515 by name, provider or course, and filter by university, type, published amount, open deadline or no bond. No personal details needed.
+8. **Ask Scholaria** at `/chat`: a rule-based chat (no AI) that asks for your university and programme and shows matching awards, or answers "tell me about…" questions about one award.
 
 Every result links to the official source. The award provider makes the final decision.
 
@@ -84,6 +86,17 @@ $env:BACKEND_URL="http://localhost:8000"; npm run dev  # Windows PowerShell
 If the backend is down, the frontend falls back to its built-in matcher. See [backend/README.md](backend/README.md).
 </details>
 
+<details><summary>Deploy the frontend (Vercel)</summary>
+
+The frontend runs on its own: the rules, the chat and the award data are built in, so no backend or API key is needed (you just don't get the AI explanations).
+
+1. Import the GitHub repo at vercel.com.
+2. Set **Root Directory** to `frontend`; the framework preset is Next.js.
+3. Deploy. No environment variables are needed. `next.config.ts` bundles `../data/*.json` with the app.
+
+Every push to `main` redeploys. To add the AI explanations, host the backend somewhere and set `BACKEND_URL` in Vercel.
+</details>
+
 ### Environment variables (`.env.example`)
 
 | Variable | Required | Purpose |
@@ -122,7 +135,8 @@ python scripts/compare_ranking.py --why 3       # top 5 for four synthetic stude
 frontend/
   public/home.html          landing page (served at /)
   app/check, app/results    the form and results pages
-  app/awards/[id]           award detail page with evidence
+  app/awards                browse and search every award; [id] is the award page with evidence
+  app/chat                  Ask Scholaria, the rule-based chat (lib/chat.ts mirrors the backend's)
   app/api/                  /api/match (forwards to the backend, else the built-in matcher), awards, stats
   lib/mockMatch.ts          built-in rules engine (mirrors the backend)
   lib/ranking.ts            rule-based ranking

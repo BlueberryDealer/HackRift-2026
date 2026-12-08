@@ -28,14 +28,20 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               </span>
               Scholaria
             </a>
-            <nav className="flex items-center gap-5 text-sm">
+            <nav className="flex items-center gap-3 text-sm sm:gap-5">
               <a href="/#how" className="text-muted hover:text-ink hidden sm:inline">How it works</a>
               <a href="/#faq" className="text-muted hover:text-ink hidden sm:inline">Questions</a>
-              <Link href="/chat" className="text-muted hover:text-ink">
-                Ask Scholaria
+              <Link href="/awards" className="text-muted hover:text-ink whitespace-nowrap">
+                <span className="sm:hidden">Awards</span>
+                <span className="hidden sm:inline">Browse awards</span>
               </Link>
-              <Link href="/check" className="rounded-full bg-brand text-brand-ink px-4 py-2 font-medium transition hover:-translate-y-px">
-                Check my eligibility
+              <Link href="/chat" className="text-muted hover:text-ink whitespace-nowrap">
+                <span className="sm:hidden">Chat</span>
+                <span className="hidden sm:inline">Ask Scholaria</span>
+              </Link>
+              <Link href="/check" className="rounded-full bg-brand text-brand-ink px-3 py-2 font-medium whitespace-nowrap transition hover:-translate-y-px sm:px-4">
+                <span className="sm:hidden">Check</span>
+                <span className="hidden sm:inline">Check my eligibility</span>
               </Link>
             </nav>
           </div>

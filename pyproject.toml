@@ -1,0 +1,18 @@
+# Deploy settings for the Scholaria API (FastAPI) on Vercel. Local runs still use
+# backend/requirements.txt and `uvicorn scholaria.api:app --app-dir backend` (see backend/README.md).
+# Keep these dependencies in step with backend/requirements.txt (minus the dev-only uvicorn and pytest).
+[project]
+name = "scholaria-api"
+version = "0.2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "anthropic>=2.17",
+    "httpx>=0.27",
+]
+
+[tool.vercel]
+# Vercel loads `app` from backend/scholaria/api.py. Award data is read from data/ at the repo root.
+entrypoint = "backend.scholaria.api:app"

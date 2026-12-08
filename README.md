@@ -92,15 +92,11 @@ $env:BACKEND_URL="http://localhost:8000"; npm run dev  # Windows PowerShell
 If the backend is down, the frontend falls back to its built-in matcher. See [backend/README.md](backend/README.md).
 </details>
 
-<details><summary>Deploy the frontend (Vercel)</summary>
+<details><summary>Deploy (Vercel)</summary>
 
-The frontend runs on its own: the rules, the chat and the award data are built in, so no backend or API key is needed (you just don't get the AI explanations).
+Two Vercel projects from this repo: the FastAPI backend (Root Directory = repo root, `ANTHROPIC_API_KEY` and `TYPESAFE_API_KEY`) and the site (Root Directory = `frontend`, `BACKEND_URL` = the backend's URL). Full steps and settings: [docs/deploy.md](docs/deploy.md).
 
-1. Import the GitHub repo at vercel.com.
-2. Set **Root Directory** to `frontend`; the framework preset is Next.js.
-3. Deploy. No environment variables are needed. `next.config.ts` bundles `../data/*.json` with the app.
-
-Every push to `main` redeploys. To add the AI explanations, host the backend somewhere and set `BACKEND_URL` in Vercel.
+The site also runs on its own with no environment variables: the rules, the chat and the award data are built in, so you just don't get the AI explanations.
 </details>
 
 ### Environment variables (`.env.example`)
@@ -174,7 +170,7 @@ docs/                       spec, execution plan, submission docs
 ## Limits and next steps
 
 - **Limits:** merit, interviews and essays are judged by the provider, so those awards stay "needs more info". Many records have no published amount or deadline. The data is a snapshot (collected 8 Oct to 7 Dec 2026).
-- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a fuller stacking advisor (which combination of awards pays most).
+- **Next:** polytechnics and ITE; deadline reminder emails; Supabase (Postgres + auth) for saved profiles and an admin page where aid offices edit their own records; a way for financial aid offices to correct their own records through the patch files; a fuller stacking advisor (which combination of awards pays most).
 - **Running cost:** the rules run on our own server; the AI step is one cached Claude call per search and is optional.
 
 ## Data conventions (read before touching `data/`)

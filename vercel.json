@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["sin1"],
+  "functions": {
+    "backend/scholaria/api.py": {
+      "maxDuration": 150,
+      "excludeFiles": "{frontend/**,docs/**,scripts/**,tests/**,backend/tests/**,data/raw/**,.github/**,**/__pycache__/**}"
+    }
+  }
+}

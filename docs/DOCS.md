@@ -148,7 +148,8 @@ flowchart LR
 
 ## 9. Next steps
 
-- Accounts with deadline reminders.
+- Accounts with deadline reminders, on Supabase (Postgres + auth). Today the site stores nothing and reads awards from the repo.
+- An admin page on Supabase where financial aid offices correct their own records.
 - More institutions (polytechnics, ITE, private unis) and external scholarships.
 - Collect application outcomes, then train a GNN or recommender on them.
 - Scheduled re-scraping to keep data fresh.

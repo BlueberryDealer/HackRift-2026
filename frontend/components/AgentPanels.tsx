@@ -1,7 +1,7 @@
 // Explanation panels. Built from the award record and the rules engine's result (rank factors,
 // criteria met); when the backend's Claude step ran, its reason and soft-criteria judgements are added.
 import type { AwardRecord, MatchResult } from "@/lib/types";
-import { deadlineState } from "@/lib/format";
+import { deadlineState, documentsFor } from "@/lib/format";
 
 function RulesTag() {
   return (
@@ -117,14 +117,7 @@ export function AdvisorPanel({ award, result }: { award: AwardRecord; result?: M
 }
 
 export function CoachPanel({ award }: { award: AwardRecord }) {
-  const docs = award.required_documents?.length
-    ? award.required_documents
-    : [
-        "NRIC or passport (you'll show it to the uni, not to Scholaria)",
-        "Household income documents for every member (e.g. payslips, CPF statements)",
-        "Latest academic results",
-        ...(award.type === "scholarship" ? ["CCA, leadership and volunteering records", "Personal statement or essay"] : []),
-      ];
+  const { docs, general } = documentsFor(award);
   const d = deadlineState(award);
   const angles =
     award.type === "scholarship"
@@ -152,7 +145,7 @@ export function CoachPanel({ award }: { award: AwardRecord }) {
             </li>
           ))}
         </ul>
-        {!award.required_documents?.length && (
+        {general && (
           <p className="text-xs text-muted mt-1">General checklist: this award&apos;s page doesn&apos;t list documents.</p>
         )}
       </div>

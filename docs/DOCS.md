@@ -140,7 +140,8 @@ flowchart LR
     | No account, no exact income | No account and nothing stored; income is needed for need-based awards but never saved or put in a URL |
     | Other awards I could apply for too | Top 5 per tab plus the full list of other matches |
 - **User tries:** 3-5 students use the app. _Add: awards found that they didn't know about, time taken vs. searching manually, feedback._
-- **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 51 backend + 41 frontend, plus a parity test (TypeScript and Python agree on 515 awards × 80 profiles).
+- **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 51 backend + 45 frontend, plus a parity test (TypeScript and Python agree on 515 awards × 80 profiles).
+- **Accuracy spot check (8 Dec 2026):** 20 random awards checked by hand against their official pages ([spot_check.md](spot_check.md)). 105 of 116 checkable fields match (91%). 1 was wrong (the page had changed since collection), 7 were left blank where the page states a value (shown to students as "needs more info"), and 3 SIT citizenships were inferred.
 
 ## 9. Next steps
 
@@ -166,7 +167,7 @@ Before you start: run the frontend (and the backend with an API key if you want 
 | 1:30-1:50 | Honesty | **Scholarships** tab → Sang Nila Utama: "Needs more info" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match. Unknown is never eligible." |
 | 1:50-2:10 | Evidence | **Details & how to apply** on any card → criteria with quotes and confidence | "Every rule comes with the quote from the official page and a confidence score." |
 | (optional, +10 s) | Browse | **Browse awards** in the top bar → search "engineering" → tick **Deadline still open** | "No details at all? Search all 515 awards and filter by uni, type, open deadline or bond." |
-| 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 92 tests; the frontend and backend agree on 515 awards × 80 students." |
+| 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 96 tests; the frontend and backend agree on 515 awards × 80 students; and a hand check of 20 random awards found 91% of fields match the official page." |
 | 2:35-3:00 | Impact + next | Slide | User-try numbers, next steps (polytechnics, reminders, aid offices editing their own data), team. |
 
 _Assign a narrator and a screen recorder; record a backup by the Wed 9 PM freeze and link it in the README._

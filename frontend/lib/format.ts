@@ -1,5 +1,6 @@
-import type { AwardRecord, MatchStatus } from "./types";
+import type { AwardRecord, MatchResult, MatchStatus } from "./types";
 import { TODAY } from "./mockMatch";
+import { yearlyAmount } from "./ranking";
 
 export function formatAmount(a: AwardRecord): string {
   const amt = a.amount;
@@ -61,3 +62,39 @@ export const FIELD_NAMES: Record<string, string> = {
   stacking: "Combining with other awards",
   required_documents: "Documents",
 };
+
+/** The award's own document list, or a general one when its page doesn't list any. */
+export function documentsFor(award: AwardRecord): { docs: string[]; general: boolean } {
+  if (award.required_documents?.length) return { docs: award.required_documents, general: false };
+  return {
+    general: true,
+    docs: [
+      "NRIC or passport (you'll show it to the uni, not to Scholaria)",
+      "Household income documents for every member (e.g. payslips, CPF statements)",
+      "Latest academic results",
+      ...(award.type === "scholarship" ? ["CCA, leadership and volunteering records", "Personal statement or essay"] : []),
+    ],
+  };
+}
+
+/**
+ * The likely-meets awards in a list, and the one that publishes the biggest amount (by yearly value).
+ * Amounts are never added up: few records say whether awards can be combined.
+ */
+export function biggestAward(
+  rows: MatchResult[],
+  awards: Record<string, AwardRecord>,
+): { likely: number; biggest: AwardRecord | null } {
+  const likely = rows.filter((r) => r.status === "likely_meets");
+  let biggest: AwardRecord | null = null;
+  let best = -1;
+  for (const r of likely) {
+    const a = awards[r.award_id];
+    const v = a ? yearlyAmount(a) : null;
+    if (v != null && v > best) {
+      best = v;
+      biggest = a;
+    }
+  }
+  return { likely: likely.length, biggest };
+}

@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AwardCard } from "@/components/AwardCard";
+import { PrintPlan } from "@/components/PrintPlan";
+import { biggestAward, formatAmount } from "@/lib/format";
 import { api, profileStore } from "@/lib/api";
 import { RESULT_TABS, tabOf, type AwardRecord, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
 
@@ -75,8 +77,12 @@ export default function ResultsPage() {
     .map(([f, n]) => `${SKIPPED_LABELS[f] ?? f} (${n})`)
     .join(", ");
 
+  const { likely: likelyHere, biggest } = biggestAward(shown, data.awards);
+
   return (
-    <Shell>
+    <>
+    <PrintPlan data={data} profile={profile} />
+    <Shell print>
       <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
         <div className="text-sm space-y-0.5">
           <p className="font-medium">
@@ -89,9 +95,18 @@ export default function ResultsPage() {
             {data.pci_monthly_sgd != null ? `S$${data.pci_monthly_sgd.toLocaleString("en-SG", { maximumFractionDigits: 0 })}/month` : "unknown"}
           </p>
         </div>
-        <Link href="/check" className="text-sm font-medium text-brand hover:underline shrink-0">
-          ← Edit answers
-        </Link>
+        <div className="flex shrink-0 items-center gap-4 text-sm">
+          <button
+            type="button"
+            onClick={() => window.print()}
+            className="rounded-full border border-line px-3 py-1.5 font-medium hover:bg-surface-2"
+          >
+            Save my plan (PDF)
+          </button>
+          <Link href="/check" className="font-medium text-brand hover:underline">
+            ← Edit answers
+          </Link>
+        </div>
       </div>
 
       <MoeTierLine tier={data.moe_tier ?? null} />
@@ -138,6 +153,18 @@ export default function ResultsPage() {
         <h2 className="font-serif text-2xl font-semibold">
           Your top {top.length} {tabLabel}
         </h2>
+        {likelyHere > 0 && (
+          <p className="text-sm">
+            You likely qualify for <strong>{likelyHere}</strong> {tabLabel}.
+            {biggest && (
+              <>
+                {" "}Of those that publish an amount, the biggest pays <strong>{formatAmount(biggest)}</strong> (
+                {biggest.name}).
+              </>
+            )}{" "}
+            <span className="text-muted">Some awards can&apos;t be combined, so check each one&apos;s terms.</span>
+          </p>
+        )}
         {top.length === 0 && <p className="text-muted">No {tabLabel} matched. Try filling in more details.</p>}
         {top.map((r, i) => (
           <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} hideUnknownDeadline={noDeadline} />
@@ -153,6 +180,7 @@ export default function ResultsPage() {
         never the other way. The provider makes the final decision.
       </p>
     </Shell>
+    </>
   );
 }
 
@@ -244,8 +272,9 @@ function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; 
   );
 }
 
-function Shell({ children }: { children: React.ReactNode }) {
-  return <div className="mx-auto max-w-3xl px-4 py-8 space-y-6">{children}</div>;
+function Shell({ children, print = false }: { children: React.ReactNode; print?: boolean }) {
+  // `print`: this page has a print-only plan (PrintPlan), so the screen version is hidden when printing.
+  return <div className={`mx-auto max-w-3xl px-4 py-8 space-y-6 ${print ? "print:hidden" : ""}`}>{children}</div>;
 }
 
 const PAGE = 10;

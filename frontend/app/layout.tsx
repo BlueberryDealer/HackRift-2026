@@ -17,7 +17,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${text.variable} ${mono.variable} font-sans antialiased min-h-screen flex flex-col`}>
-        <header className="border-b border-line bg-bg sticky top-0 z-10">
+        <header className="border-b border-line bg-bg sticky top-0 z-10 print:hidden">
           <div className="mx-auto max-w-5xl px-4 h-16 flex items-center justify-between">
             {/* a plain <a>: "/" is the static landing page, outside the Next router */}
             <a href="/" className="flex items-center gap-2.5 font-serif text-xl tracking-[-0.03em] text-ink">
@@ -47,13 +47,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </div>
         </header>
         <main className="flex-1">{children}</main>
-        <footer className="bg-[#232323] text-[#a4a4a4] text-xs">
+        <footer className="bg-[#232323] text-[#a4a4a4] text-xs print:hidden">
           <div className="mx-auto max-w-5xl px-4 py-8 space-y-1">
             <p>
               Scholaria shows whether you <em>likely</em> meet an award&apos;s published criteria. The award provider makes
               the final decision. Always check the official page.
             </p>
-            <p>Data collected 7 Dec 2026 from official university and agency pages; all records are still under review.</p>
+            <p>Data collected 8 Oct to 7 Dec 2026 from official university and agency pages; some records are still being checked by our team.</p>
+            <p>Scholaria is a student project, not affiliated with any university or MOE.</p>
           </div>
         </footer>
       </body>

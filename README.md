@@ -1,158 +1,162 @@
 # Scholaria
 
-> Find the financial aid you actually qualify for, across every Singapore autonomous university, in one page and under two minutes.
+> Find the financial aid you actually qualify for, across Singapore's autonomous universities, in one page and under two minutes.
 
-**Demo video:** TODO (link) · **Live demo:** TODO (link, if hosted) · **Docs:** [docs/DOCS.md](docs/DOCS.md) · **Spec:** [docs/spec.md](docs/spec.md) · **Plan:** [docs/execution-plan.md](docs/execution-plan.md)
+**Demo video:** _add link_ · **Live demo:** _add link if hosted_ · **Docs:** [docs/DOCS.md](docs/DOCS.md) · **Spec:** [docs/spec.md](docs/spec.md)
 
-**Feature freeze: Wed 9 Dec 2026, 9 PM. Submission: Thu 10 Dec 2026.**
+Built for HackRift 2026, Singapore. Submission: Thu 10 Dec 2026.
 
 ## The problem
 
-Singapore's autonomous universities (NUS, NTU, SMU, SUTD, SIT, SUSS) offer 2,000+ scholarships, bursaries and grants. SIT alone lists about 330-350. Each has its own criteria, deadlines and bonds, spread across separate pages. Existing sites (BrightSparks, ScholarshipGuide, uni portals) are listings you have to search and read yourself, so students who need aid most often miss awards they qualify for.
+Financial aid in Singapore's universities is easy to miss. It is spread across hundreds of separate pages: each university lists its own awards, donors add their own conditions, and national schemes (MOE, MENDAKI, SINDA) sit somewhere else again. To find out what you qualify for, you have to open every page, read the criteria, and work out your per capita income yourself. Listing sites (BrightSparks, ScholarshipGuide, university portals) only collect the pages; you still do all the reading.
 
-TODO: one line of evidence from our student survey (e.g. "X of Y students surveyed didn't know they qualified for ...").
+What we found while collecting the data (`data/`, collected 8 Oct to 7 Dec 2026):
+
+- **515 awards** from six universities plus national schemes. **SIT alone lists 317.**
+- Only **130 of 515** give a dollar amount, and only **16** publish an application deadline.
+- 150 are scholarships, mostly judged on merit, and 296 bursaries state no income limit. The rules are often vague, so a student can't tell at a glance whether an award is worth applying for.
+
+The students who need aid most are the least likely to have time to read 300 pages.
+
+_Survey evidence: add 1-2 numbers from the team's student survey here (only what was measured)._
 
 ## What it does
 
-1. **One page, no sign-up.** Enter uni, course/cluster, year of study, citizenship, household income and household size. Race is optional and only used for community bursaries.
-2. **Per capita income (PCI)** is calculated for you (monthly household income / household size).
-3. **Deterministic eligibility rules** mark every award as *likely meets*, *needs info* or *does not meet*.
-4. **A transparent scoring formula** (fit, amount, deadline, bond) ranks your **top 5**. No LLM is involved in ranking.
-5. **Advisor agent** explains each pick in plain language, cites the source page and flags bonds.
-6. **Application Coach** gives a document checklist, deadlines, and essay angles with feedback.
-7. *(Stretch)* **Stacking advisor + knowledge graph** shows which awards can be combined.
-8. *(Optional)* Email me my results.
+1. **One page, no sign-up.** Enter your university, programme, year, citizenship, study mode, household income and household size. Optional questions (race, gender, first degree, housing) only matter for the few awards that use them.
+2. **Per capita income** is worked out for you, and need-based awards are checked against the **MOE AY2026 bursary tiers**.
+3. **Fixed eligibility rules** sort every award into *likely meets*, *needs more info* or *doesn't meet*. Unknown is never shown as eligible.
+4. **Rule-based ranking** gives your **top 5** in each tab (bursaries & grants, scholarships). Every card says why it ranks where it does ("Only for your programme +12", "2-year bond −10").
+5. **Award pages** show each rule with the quote from the official page it came from, plus a document checklist and timing advice.
+6. **AI explanations (optional).** With an API key, one Claude call writes a plain-language reason for each top pick and judges soft criteria. It never decides eligibility or order.
 
-Every result links back to the official source. Unknown is never shown as eligible, and the award provider makes the final decision.
+Every result links to the official source. The award provider makes the final decision.
+
+## What's different
+
+- **Honest by design.** Three outcomes, not two. If a rule isn't clear on the source page, the award is "needs more info", never a match. Merit-based awards are always "needs more info" because the provider decides.
+- **Explains its own ranking.** Ranking is points from [`data/ranking_rules.json`](data/ranking_rules.json), a file anyone can read and change. Each card lists the rules that moved it up or down.
+- **AI explains, rules decide.** Claude only writes explanations. It can move an award *down* to "needs more info", and only when it quotes a rule that code then finds word for word in the award's stored evidence. It can never mark an award eligible.
+- **Evidence for every field.** Each award field keeps a quote from the official page and a confidence score; low-confidence fields count as unknown.
+- **Private.** No account, nothing stored, and your income never goes in a URL. Race, gender and raw income are never sent to the AI.
+
+## How we know it works
+
+- **92 automated tests**: 51 backend (rules, MOE tiers, ranking, the AI step with a mocked model, guardrail) and 41 frontend.
+- **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 515 awards × 80 varied student profiles. It runs on the current data every time.
+- **Merge-safe data patches** in [`data/patches/`](data/patches/): they only fill empty fields, never overwrite a checked value, validate every record, and change nothing when run twice.
+- **Graceful fallback**: without the backend or an API key, the site still works with the same rules, just without AI text.
 
 ## Quickstart
 
-> TODO: the app is not built yet. The commands below are the target setup for judges; update them once `backend/` and `frontend/` exist.
-
-**Prerequisites:** Docker (or Python 3.11+ and Node 20+), an Anthropic API key.
+**Prerequisites:** Node 20+ and Python 3.11+. An Anthropic API key is optional (only for AI explanations).
 
 ```bash
-git clone TODO-repo-url && cd TODO-repo-name
-cp .env.example .env          # add ANTHROPIC_API_KEY (and TYPESAFE_API_KEY for the Jev guardrail)
-docker compose up             # frontend http://localhost:3000, API http://localhost:8000
+git clone https://github.com/BlueberryDealer/HackRift-2026.git
+cd HackRift-2026/frontend
+npm install
+npm run dev                  # http://localhost:3000
 ```
 
-Seed data (`data/awards.db`) will be included, so no scraping is needed to try the app.
+That's enough to try everything except the AI explanations: the frontend has the same rules built in. Click **Check my eligibility**, then **Fill demo student**.
 
-<details open><summary>Without Docker (works today)</summary>
+<details><summary>With the backend and AI explanations</summary>
 
 ```bash
+# from the repo root
 python -m venv .venv
-# Windows: .venv\Scripts\activate   macOS/Linux: source .venv/bin/activate
-
-# backend (from the repo root)
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r backend/requirements.txt
-uvicorn scholaria.api:app --app-dir backend --reload --port 8000
-# frontend (new terminal)
-cd frontend && npm install && BACKEND_URL=http://localhost:8000 npm run dev
+cp .env.example .env          # add ANTHROPIC_API_KEY (optional: TYPESAFE_API_KEY for the Jev guardrail)
+uvicorn scholaria.api:app --app-dir backend --port 8000
 ```
 
-Without `BACKEND_URL` (or if the backend is down) the frontend uses its built-in matcher: same rules, no AI. See [backend/README.md](backend/README.md).
+Then start the frontend pointing at it (new terminal):
+
+```bash
+cd frontend
+BACKEND_URL=http://localhost:8000 npm run dev          # macOS/Linux
+$env:BACKEND_URL="http://localhost:8000"; npm run dev  # Windows PowerShell
+```
+
+If the backend is down, the frontend falls back to its built-in matcher. See [backend/README.md](backend/README.md).
 </details>
 
 ### Environment variables (`.env.example`)
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | Yes | Advisor, Coach, and messy-page extraction in the pipeline |
-| `TYPESAFE_API_KEY` | Recommended | TypeSafe AI's Jev model: guardrail on the student's notes and the AI's explanations (without it they show a disclaimer), and typed field classification in the pipeline |
+| `ANTHROPIC_API_KEY` | No | AI explanations on the top picks. Without it you get the rule-based explanations only |
+| `TYPESAFE_API_KEY` | No | TypeSafe AI's Jev guardrail on the student's notes and the AI's text (without it the AI text carries a disclaimer) |
 | `MODEL` | No | Defaults to `claude-sonnet-5-5` |
-| `BACKEND_URL` | No | Frontend only (`frontend/.env.local` or the shell): where the Next.js `/api/match` route forwards to |
-| `RERANK_PER_TAB`, `RERANK_EFFORT`, `AI_ENABLED`, `GUARDRAIL` | No | Claude rerank settings, see `backend/README.md` |
-| `DB_PATH` | No | Defaults to `data/awards.db` |
-| TODO | | Email results (if built) |
+| `BACKEND_URL` | No | Frontend only: where `/api/match` forwards to |
+| `RERANK_PER_TAB`, `RERANK_EFFORT`, `AI_ENABLED`, `AI_REORDER`, `GUARDRAIL` | No | AI step settings, see `backend/README.md` |
 
 Never commit `.env`. It is git-ignored.
 
-### Rebuilding the data (optional)
+## Tests
 
 ```bash
-TODO: python -m pipeline.extract --uni sit   # fetch + extract + classify into SQLite
-```
-
-The SIT pilot fetcher already exists. Run it only after SIT's terms and robots.txt have been checked:
-
-```bash
-pip install requests beautifulsoup4
-python scripts/pilot_scrape.py --terms-reviewed
+cd frontend && npm test                         # Vitest
+pytest backend/tests                            # from the repo root; includes the parity test (needs frontend/node_modules)
+python scripts/compare_ranking.py --why 3       # top 5 for four synthetic students, with the points behind each pick
 ```
 
 ## Tech stack
 
 | Part | Choice |
 |---|---|
-| Frontend | Next.js (single page) |
+| Frontend | Next.js 15 (App Router), React 19, Tailwind v4; landing page built with the taste-skill kit |
 | Backend | Python, FastAPI, Pydantic |
-| Data | SQLite (`data/awards.db`), no hosted DB |
-| Eligibility | Deterministic rules engine (no LLM); MOE AY2026 bursary tiers for need-based awards |
-| Ranking | Rule-based points from `data/ranking_rules.json` (fit, amount, bond, deadline, merit); each result lists the rules behind its rank. One Claude call explains the top 5 of each tab but doesn't reorder them (`AI_REORDER=1` to compare). Try weights with `python scripts/compare_ranking.py` |
-| Agents | Claude Sonnet 5.5 (`claude-sonnet-5-5`) with Pydantic structured outputs |
-| Extraction | Claude for messy pages; TypeSafe AI Jev for typed field classification with confidence (Claude fallback) |
-| Graph (stretch) | NetworkX, built from SQLite |
+| Data | Award JSON in `data/` (one file per university), loaded into SQLite (`data/awards.db`) for the pipeline |
+| Eligibility | Fixed rules engine, no LLM; MOE AY2026 bursary tiers for need-based awards |
+| Ranking | Points from `data/ranking_rules.json`; the same maths in `frontend/lib/ranking.ts` and `backend/scholaria/rules/ranking.py` |
+| AI | Claude Sonnet 5.5 (`claude-sonnet-5-5`) with structured outputs: one call per search, cached; explains only |
+| Extraction | Claude for messy pages; TypeSafe AI Jev for typed field classification with confidence |
 
 ## Project structure
 
 ```
-docs/spec.md              product and data spec
-docs/execution-plan.md    timeline, roles, demo script
-docs/DOCS.md              submission documentation (decisions, architecture, next steps)
-scripts/pilot_scrape.py   polite SIT pilot fetcher (run only after checking terms)
-data/sit_sample.json      4 hand-made sample records (needs_review), current schema
-tests/cases/              hand-written test cases (expected answers written before running)
-
-To build:
-backend/
-  app/           FastAPI routes
-  schema.py      shared Pydantic models (data contract in docs/spec.md §5)
-  rules/         deterministic eligibility rules + PCI
-  ranking/       weighted scoring formula
-  agents/        Advisor, Coach (+ Stacking)
-pipeline/        fetch + extraction + classification with per-field confidence
-frontend/        Next.js app (draft running on JSON + mock matcher, see frontend/README.md)
-data/awards.db   SQLite seed data
+frontend/
+  public/home.html          landing page (served at /)
+  app/check, app/results    the form and results pages
+  app/awards/[id]           award detail page with evidence
+  app/api/                  /api/match (forwards to the backend, else the built-in matcher), awards, stats
+  lib/mockMatch.ts          built-in rules engine (mirrors the backend)
+  lib/ranking.ts            rule-based ranking
+backend/scholaria/
+  api.py                    FastAPI: POST /api/match, GET /api/awards/{id}, /api/stats
+  rules/                    eligibility evaluator, MOE tiers, ranking
+  ai/                       Claude explanation step and Jev guardrail
+data/
+  *_awards.json             award records, one file per university
+  ranking_rules.json        ranking points
+  moe_bursary_tiers.json    MOE AY2026 tiers
+  patches/                  merge-safe data fixes
+scripts/                    extraction, patching, ranking comparison
+docs/                       spec, execution plan, submission docs
 ```
+
+## Limits and next steps
+
+- **Limits:** merit, interviews and essays are judged by the provider, so those awards stay "needs more info". Many records have no published amount or deadline. The data is a snapshot (collected 8 Oct to 7 Dec 2026).
+- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a stacking advisor (which awards can be combined).
+- **Running cost:** the rules run on our own server; the AI step is one cached Claude call per search and is optional.
 
 ## Data conventions (read before touching `data/`)
 
-- `null` = **unknown**, never "no restriction".
-- `["ANY"]` = the source **explicitly** says no restriction (e.g. all nationalities).
-- Money is a structured `amount` object: `{"value": 5000, "currency": "SGD", "basis": "per_year"}`. `value` may be `null` when the source gives no fixed figure; `note` keeps the source wording.
-- Eligibility rules that combine conditions use a rule tree with `all` (AND) / `any` (OR). See `docs/spec.md` §5.
-- Every record keeps `source_url`, `source_retrieved_at`, `review_status` (`needs_review` → `approved`) and `warnings` for stale dates or vague criteria.
-- `evidence_by_field` holds a short quote from the source per field, and `confidence_by_field` the extraction confidence (0-1). Low-confidence fields are treated as unknown ("needs info").
-- Don't commit full copies of award pages. Raw fetched text goes in `data/raw/`, which is git-ignored.
-
-## Tests
-
-Hand-written cases live in [`tests/cases/`](tests/cases/README.md). Write the expected answer **before** running the code.
-
-```bash
-cd frontend && npm test       # mock matcher tests (Vitest): unknowns, nationality, ranking
-pytest backend/tests          # rules engine, parity with the frontend matcher, MOE tiers, mocked Claude step
-```
-
-## Working together
-
-- Each person works on their own branch: `feature/daryl`, `feature/derrick`, `feature/jordan`, `feature/mowli`, `feature/russell`.
-- Pull `main` often, keep PRs small, and open a PR into `main` when something works.
-- Don't change the shared schema (`backend/schema.py`, `docs/spec.md` §5) without telling the team; everything depends on it.
-- Never commit `.env`, API keys or real student data. Use synthetic profiles only.
+- `null` = **unknown**, never "no restriction". `["ANY"]` = the source **explicitly** says no restriction.
+- Money is an `amount` object: `{"value": 5000, "currency": "SGD", "basis": "per_year"}`; `value` may be `null`, and `note` keeps the source wording.
+- Rules that combine conditions use a tree with `all` (AND) / `any` (OR). See `docs/spec.md` §5.
+- Every record keeps `source_url`, `source_retrieved_at`, `review_status`, `warnings`, `evidence_by_field` and `confidence_by_field`.
+- Fix data with a patch in `data/patches/` and `scripts/apply_field_patch.py`, not by hand.
+- Don't commit copies of award pages. Raw fetched text goes in `data/raw/`, which is git-ignored. Never commit `.env`, API keys or real student data.
 
 ## Team
 
 | Name | Role |
 |---|---|
-| Daryl | TODO |
-| Derrick | TODO |
-| Jordan | TODO |
-| Mowli | TODO |
-| Russell | TODO |
-
-<!-- TODO: confirm names and roles -->
-
-Built for HackRift 2026, Singapore.
+| Daryl | _add role_ |
+| Derrick | _add role_ |
+| Jordan | _add role_ |
+| Mowli | _add role_ |
+| Russell | _add role_ |

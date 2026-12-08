@@ -90,7 +90,7 @@ python scripts/pilot_scrape.py --terms-reviewed
 | Backend | Python, FastAPI, Pydantic |
 | Data | SQLite (`data/awards.db`), no hosted DB |
 | Eligibility | Deterministic rules engine (no LLM); MOE AY2026 bursary tiers for need-based awards |
-| Ranking | Weighted formula, then one Claude call reranks the top 20 within each status and explains each pick (code validates ids; never promotes) |
+| Ranking | Weighted formula, then one Claude call reranks the top 5 of each tab within each status and explains each pick (code validates ids; never promotes) |
 | Agents | Claude Sonnet 5.5 (`claude-sonnet-5-5`) with Pydantic structured outputs |
 | Extraction | Claude for messy pages; TypeSafe AI Jev for typed field classification with confidence (Claude fallback) |
 | Graph (stretch) | NetworkX, built from SQLite |

@@ -6,7 +6,7 @@ Rules decide eligibility. Claude only reranks and explains.
 POST /api/match?ai=true   profile JSON (frontend/lib/types.ts StudentProfile)
   1. rules engine   scholaria/rules/   every award -> likely meets / needs info / does not meet (no LLM)
   2. formula rank   every likely meets above every needs info; then amount, bond, deadline, MOE need tier
-  3. Claude step    scholaria/ai/      ONE batched call over the top 10 of each results tab (RERANK_PER_TAB):
+  3. Claude step    scholaria/ai/      ONE batched call over the top 5 of each results tab (RERANK_PER_TAB):
                     - judges soft criteria (merit, "selected programmes", preferences) against the profile
                     - reorders inside each status tier and writes a reason per pick
                     - re-reads each award's stored evidence for hard rules the code missed
@@ -59,7 +59,7 @@ Shared data files: `data/*_awards.json`, `data/programme_clusters.json`, `data/m
 |---|---|---|
 | `ANTHROPIC_API_KEY` | none | Without it the API returns the formula ranking with a note |
 | `MODEL` | `claude-sonnet-5-5` | |
-| `RERANK_PER_TAB` | `10` | How many top awards of each results tab (bursaries & grants, scholarships) Claude reviews in its one call. The old `RERANK_SHORTLIST` (a total) still works and is split in two. |
+| `RERANK_PER_TAB` | `5` | How many top awards of each results tab (bursaries & grants, scholarships) Claude reviews in its one call. 5 = only the picks the student sees, to save credits. The old `RERANK_SHORTLIST` (a total) still works and is split in two. |
 | `RERANK_EFFORT` | `low` | Claude effort; `medium` is slower and more thorough |
 | `AI_ENABLED` | `1` | `0` turns the Claude step off |
 | `TYPESAFE_API_KEY` | none | Turns on the Jev guardrail: screens the student's notes before Claude, checks Claude's text before the student. Without it the AI text carries a disclaimer |

@@ -30,8 +30,28 @@ export default function ChatPage() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    setProfile(profileStore.load());
-  }, []);
+    profileStore.clear();
+    setProfile(null);
+    }, []);
+
+  function startNewChat() {
+    setProfile(null);
+    profileStore.clear();
+    setInput("");
+    setError("");
+
+    setMessages([
+        {
+        role: "assistant",
+        text: "Hello! I'm Scholaria, your financial assistance guide. Ask me about scholarships, bursaries and grants available to Singapore university students.",
+        suggestions: [
+            "What financial schemes are suitable for me?",
+            "Show me available bursaries",
+            "What documents do I need?",
+        ],
+        },
+    ]);
+    }
 
   async function sendMessage(message: string) {
     const question = message.trim();
@@ -96,17 +116,28 @@ export default function ChatPage() {
 
       <section className="overflow-hidden rounded-2xl border border-line bg-surface">
         <div className="flex items-center justify-between border-b border-line px-5 py-4">
-          <div>
+        <div>
             <h2 className="font-medium">Your conversation</h2>
             <p className="text-xs text-muted">
-              Rule-based financial assistance recommendations
+            Rule-based financial assistance recommendations
             </p>
-          </div>
-          <span className="rounded-full bg-ok-bg px-3 py-1 text-xs text-ok">
-            Online
-          </span>
         </div>
 
+        <div className="flex items-center gap-3">
+            <button
+            type="button"
+            onClick={startNewChat}
+            disabled={loading}
+            className="rounded-lg border border-line px-3 py-2 text-xs transition hover:bg-surface-2 disabled:opacity-50"
+            >
+            + New Chat
+            </button>
+
+            <span className="rounded-full bg-ok-bg px-3 py-1 text-xs text-ok">
+            Online
+            </span>
+        </div>
+        </div>
         <div
           className="flex min-h-[420px] max-h-[650px] flex-col gap-5 overflow-y-auto p-4 sm:p-6"
           aria-live="polite"

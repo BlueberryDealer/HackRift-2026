@@ -47,4 +47,9 @@ export const profileStore = {
       return null;
     }
   },
+  clear() {
+    try {
+      sessionStorage.removeItem(KEY);
+    } catch {}
+  },
 };

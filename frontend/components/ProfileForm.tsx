@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { api, profileStore } from "@/lib/api";
 import { computePci } from "@/lib/mockMatch";
+import { gpaScale } from "@/lib/ranking";
 import {
   CITIZENSHIPS,
   GENDERS,
@@ -34,10 +35,11 @@ const EMPTY: StudentProfile = {
   gender: null,
   course_cluster: null,
   gpa: null,
+  gpa_scale: null,
   highlights: null,
 };
 
-// Synthetic demo profile from the execution plan (never a real student).
+// Synthetic demo profile from the execution plan (never a real student). Shown only at /check?demo=1.
 const DEMO: StudentProfile = {
   ...EMPTY,
   university: "SIT",
@@ -60,6 +62,7 @@ function Label({ htmlFor, children, hint }: { htmlFor: string; children: React.R
 
 export function ProfileForm() {
   const router = useRouter();
+  const [demo, setDemo] = useState(false);
   const [p, setP] = useState<StudentProfile>(EMPTY);
   const [options, setOptions] = useState<FormOptions | null>(null);
   const [busy, setBusy] = useState(false);
@@ -68,6 +71,7 @@ export function ProfileForm() {
   useEffect(() => {
     const saved = profileStore.load();
     if (saved) setP(saved);
+    setDemo(new URLSearchParams(window.location.search).get("demo") === "1");
     api.options().then(setOptions).catch(() => setOptions(null));
   }, []);
 
@@ -99,9 +103,11 @@ export function ProfileForm() {
     <form onSubmit={submit} className="rounded-2xl border border-line bg-surface p-5 sm:p-6 shadow-sm space-y-5">
       <div className="flex items-center justify-between gap-2">
         <h2 className="font-serif text-xl font-semibold">About you</h2>
-        <button type="button" onClick={fillDemo} className="text-xs text-brand hover:underline">
-          Fill demo student
-        </button>
+        {demo && (
+          <button type="button" onClick={fillDemo} className="text-xs text-brand hover:underline">
+            Fill demo student
+          </button>
+        )}
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
@@ -114,6 +120,7 @@ export function ProfileForm() {
             onChange={(e) => {
               set("university", (e.target.value || null) as University | null);
               set("programme", null);
+              set("gpa_scale", null); // back to the new university's usual scale
             }}
           >
             <option value="">Select…</option>
@@ -142,7 +149,7 @@ export function ProfileForm() {
         </div>
 
         <div className="sm:col-span-2">
-          <Label htmlFor="prog" hint="Only programmes named by an award are listed. Not there? Leave it; we'll flag awards that need it.">
+          <Label htmlFor="prog" hint="Not listed? Skip it. We'll tell you which awards need it.">
             Programme
           </Label>
           <select
@@ -278,7 +285,7 @@ export function ProfileForm() {
           {pci != null ? (
             <strong>S${pci.toLocaleString("en-SG", { maximumFractionDigits: 0 })} / month</strong>
           ) : (
-            <span className="text-muted">fill in both to calculate. Leaving it blank is fine; income-based awards will show &quot;needs more info&quot;.</span>
+            <span className="text-muted">fill in both to calculate. You can skip this, but income-based awards will then show as &quot;possible match&quot;.</span>
           )}
         </p>
         <details className="rounded-lg border border-line bg-surface px-3 py-2 text-sm">
@@ -302,7 +309,7 @@ export function ProfileForm() {
               people who don&apos;t earn anything.
             </p>
             <p>
-              An estimate is fine here: we only use it to sort awards, and it&apos;s never saved. When you apply, the
+              An estimate is fine here: we only use it to check awards, and it&apos;s never saved. When you apply, the
               university asks for documents and works out the exact figure under its own rules, so check edge cases
               (a parent living elsewhere, rental income) with its financial aid office.
             </p>
@@ -367,27 +374,41 @@ export function ProfileForm() {
               ))}
             </select>
           </div>
-          <div>
-            <Label htmlFor="gpa" hint="On your university's own scale. Skip if you're incoming">
+          <div className="sm:col-span-2">
+            <Label htmlFor="gpa" hint="Skip if you're incoming">
               GPA
             </Label>
-            <input
-              id="gpa"
-              className="field"
-              type="number"
-              inputMode="decimal"
-              min={0}
-              max={5}
-              step={0.01}
-              placeholder="e.g. 3.4"
-              value={p.gpa ?? ""}
-              onChange={(e) => set("gpa", num(e.target.value))}
-            />
+            {/* .field sets width: 100%, so the widths here are inline: the input fills, the picker stays narrow. */}
+            <div className="flex gap-2">
+              <input
+                id="gpa"
+                className="field"
+                style={{ flex: "1 1 0%", minWidth: 0 }}
+                type="number"
+                inputMode="decimal"
+                min={0}
+                max={gpaScale(p)}
+                step={0.01}
+                placeholder={gpaScale(p) === 4 ? "e.g. 3.4" : "e.g. 4.2"}
+                value={p.gpa ?? ""}
+                onChange={(e) => set("gpa", num(e.target.value))}
+              />
+              <select
+                aria-label="GPA scale"
+                className="field"
+                style={{ flex: "none", width: "6rem" }}
+                value={String(gpaScale(p))}
+                onChange={(e) => set("gpa_scale", Number(e.target.value))}
+              >
+                <option value="5">/ 5.00</option>
+                <option value="4">/ 4.00</option>
+              </select>
+            </div>
           </div>
-          <div className="sm:col-span-2">
+          <div className="sm:col-span-3">
             <Label
               htmlFor="highlights"
-              hint="CCAs, leadership, volunteering, competitions. Helps the AI judge merit criteria; never changes eligibility. No names or NRIC."
+              hint="CCAs, leadership, volunteering, competitions. Helps us explain how you fit merit-based awards. Don't include your name or NRIC."
             >
               Anything else about you
             </Label>
@@ -409,7 +430,7 @@ export function ProfileForm() {
           disabled={busy}
           className="shrink-0 whitespace-nowrap rounded-full bg-brand text-brand-ink px-6 py-3 font-medium transition hover:-translate-y-px active:translate-y-0 disabled:opacity-60"
         >
-          {busy ? "Finding awards…" : "Show my top 5"}
+          {busy ? "Finding awards…" : "Show my matches"}
         </button>
         <p className="text-xs text-muted">No sign-up. Your answers stay in this browser tab and aren&apos;t saved.</p>
       </div>

@@ -6,14 +6,18 @@
 
 Built for HackRift 2026, Singapore. Submission: Thu 10 Dec 2026.
 
+> Scholaria is a student project, not affiliated with any university or MOE. Results show whether you *likely* meet an award's published criteria; the provider makes the final decision. Always check the official page.
+
+![Scholaria results for the demo student: top 5 bursaries with the points behind each rank](docs/img/results.png)
+
 ## The problem
 
 Financial aid in Singapore's universities is easy to miss. It is spread across hundreds of separate pages: each university lists its own awards, donors add their own conditions, and national schemes (MOE, MENDAKI, SINDA) sit somewhere else again. To find out what you qualify for, you have to open every page, read the criteria, and work out your per capita income yourself. Listing sites (BrightSparks, ScholarshipGuide, university portals) only collect the pages; you still do all the reading.
 
 What we found while collecting the data (`data/`, collected 8 Oct to 7 Dec 2026):
 
-- **515 awards** from six universities plus national schemes. **SIT alone lists 317.**
-- Only **130 of 515** give a dollar amount, and only **16** publish an application deadline.
+- **514 awards** from six universities plus national schemes. **SIT alone lists 316.**
+- Only **183 of 514** give a dollar amount, and only **16** publish an application deadline.
 - 150 are scholarships, mostly judged on merit, and 296 bursaries state no income limit. The rules are often vague, so a student can't tell at a glance whether an award is worth applying for.
 
 The students who need aid most are the least likely to have time to read 300 pages.
@@ -31,6 +35,9 @@ From our student survey (5 students so far, Dec 2026):
 4. **Rule-based ranking** gives your **top 5** in each tab (bursaries & grants, scholarships). Every card says why it ranks where it does ("Only for your programme +12", "2-year bond −10").
 5. **Award pages** show each rule with the quote from the official page it came from, plus a document checklist and timing advice.
 6. **AI explanations (optional).** With an API key, one Claude call writes a plain-language reason for each top pick and judges soft criteria. It never decides eligibility or order.
+7. **Save my plan**: one click prints or saves a PDF of your top picks in both tabs, what to confirm, a combined document checklist and every official link. Nothing is stored.
+8. **Browse all awards** at `/awards`: search all 514 by name, provider or course, and filter by university, type, published amount, open deadline or no bond. No personal details needed.
+9. **Ask Scholaria** at `/chat`: a rule-based chat (no AI) that asks for your university and programme and shows matching awards, or answers "tell me about…" questions about one award.
 
 Every result links to the official source. The award provider makes the final decision.
 
@@ -44,8 +51,9 @@ Every result links to the official source. The award provider makes the final de
 
 ## How we know it works
 
-- **92 automated tests**: 51 backend (rules, MOE tiers, ranking, the AI step with a mocked model, guardrail) and 41 frontend.
-- **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 515 awards × 80 varied student profiles. It runs on the current data every time.
+- **96 automated tests**: 51 backend (rules, MOE tiers, ranking, the AI step with a mocked model, guardrail) and 45 frontend.
+- **Accuracy spot check** ([docs/spot_check.md](docs/spot_check.md)): 20 random awards checked by hand against their official pages. **105 of 116 checkable fields match (91%)**; only 1 was wrong (the page had changed). Most errors are blanks, which show as "needs more info", never a false match. All of them are now fixed, and a follow-up re-read of every SUTD page filled 54 missing amounts and 32 income limits.
+- **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 514 awards × 80 varied student profiles. It runs on the current data every time.
 - **Merge-safe data patches** in [`data/patches/`](data/patches/): they only fill empty fields, never overwrite a checked value, validate every record, and change nothing when run twice.
 - **Graceful fallback**: without the backend or an API key, the site still works with the same rules, just without AI text.
 
@@ -60,7 +68,7 @@ npm install
 npm run dev                  # http://localhost:3000
 ```
 
-That's enough to try everything except the AI explanations: the frontend has the same rules built in. Click **Check my eligibility**, then **Fill demo student**.
+That's enough to try everything except the AI explanations: the frontend has the same rules built in. Open http://localhost:3000/check?demo=1 and click **Fill demo student** (the button only shows with `?demo=1`).
 
 <details><summary>With the backend and AI explanations</summary>
 
@@ -84,6 +92,17 @@ $env:BACKEND_URL="http://localhost:8000"; npm run dev  # Windows PowerShell
 If the backend is down, the frontend falls back to its built-in matcher. See [backend/README.md](backend/README.md).
 </details>
 
+<details><summary>Deploy the frontend (Vercel)</summary>
+
+The frontend runs on its own: the rules, the chat and the award data are built in, so no backend or API key is needed (you just don't get the AI explanations).
+
+1. Import the GitHub repo at vercel.com.
+2. Set **Root Directory** to `frontend`; the framework preset is Next.js.
+3. Deploy. No environment variables are needed. `next.config.ts` bundles `../data/*.json` with the app.
+
+Every push to `main` redeploys. To add the AI explanations, host the backend somewhere and set `BACKEND_URL` in Vercel.
+</details>
+
 ### Environment variables (`.env.example`)
 
 | Variable | Required | Purpose |
@@ -102,6 +121,7 @@ Never commit `.env`. It is git-ignored.
 cd frontend && npm test                         # Vitest
 pytest backend/tests                            # from the repo root; includes the parity test (needs frontend/node_modules)
 python scripts/compare_ranking.py --why 3       # top 5 for four synthetic students, with the points behind each pick
+python scripts/spot_check_sample.py             # the 20-award sample for the accuracy spot check (docs/spot_check.md)
 ```
 
 ## Tech stack
@@ -122,7 +142,8 @@ python scripts/compare_ranking.py --why 3       # top 5 for four synthetic stude
 frontend/
   public/home.html          landing page (served at /)
   app/check, app/results    the form and results pages
-  app/awards/[id]           award detail page with evidence
+  app/awards                browse and search every award; [id] is the award page with evidence
+  app/chat                  Ask Scholaria, the rule-based chat (lib/chat.ts mirrors the backend's)
   app/api/                  /api/match (forwards to the backend, else the built-in matcher), awards, stats
   lib/mockMatch.ts          built-in rules engine (mirrors the backend)
   lib/ranking.ts            rule-based ranking
@@ -142,7 +163,7 @@ docs/                       spec, execution plan, submission docs
 ## Limits and next steps
 
 - **Limits:** merit, interviews and essays are judged by the provider, so those awards stay "needs more info". Many records have no published amount or deadline. The data is a snapshot (collected 8 Oct to 7 Dec 2026).
-- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a stacking advisor (which awards can be combined).
+- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a fuller stacking advisor (which combination of awards pays most).
 - **Running cost:** the rules run on our own server; the AI step is one cached Claude call per search and is optional.
 
 ## Data conventions (read before touching `data/`)

@@ -211,3 +211,26 @@ def test_only_matches_returned_with_counts():
     res = match(student(), [award(id="a"), award(id="b", programmes=None), award(id="c", institution="NUS")], CLUSTERS)
     assert res["counts"]["checked"] == 3 and res["counts"]["does_not_meet"] == 1
     assert sorted(res["awards"]) == ["a", "b"]
+
+
+# ---------- GPA lifts merit awards in the ranking, never their status ----------
+@pytest.mark.parametrize("gpa,scale,uni,label", [
+    (4.27, None, "SIT", "Strong GPA for merit awards"),   # 4.27/5 = 0.854
+    (3.4, None, "SMU", "Strong GPA for merit awards"),    # SMU defaults to /4: 0.85
+    (3.9, 5.0, "NUS", "Above-average GPA for merit awards"),       # 0.78
+    (3.0, 5.0, "SIT", None),                              # 0.6: no points
+    (3.4, 4.0, "SIT", "Strong GPA for merit awards"),     # the picked scale wins over the uni default
+])
+def test_merit_gpa_boost(gpa, scale, uni, label):
+    a = award(institution="ANY", merit_requirements=["talented"])
+    with_gpa = match(student(university=uni, gpa=gpa, gpa_scale=scale), [a], CLUSTERS)["results"][0]
+    without = match(student(university=uni), [a], CLUSTERS)["results"][0]
+    assert with_gpa.status == without.status == "needs_info"
+    got = [f.label for f in with_gpa.rank_factors if "GPA" in f.label]
+    assert got == ([label] if label else [])
+    assert (with_gpa.score > without.score) == bool(label)
+
+
+def test_gpa_does_not_touch_non_merit_awards():
+    r = match(student(gpa=4.9), [award()], CLUSTERS)["results"][0]
+    assert not any("GPA" in f.label for f in r.rank_factors)

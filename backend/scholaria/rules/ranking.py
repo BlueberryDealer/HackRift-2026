@@ -19,6 +19,7 @@ DEFAULT_RULES: dict[str, Any] = {
     "bond_per_year": -5,
     "deadline": {"open": 5, "closed": -15},
     "merit_competitive": -5,
+    "merit_gpa": {"strong_min": 0.85, "strong": 8, "good_min": 0.75, "good": 4},
     "to_confirm": {"per_item": -3, "max_penalty": -15},
     "not_reviewed": -2,
 }
@@ -46,6 +47,21 @@ def yearly_amount(a: dict) -> Optional[float]:
         return None
     v, basis = amt["value"], amt.get("basis")
     return v * 12 if basis == "per_month" else v * 2 if basis == "per_semester" else v
+
+
+def gpa_scale(p: StudentProfile) -> float:
+    """The scale the student's GPA is on: what they picked, else their university's usual one."""
+    return p.gpa_scale if p.gpa_scale is not None else (4 if p.university == "SMU" else 5)
+
+
+def gpa_band(p: StudentProfile, rules: Optional[dict] = None) -> Optional[str]:
+    """Internal GPA band (GPA / scale): outstanding, above_average or average. Never shown to
+    students; only "outstanding" is ever named, as "strong GPA"."""
+    if p.gpa is None:
+        return None
+    mg = (rules or DEFAULT_RULES)["merit_gpa"]
+    g = p.gpa / gpa_scale(p)
+    return "outstanding" if g >= mg["strong_min"] else "above_average" if g >= mg["good_min"] else "average"
 
 
 def money(n: float) -> str:
@@ -117,6 +133,14 @@ def rank_factors(
     # Uncertainty
     if a.get("merit_requirements"):
         add("Selected on merit, so competitive", rules["merit_competitive"])
+        # A strong GPA makes a merit award more worth the effort. Ranking only, never eligibility.
+        if p.gpa is not None:
+            g = p.gpa / gpa_scale(p)
+            mg = rules["merit_gpa"]
+            if g >= mg["strong_min"]:
+                add("Strong GPA for merit awards", mg["strong"])
+            elif g >= mg["good_min"]:
+                add("Above-average GPA for merit awards", mg["good"])
     if status == "needs_info" and missing:
         tc = rules["to_confirm"]
         n = len(missing)

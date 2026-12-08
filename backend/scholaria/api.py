@@ -20,10 +20,13 @@ from .data import (
     get_awards,
     moe_tiers,
     programme_clusters,
+    ranking_rules,
     stats,
 )
 from .models import MatchResponse, StudentProfile
-from .rules.evaluator import match
+from .rules.evaluator import compute_pci, evaluate, match
+from .rules.moe import student_tier
+from .rules.ranking import merge_rules
 
 
 logging.basicConfig(level=logging.INFO)
@@ -67,13 +70,15 @@ def api_match(
     ai: bool = Query(True, description="run the Claude rerank step"),
 ) -> MatchResponse:
 
-    """Rules decide eligibility; Claude optionally reranks the shortlist."""
+    """Rules decide eligibility and order; then (if ai) Claude explains each pick.
+    Nothing is stored or logged about the student."""
 
     res = match(
         profile,
         get_awards(),
         programme_clusters(),
         moe_tiers(),
+        ranking_rules(),
     )
 
     info = None
@@ -130,6 +135,50 @@ class ChatRequest(BaseModel):
 
 
 
+_BASIS = {"per_year": " a year", "per_month": " a month", "per_semester": " a semester", "one_off": " once"}
+
+
+def _award_facts(a: dict) -> list[str]:
+    """Plain facts about one award, from the fields our records actually have."""
+    kind = {"scholarship": "Scholarship", "bursary": "Bursary", "grant": "Grant"}.get(a.get("type"), "Award")
+    who = a.get("institution")
+    if who == "ANY":
+        who = ", ".join(a.get("institutions") or []) or "all autonomous universities"
+    facts = [f"• {kind} for {who} students" + (f", from {a['provider']}" if a.get("provider") else "")]
+    amt = a.get("amount") or {}
+    if amt.get("value") is not None:
+        facts.append(f"• Amount: S${amt['value']:,.0f}{_BASIS.get(amt.get('basis'), '')}")
+    elif amt.get("basis") == "tuition_based":
+        facts.append("• Amount: covers tuition fees")
+    else:
+        facts.append("• Amount: not published")
+    dl = a.get("application_deadline")
+    if dl:
+        facts.append(f"• Deadline: {dl}" + (" (closed)" if dl < config.TODAY else ""))
+    else:
+        facts.append("• Deadline: not published, check the official page")
+    if a.get("bond_years"):
+        facts.append(f"• Bond: {a['bond_years']} years")
+    if a.get("merit_requirements"):
+        facts.append("• Selected on merit: " + "; ".join(a["merit_requirements"]))
+    return facts
+
+
+DETAIL_KEYWORDS = [
+    "tell me more",
+    "tell me about",
+    "know more",
+    "more about",
+    "information about",
+    "details about",
+    "explain",
+    "what about",
+    "how about",
+    "what is",
+    "who is"
+]
+
+
 @app.post("/api/chat")
 def api_chat(request: ChatRequest):
     original_message = request.message.strip()
@@ -138,6 +187,10 @@ def api_chat(request: ChatRequest):
     profile = request.profile or StudentProfile()
 
     universities = ["NUS", "NTU", "SMU", "SIT", "SUTD", "SUSS"]
+
+    # A question about one award ("tell me about the NUS Merit Scholarship") doesn't change
+    # the student's details, even if the award's name mentions a university.
+    is_detail = any(k in message for k in DETAIL_KEYWORDS)
 
     # 1. Recognise the university
     message_words = set(re.findall(r"\b[a-z]+\b", message))
@@ -149,7 +202,7 @@ def api_chat(request: ChatRequest):
             selected_university = university
             break
 
-    if selected_university:
+    if selected_university and not is_detail:
         profile = profile.model_copy(
             update={"university": selected_university}
         )
@@ -190,7 +243,7 @@ def api_chat(request: ChatRequest):
         programme = original_message.strip(" .,!?")
 
 
-    if programme:
+    if programme and not is_detail:
         profile = profile.model_copy(
             update={"programme": programme}
         )
@@ -214,21 +267,8 @@ def api_chat(request: ChatRequest):
         }
     
     # 4. Find out more about a specific scheme
-    detail_keywords = [
-        "tell me more",
-        "tell me about",
-        "know more",
-        "more about",
-        "information about",
-        "details about",
-        "explain",
-        "what about",
-        "how about",
-        "what is",
-        "who is"
-    ]
 
-    if any(keyword in message for keyword in detail_keywords):
+    if is_detail:
         all_awards = list(awards_by_id().values())
 
         # Remove generic words so we can identify the actual scheme name.
@@ -268,55 +308,27 @@ def api_chat(request: ChatRequest):
                 best_award = award
 
         if best_award and best_score >= 0.6:
-            details = []
-
-            # Retrieve whichever descriptive fields exist in the dataset.
-            detail_fields = [
-                ("Description", "description"),
-                ("Award value", "award_value"),
-                ("Benefits", "benefits"),
-                ("Eligibility", "eligibility"),
-                ("Eligibility criteria", "eligibility_criteria"),
-                ("Bond requirements", "bond"),
-                ("Application period", "application_period"),
-            ]
-
-            for label, field in detail_fields:
-                value = best_award.get(field)
-
-                if value:
-                    details.append(f"{label}: {value}")
-
-            if best_award.get("required_documents"):
-                details.append(
-                    "Required documents: "
-                    + ", ".join(best_award["required_documents"])
-                )
-
-            if best_award.get("source_url"):
-                details.append(
-                    f"Official source: {best_award['source_url']}"
-                )
-
-            if not details:
-                details.append(
-                    "I found this scheme in our database, "
-                    "but additional descriptive information is not available yet."
-                )
+            details = _award_facts(best_award)
+            # Check just this award against what the chat knows so far.
+            pci = compute_pci(profile)
+            hit = evaluate(
+                best_award, profile, pci, programme_clusters(), moe_tiers(),
+                student_tier(profile, pci, moe_tiers()), merge_rules(ranking_rules()),
+            ).result
 
             return {
                 "reply": (
-                    f"Here's some information about "
-                    f"{best_award['name']}:\n\n"
-                    + "\n\n".join(details)
+                    f"Here's what we have on {best_award['name']}:\n\n"
+                    + "\n".join(details)
+                    + "\n\nOpen the award page for who can apply and how to apply."
                 ),
                 "profile": profile.model_dump(),
                 "schemes": [{
                     "id": best_award["id"],
                     "name": best_award["name"],
-                    "status": "needs_info",
-                    "reasons": [],
-                    "missing": [],
+                    "status": hit.status,
+                    "reasons": hit.reasons,
+                    "missing": hit.missing,
                     "required_documents": (
                         best_award.get("required_documents") or []
                     ),
@@ -379,7 +391,8 @@ def api_chat(request: ChatRequest):
             profile,
             get_awards(),
             programme_clusters(),
-            moe_tiers()
+            moe_tiers(),
+            ranking_rules(),
         )
 
         schemes = []
@@ -402,8 +415,7 @@ def api_chat(request: ChatRequest):
                 })
         return {
             "reply": (
-                "Thanks! I've saved your details. "
-                "Here are some schemes you may be eligible for."
+                "Thanks! Here are the schemes that fit you best so far."
             ),
             "profile": profile.model_dump(),
             "schemes": schemes,
@@ -449,7 +461,8 @@ def api_chat(request: ChatRequest):
             profile,
             get_awards(),
             programme_clusters(),
-            moe_tiers()
+            moe_tiers(),
+            ranking_rules(),
         )
 
         schemes = []

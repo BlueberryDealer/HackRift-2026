@@ -145,78 +145,6 @@
     }
   },
   {
-    "id": "synthesize-bursary",
-    "name": "SYNthesize Bursary",
-    "institution": "SIT",
-    "institutions": null,
-    "provider": "SYNthesize Pte Ltd",
-    "type": "bursary",
-    "source_url": "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/synthesize-bursary",
-    "source_retrieved_at": "2026-12-07",
-    "conditions_url": "https://www.singaporetech.edu.sg/admissions/scholarships/terms-and-conditions-award",
-    "academic_year": null,
-    "application_open": null,
-    "application_deadline": null,
-    "application_url": null,
-    "amount": {
-      "value": 5000.0,
-      "currency": "SGD",
-      "basis": "per_year",
-      "note": "for one academic year"
-    },
-    "duration_years": 1.0,
-    "citizenship": [
-      "Singapore Citizen",
-      "Singapore Permanent Resident"
-    ],
-    "programmes": [
-      "Bachelor of Engineering with Honours in Information and Communications Technology (Information Security)",
-      "Bachelor of Engineering with Honours in Information and Communications Technology (Software Engineering)"
-    ],
-    "course_clusters": null,
-    "study_year": null,
-    "enrolment_status": "full-time",
-    "race": null,
-    "eligibility": {
-      "field": "pci_monthly_sgd",
-      "op": "<=",
-      "value": 1000
-    },
-    "merit_requirements": null,
-    "bond_years": 0.0,
-    "stacking": {
-      "allowed_with_other_awards": true,
-      "note": "may accept another bursary concurrently"
-    },
-    "required_documents": null,
-    "review_status": "needs_review",
-    "warnings": [
-      "page is live but NOT in the current bursaries listing: may be discontinued",
-      "application dates not stated",
-      "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page"
-    ],
-    "evidence_by_field": {
-      "citizenship": "Are Singapore Citizens or Singapore Permanent Residents.",
-      "eligibility": "Have a household per capita Income (PCI) less than or equal to $1,000.",
-      "amount": "Each Bursary is valued at S$5,000 and is tenable for one academic year.",
-      "duration_years": "Each Bursary is valued at S$5,000 and is tenable for one academic year.",
-      "bond_years": "No bond is required of the recipient.",
-      "stacking": "Recipients of this Bursary may accept another bursary concurrently.",
-      "enrolment_status": "Full-time students pursuing the Bachelor of Engineering with Honours",
-      "programmes": "Full-time students pursuing the Bachelor of Engineering with Honours"
-    },
-    "confidence_by_field": {
-      "citizenship": 0.85,
-      "eligibility": 0.85,
-      "amount": 0.85,
-      "duration_years": 0.85,
-      "bond_years": 0.85,
-      "stacking": 0.85,
-      "enrolment_status": 0.85,
-      "programmes": 0.85
-    }
-  },
-  {
     "id": "ti-sui-tsu-bursary",
     "name": "Ti Sui Tsu Bursary",
     "institution": "SIT",
@@ -493,7 +421,7 @@
     "race": null,
     "eligibility": null,
     "merit_requirements": null,
-    "bond_years": null,
+    "bond_years": 0,
     "stacking": {
       "allowed_with_other_awards": null,
       "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
@@ -506,19 +434,22 @@
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
       "residency from an SIT financial-aid brochure (no newer edition online); award pages do not state it",
       "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
-      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)",
+      "bond from SIT's shared terms for donated awards, checked 2026-12-08"
     ],
     "evidence_by_field": {
       "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)",
       "citizenship": "SIT \"Scholarships & Financial Assistance 2023\" brochure, Donor-Supported Bursaries/Study Grants table (Residency Criterion column): 'SIT Opportunity Bursary | SC/SPR' [source: https://singaporetech.edu.sg/media/fas]",
       "programmes": "No programme rule on the award page or shared terms page",
-      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page",
+      "bond_years": "This one-time Award is tenable for one academic year only. No bond is required of the recipient. (SIT shared terms and conditions, Donated Awards)"
     },
     "confidence_by_field": {
       "stacking": 0.7,
       "citizenship": 0.75,
       "programmes": 0.6,
-      "enrolment_status": 0.6
+      "enrolment_status": 0.6,
+      "bond_years": 0.8
     }
   },
   {

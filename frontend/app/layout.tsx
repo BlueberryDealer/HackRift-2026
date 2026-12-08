@@ -10,44 +10,48 @@ const mono = JetBrains_Mono({ variable: "--font-mono-face", subsets: ["latin"], 
 export const metadata: Metadata = {
   title: "Scholaria: financial aid checker for Singapore university students",
   description: "Find the scholarships, bursaries and grants you qualify for across Singapore's autonomous universities.",
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: [{ url: "/favicon.png", type: "image/png" }, { url: "/favicon.svg", type: "image/svg+xml" }], apple: "/apple-touch-icon.png" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body className={`${text.variable} ${mono.variable} font-sans antialiased min-h-screen flex flex-col`}>
-        <header className="border-b border-line bg-bg sticky top-0 z-10">
-          <div className="mx-auto max-w-5xl px-4 h-16 flex items-center justify-between">
+        <header className="border-b border-line bg-bg sticky top-0 z-10 print:hidden">
+          <div className="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between">
             {/* a plain <a>: "/" is the static landing page, outside the Next router */}
             <a href="/" className="flex items-center gap-2.5 font-serif text-xl tracking-[-0.03em] text-ink">
-              <span aria-hidden className="grid gap-[3px] w-5">
-                <i className="block h-[5px] rounded-full bg-ink" />
-                <i className="block h-[5px] rounded-full bg-ink/60" />
-                <i className="block h-[5px] rounded-full bg-ink/30" />
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/scholaria-icon.png" alt="" width={32} height={32} className="size-8" />
               Scholaria
             </a>
-            <nav className="flex items-center gap-5 text-sm">
+            <nav className="flex items-center gap-3 text-sm sm:gap-5">
               <a href="/#how" className="text-muted hover:text-ink hidden sm:inline">How it works</a>
-              <a href="/#faq" className="text-muted hover:text-ink hidden sm:inline">Questions</a>
-              <Link href="/chat" className="text-muted hover:text-ink">
-                Ask Scholaria
+              <a href="/#faq" className="text-muted hover:text-ink hidden sm:inline">FAQ</a>
+              <Link href="/awards" className="text-muted hover:text-ink whitespace-nowrap">
+                <span className="sm:hidden">Awards</span>
+                <span className="hidden sm:inline">Browse awards</span>
               </Link>
-              <Link href="/check" className="rounded-full bg-brand text-brand-ink px-4 py-2 font-medium transition hover:-translate-y-px">
-                Check my eligibility
+              <Link href="/chat" className="text-muted hover:text-ink whitespace-nowrap">
+                <span className="sm:hidden">Chat</span>
+                <span className="hidden sm:inline">Ask Scholaria</span>
+              </Link>
+              <Link href="/check" className="rounded-full bg-brand text-brand-ink px-3 py-2 font-medium whitespace-nowrap transition hover:-translate-y-px sm:px-4">
+                <span className="sm:hidden">Check</span>
+                <span className="hidden sm:inline">Check my eligibility</span>
               </Link>
             </nav>
           </div>
         </header>
         <main className="flex-1">{children}</main>
-        <footer className="bg-[#232323] text-[#a4a4a4] text-xs">
-          <div className="mx-auto max-w-5xl px-4 py-8 space-y-1">
+        <footer className="bg-[#232323] text-[#a4a4a4] text-xs print:hidden">
+          <div className="mx-auto max-w-6xl px-4 py-8 space-y-1">
             <p>
-              Scholaria shows whether you <em>likely</em> meet an award&apos;s published criteria. The award provider makes
-              the final decision. Always check the official page.
+              Scholaria checks your answers against each award&apos;s published criteria. The award provider makes the
+              final decision, so always check the official page before you apply.
             </p>
-            <p>Data collected 7 Dec 2026 from official university and agency pages; all records are still under review.</p>
+            <p>Award information from official university and government pages, updated December 2026.</p>
+            <p>Scholaria is a student project, not affiliated with any university or MOE.</p>
           </div>
         </footer>
       </body>

@@ -29,6 +29,9 @@ class StudentProfile(BaseModel):
     gender: Optional[Literal["female", "male"]] = None
     course_cluster: Optional[str] = None
     gpa: Optional[float] = None
+    # Scale the GPA is on (4.0 or 5.0). None = the university's usual scale (SMU 4.0, others 5.0).
+    # Ranking only; eligibility rules compare the GPA as entered.
+    gpa_scale: Optional[float] = Field(default=None, gt=0, le=10)
     # Optional free text (CCAs, leadership, volunteering, awards). Only the AI step reads it;
     # it never affects eligibility.
     highlights: Optional[str] = Field(default=None, max_length=1000)
@@ -49,6 +52,20 @@ class MissedRule(BaseModel):
     verdict: Literal["not_met", "unclear"] = Field(description="not_met if the profile clearly fails it, unclear if it can't tell")
 
 
+class CoachPlan(BaseModel):
+    """The Application Coach's plan for one award, written for this student."""
+
+    documents: list[str] = Field(
+        default_factory=list,
+        description="3-6 documents to prepare. Use the award's required_documents when given; otherwise the usual ones for this kind of award, and no more",
+    )
+    essay_tips: list[str] = Field(
+        default_factory=list,
+        description="2-3 short, concrete angles for the application or interview, drawn from the award's purpose and the student's profile. Never invent experiences",
+    )
+    next_step: str = Field(description="one sentence: the very next thing the student should do for this award, given its deadline")
+
+
 class LLMPick(BaseModel):
     award_id: str = Field(description="must be one of the shortlisted award_id values")
     fit: Literal["strong", "good", "possible", "weak"]
@@ -58,6 +75,7 @@ class LLMPick(BaseModel):
         default_factory=list, description="usually empty; only rules the student may fail that the code checks missed"
     )
     watch_out: Optional[str] = Field(default=None, description="one caveat (bond, closed window, competitive), or null")
+    coach: Optional[CoachPlan] = None
 
 
 class RerankOutput(BaseModel):
@@ -73,6 +91,7 @@ class AIReview(BaseModel):
     soft_criteria: list[SoftCriterionJudgement] = Field(default_factory=list)
     missed_rules: list[MissedRule] = Field(default_factory=list)  # only rules whose quote code found in the evidence
     watch_out: Optional[str] = None
+    coach: Optional[CoachPlan] = None  # the Application Coach's plan (same Claude call)
     demoted: bool = False  # True = was likely_meets, moved to needs_info because of a quoted missed rule
 
 

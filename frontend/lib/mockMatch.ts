@@ -26,7 +26,7 @@ import { mergeRules, rankFactors, yearlyAmount } from "./ranking";
 
 type Tri = boolean | null;
 
-const CONFIDENCE_GATE = 0.6;
+export const CONFIDENCE_GATE = 0.6;
 export const TODAY = "2026-12-07"; // fixed for the demo so deadline badges are reproducible
 
 export function computePci(p: Pick<StudentProfile, "monthly_household_income_sgd" | "household_size">): number | null {
@@ -53,7 +53,7 @@ const FIELD_LABELS: Record<string, string> = {
   housing_type: "Housing type",
 };
 
-function describe(c: Condition): string {
+export function describe(c: Condition): string {
   const label = FIELD_LABELS[c.field] ?? c.field;
   const isMoney = c.field.endsWith("_sgd");
   const v = Array.isArray(c.value)
@@ -354,7 +354,7 @@ export function clusterOnly(a: AwardRecord): boolean {
 const nationalitySkipped = (labels: string[], p: StudentProfile) =>
   p.citizenship === "International Student" && !p.nationality && labels.every((l) => parseCitizenship(l).kind !== "unknown");
 
-interface Evaluation {
+export interface Evaluation {
   result: MatchResult;
   hiddenBy: OptionalField[]; // non-empty = left out because the student skipped these optional questions
 }
@@ -401,7 +401,7 @@ export function needBased(a: AwardRecord, moe?: MoeTiers | null): boolean {
 const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
   tier?.tier && moe ? (moe.need_score_by_tier[String(tier.tier)] ?? 0) : 0;
 
-function evaluate(
+export function evaluate(
   a: AwardRecord,
   p: StudentProfile,
   pci: number | null,

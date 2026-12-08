@@ -1,12 +1,15 @@
-import type { AwardRecord, MatchStatus } from "./types";
+import type { AwardRecord, MatchResult, MatchStatus } from "./types";
 import { TODAY } from "./mockMatch";
+import { yearlyAmount } from "./ranking";
 
 export function formatAmount(a: AwardRecord): string {
   const amt = a.amount;
   if (!amt) return "Amount not stated";
   if (amt.value == null) {
     if (amt.basis === "tuition_based") return "Covers tuition fees";
-    return amt.note ? "Varies" : "Amount not stated";
+    if (!amt.note) return "Amount not stated";
+    if (/does not publish/i.test(amt.note)) return a.institution === "ANY" ? "Set by the provider" : `Set by ${a.institution}, based on need`;
+    return /\btier\b/i.test(amt.note) ? "Depends on your income tier" : "Depends on financial need";
   }
   const v = `S$${amt.value.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
   const basis: Record<string, string> = {
@@ -33,9 +36,9 @@ export function deadlineState(a: AwardRecord): { state: DeadlineState; label: st
 }
 
 export const STATUS_TEXT: Record<MatchStatus, string> = {
-  likely_meets: "Likely meets known criteria",
-  needs_info: "Needs more info",
-  does_not_meet: "Doesn't meet",
+  likely_meets: "Likely eligible",
+  needs_info: "Possible match",
+  does_not_meet: "Not eligible",
 };
 
 export function institutionLabel(a: AwardRecord): string {
@@ -61,3 +64,39 @@ export const FIELD_NAMES: Record<string, string> = {
   stacking: "Combining with other awards",
   required_documents: "Documents",
 };
+
+/** The award's own document list, or a general one when its page doesn't list any. */
+export function documentsFor(award: AwardRecord): { docs: string[]; general: boolean } {
+  if (award.required_documents?.length) return { docs: award.required_documents, general: false };
+  return {
+    general: true,
+    docs: [
+      "NRIC or passport (you show it to the university, never to Scholaria)",
+      "Household income documents for everyone in your household (e.g. payslips, CPF statements)",
+      "Latest academic results",
+      ...(award.type === "scholarship" ? ["CCA, leadership and volunteering records", "Personal statement or essay"] : []),
+    ],
+  };
+}
+
+/**
+ * The likely-meets awards in a list, and the one that publishes the biggest amount (by yearly value).
+ * Amounts are never added up: few records say whether awards can be combined.
+ */
+export function biggestAward(
+  rows: MatchResult[],
+  awards: Record<string, AwardRecord>,
+): { likely: number; biggest: AwardRecord | null } {
+  const likely = rows.filter((r) => r.status === "likely_meets");
+  let biggest: AwardRecord | null = null;
+  let best = -1;
+  for (const r of likely) {
+    const a = awards[r.award_id];
+    const v = a ? yearlyAmount(a) : null;
+    if (v != null && v > best) {
+      best = v;
+      biggest = a;
+    }
+  }
+  return { likely: likely.length, biggest };
+}

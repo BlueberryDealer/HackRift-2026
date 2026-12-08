@@ -1,0 +1,1777 @@
+{
+  "generated": "2026-12-08",
+  "rule": "Fixes from the 2026-12-08 accuracy spot check (docs/spot_check.md): SUTD amounts, income limits and bonds re-read from the live pages, SIT Opportunity bond, SMU government-bursary limits, Octava income limit.",
+  "patches": [
+    {
+      "id": "sutd-am-family-capital-foundation-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "PCI ≤S$2,500",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-anthonia-leonardo-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-anthonia-leonardo-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-bo-rui-foundation-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-bo-rui-foundation-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-cheng-hong-siang-tng-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-cheng-hong-siang-tng-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "per capita income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-cse-global-engineering-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 6000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$6,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-cse-global-engineering-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<",
+        "value": 2250.0
+      },
+      "evidence": "Per Capita Income of less than S$2,250",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-decision-science-agency-sutd-study-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-decision-science-agency-sutd-study-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<",
+        "value": 2250.0
+      },
+      "evidence": "Per Capita Income of less than S$2,250",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-deutsche-bank-study-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-deutsche-bank-study-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and less",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-gea-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-henry-and-hailey-qian-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-irene-tan-liang-kheng-empowerment-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-lions-community-service-foundation-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2250.0
+      },
+      "evidence": "PCI of S$2,250 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-loo-geok-eng-foundation-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 6000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$6,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-paul-ma-kah-woh-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-paul-ma-kah-woh-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-tsang-yam-pui-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mapletree-tsang-yam-pui-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-rqam-study-grant",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 5000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$5,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-rqam-study-grant",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-shree-lakshminarayan-temple-sutd-bursary-grant",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 3000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$3,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-shree-lakshminarayan-temple-sutd-bursary-grant",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "PCI of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sing-lun-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 6500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$6,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-singapore-leong-khay-huay-kuan-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 3000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$3,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-singapore-leong-khay-huay-kuan-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sm-jaleel-foundation-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-soh-bin-seng-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sri-gnanananda-giri-peetam-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 4000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$4,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sri-gnanananda-giri-peetam-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2250.0
+      },
+      "evidence": "Per Capita Income of S$2,250 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sutd-malaysian-community-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sutd-alumni-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sutd-alumni-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sutd-bursary-iii",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sutd-study-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tak-bursary-programme",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tan-kong-piat-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 5000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$5,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tan-kong-piat-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tan-wu-hao-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tan-wu-hao-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2250.0
+      },
+      "evidence": "Per Capita Income of S$2,250 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-the-ngee-ann-kongsi-bursary",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 6000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$6,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-the-ngee-ann-kongsi-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-thekchen-choling-singapore-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-tian-kong-kancanarama-buddhist-temple-sutd-bursary",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-von-lee-yong-miang-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-von-lee-yong-miang-sutd-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-worldwide-hotels-choo-chong-ngen-bursary-award",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-yangzheng-foundation-study-award",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7500.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,500 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-aga-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-amp-lbkm-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-azimuth-labs-sutd-scholarship-asd",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-azimuth-labs-sutd-scholarship-asd",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income is not more than S$2,500",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-azimuth-labs-sutd-scholarship-csd",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-azimuth-labs-sutd-scholarship-csd",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "Per Capita Income is not more than S$2,500",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-buddha-tooth-relic-temple-and-museum-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15750.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,750 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-c-w-services-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-ensign-infosecurity-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-hermes-epitek-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15750.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,750 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-hokkien-foundation-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-hokkien-foundation-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2250.0
+      },
+      "evidence": "Per Capita Income of S$2,250 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-keppel-care-foundation-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-kewalram-chanrai-group-scholarship-for-women",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-kkh-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-low-ming-wah-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-low-ming-wah-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<",
+        "value": 2250.0
+      },
+      "evidence": "per capita income of less than S$2,250",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-meiban-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-michael-john-vince-slade-shipping-far-east-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-mr-and-mrs-tan-tuck-meng-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-paypal-sutd-women-luminaries-programme",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 12000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$12,000 per annum",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-prima-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-regent-group-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-rock-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-sing-lun-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-singapore-chinese-chamber-of-commerce-foundation-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-singtel-sutd-women-in-tech-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-temasek-foundation-g-muthukumarasamy-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-temasek-foundation-rks-nachiappan-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 7000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$7,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-the-ngee-ann-kongsi-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-wilmar-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-yangzheng-foundation-sutd-scholarship",
+      "file": "sutd_awards.json",
+      "field": "amount",
+      "status": "found",
+      "value": {
+        "value": 15000.0,
+        "currency": "SGD",
+        "basis": "per_year",
+        "note": null
+      },
+      "evidence": "valued at S$15,000 per academic year",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: amount below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sutd-singapore-international-chamber-of-commerce-sicc-asean-internship-programme",
+      "file": "sutd_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 2500.0
+      },
+      "evidence": "PCI (Per Capital Income) of S$2,500 and below",
+      "confidence": 0.85,
+      "warnings": [
+        "re-checked against the live SUTD page on 2026-12-08 (spot-check follow-up)"
+      ],
+      "remove_warnings": [
+        "needs info: eligibility below confidence gate or missing evidence"
+      ]
+    },
+    {
+      "id": "sit-sit-opportunity-bursary",
+      "file": "sit_awards.json",
+      "field": "bond_years",
+      "status": "found",
+      "value": 0,
+      "evidence": "This one-time Award is tenable for one academic year only. No bond is required of the recipient. (SIT shared terms and conditions, Donated Awards)",
+      "confidence": 0.8,
+      "warnings": [
+        "bond from SIT's shared terms for donated awards, checked 2026-12-08"
+      ]
+    },
+    {
+      "id": "smu-arunachalam-alamelu-bursary",
+      "file": "smu_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "any": [
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 3000
+          },
+          {
+            "field": "ghi_monthly_sgd",
+            "op": "<=",
+            "value": 12000
+          }
+        ]
+      },
+      "evidence": "with gross monthly household per capita income in accordance with prevailing limit to qualify for government bursaries",
+      "confidence": 0.75,
+      "warnings": [
+        "income limit set to the current MOE bursary limit (PCI <= S$3,000 or GHI <= S$12,000), which the page refers to; checked 2026-12-08"
+      ]
+    },
+    {
+      "id": "smu-karim-family-foundation-scholarship",
+      "file": "smu_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "value": {
+        "any": [
+          {
+            "field": "pci_monthly_sgd",
+            "op": "<=",
+            "value": 3000
+          },
+          {
+            "field": "ghi_monthly_sgd",
+            "op": "<=",
+            "value": 12000
+          }
+        ]
+      },
+      "evidence": "not exceeding the gross monthly household per capita income in accordance with the prevailing income level for government-funded bursaries",
+      "confidence": 0.75,
+      "warnings": [
+        "income limit set to the current MOE bursary limit (PCI <= S$3,000 or GHI <= S$12,000), which the page refers to; checked 2026-12-08"
+      ]
+    },
+    {
+      "id": "suss-octava-foundation-study-awards",
+      "file": "suss_awards.json",
+      "field": "eligibility",
+      "status": "found",
+      "expect": {
+        "field": "pci_monthly_sgd",
+        "op": "<=",
+        "value": 1100
+      },
+      "value": {
+        "field": "pci_monthly_sgd",
+        "op": "<",
+        "value": 3000
+      },
+      "evidence": "Monthly household per capita income (PCI) of less than S$3,000",
+      "confidence": 0.85,
+      "warnings": [
+        "income limit corrected from PCI <= S$1,100 after re-checking the live page on 2026-12-08"
+      ]
+    }
+  ]
+}

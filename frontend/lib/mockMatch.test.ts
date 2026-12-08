@@ -388,3 +388,25 @@ describe("MOE government bursary tiers (data/moe_bursary_tiers.json)", () => {
     expect(t1).toBeGreaterThan(t3);
   });
 });
+
+describe("GPA lifts merit awards in the ranking, never their status", () => {
+  const merit = award({ institution: "ANY", merit_requirements: ["talented"] });
+  const gpaFactors = (p: StudentProfile) => {
+    const r = mockMatch(p, [merit], CLUSTERS).results[0];
+    return { status: r.status, score: r.score, labels: (r.rank_factors ?? []).filter((f) => f.label.includes("GPA")).map((f) => f.label) };
+  };
+  it.each([
+    [4.27, null, "SIT", "Strong GPA for merit awards"],
+    [3.4, null, "SMU", "Strong GPA for merit awards"],
+    [3.9, 5, "NUS", "Above-average GPA for merit awards"],
+    [3.0, 5, "SIT", null],
+    [3.4, 4, "SIT", "Strong GPA for merit awards"],
+  ] as const)("gpa %s on scale %s at %s", (gpa, scale, uni, label) => {
+    const withGpa = gpaFactors(student({ university: uni, gpa, gpa_scale: scale }));
+    const without = gpaFactors(student({ university: uni }));
+    expect(withGpa.status).toBe("needs_info");
+    expect(without.status).toBe("needs_info");
+    expect(withGpa.labels).toEqual(label ? [label] : []);
+    expect(withGpa.score > without.score).toBe(!!label);
+  });
+});

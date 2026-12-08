@@ -54,6 +54,8 @@
 .d-thumb { display: grid; place-items: center; font: 500 11px/1 var(--font-mono); color: #232323; }
 @media (max-width: 639px) { .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 104px; } }
 @media (max-width: 1023px) { .hero__art > .ly-piece--note { left: var(--s-4); bottom: var(--s-4); width: 270px; } }
+/* from 1024 to 1279px the mock sits in a narrow half column: drop its sidebar and amounts so award names keep their room */
+@media (min-width: 1024px) and (max-width: 1279px) { .ly-piece--main .d-win__body { grid-template-columns: minmax(0, 1fr); } .ly-piece--main .d-side { display: none; } .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 104px; } .ly-piece--main .d-row .num { display: none; } }
 
 /* app-frame (sections-library.md): the award list beside the open award's source page */
 .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
@@ -180,10 +182,10 @@
             </div>
             <div class="d-main">
               <div class="d-main__head"><h4>Your awards</h4><span class="d-btn">Edit answers</span></div>
-              <div class="d-tabs"><span class="is-on">Top five</span><span>Likely 120</span><span>Needs info 16</span></div>
+              <div class="d-tabs"><span class="is-on">Top five</span><span>124 likely</span><span>47 need info</span></div>
               <div class="d-rows">
                 <div class="d-row"><span class="d-thumb" style="background:#d9f5e4">SYN</span><div><b>SYNthesize Bursary</b><small>Only for your programme</small></div><span class="num">S$5,000</span><span class="d-chip">Likely meets</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#e9e4d6">AMP</span><div><b>AMPxSIT Tech Bursary</b><small>For your course cluster</small></div><span class="num">Varies</span><span class="d-chip">Likely meets</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#e9e4d6">AMP</span><div><b>AMPxSIT Tech Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely meets</span></div>
                 <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">OCBC</span><div><b>OCBC SIT Scholarship</b><small>SIT · no bond</small></div><span class="num">S$11,000</span><span class="d-chip">Likely meets</span></div>
                 <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">KS</span><div><b>Kampung Spirit Fund Scholarship</b><small>For your course cluster</small></div><span class="num">S$10,000</span><span class="d-chip">Likely meets</span></div>
                 <div class="d-row"><span class="d-thumb" style="background:#f0e2c8">SNU</span><div><b>Sang Nila Utama Scholarship</b><small>Selected on merit</small></div><span class="num">S$15,000</span><span class="d-chip d-chip--low">Needs info</span></div>

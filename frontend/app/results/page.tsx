@@ -90,7 +90,7 @@ export default function ResultsPage() {
               .filter(Boolean)
               .join(" · ")}
           </p>
-          <p className="text-muted">
+          <p className="text-muted line-clamp-2 sm:line-clamp-none">
             {profile.programme ?? "Programme not given"} · PCI{" "}
             {data.pci_monthly_sgd != null ? `S$${data.pci_monthly_sgd.toLocaleString("en-SG", { maximumFractionDigits: 0 })}/month` : "unknown"}
           </p>
@@ -108,17 +108,6 @@ export default function ResultsPage() {
           </Link>
         </div>
       </div>
-
-      <MoeTierLine tier={data.moe_tier ?? null} />
-
-      {hidden > 0 && (
-        <p className="text-sm text-muted">
-          {hidden} award{hidden === 1 ? " is" : "s are"} hidden because you skipped optional questions: {skippedQuestions}.{" "}
-          <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if they fit.
-        </p>
-      )}
-
-      {noDeadline && <WhenToApply university={profile.university} />}
 
       <AiStatus state={aiState} data={data} note={aiNote} />
 
@@ -169,6 +158,20 @@ export default function ResultsPage() {
         {top.map((r, i) => (
           <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} hideUnknownDeadline={noDeadline} />
         ))}
+      </section>
+
+      <section aria-label="Before you apply" className="space-y-3 rounded-2xl border border-line p-4 sm:p-5">
+        <h2 className="font-semibold">Before you apply</h2>
+        <MoeTierLine tier={data.moe_tier ?? null} />
+
+        {hidden > 0 && (
+          <p className="text-sm text-muted">
+            {hidden} award{hidden === 1 ? " is" : "s are"} hidden because you skipped optional questions: {skippedQuestions}.{" "}
+            <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if they fit.
+          </p>
+        )}
+
+        {noDeadline && <WhenToApply university={profile.university} />}
       </section>
 
       {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} hideUnknownDeadline={noDeadline} />}

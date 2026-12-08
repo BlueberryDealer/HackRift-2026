@@ -14,10 +14,25 @@ const INTERNAL = [
   /summarising (web )?fetch/i,
   /^source states only/i,
   /^programmes still unknown/i,
+  /re-checked against the live/i,
+  /spot-check/i,
+  /^merit_requirements from /i,
+  /^income (cap|limit) (=|set to|corrected)/i,
+  /^income test is .*not encoded/i,
+  /^bond from /i,
+  /^scheme page says /i,
+  /^all SUSS full-time schemes sit/i,
+  /^multi-year tenure on the page differs/i,
+  /^older brochure edition/i,
+  /^page has placeholder text/i,
+  /\bthe form (has|needs) no\b/i,
+  /^provider inferred/i,
+  /^'since academic year/i,
 ];
 
 // Plain-English versions of common notes that matter to students but are written for the team.
 const REWRITE: [RegExp, string][] = [
+  [/^academic_year .* looks out of date/i, "The page describes an earlier academic year, so details may change for the next cycle."],
   [/^need-based .*no income cap is stated/i, "For students in financial need, but the page gives no income limit. The university decides who qualifies."],
   [/^amount not published/i, "The amount isn't published."],
   [/^page says 'selected' programmes/i, "Only for selected programmes, which the page doesn't name. Ask the financial aid office."],

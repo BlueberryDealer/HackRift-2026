@@ -50,7 +50,5 @@ export function TypeBadge({ award }: { award: AwardRecord }) {
 export function ReviewBadge({ award }: { award: AwardRecord }) {
   return award.review_status === "approved" ? (
     <span className={`${base} bg-ok-bg text-ok`}>Checked by team</span>
-  ) : (
-    <span className={`${base} bg-surface-2 text-muted`}>Not yet checked by team</span>
-  );
+  ) : null;
 }

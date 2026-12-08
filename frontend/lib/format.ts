@@ -7,7 +7,9 @@ export function formatAmount(a: AwardRecord): string {
   if (!amt) return "Amount not stated";
   if (amt.value == null) {
     if (amt.basis === "tuition_based") return "Covers tuition fees";
-    return amt.note ? "Varies" : "Amount not stated";
+    if (!amt.note) return "Amount not stated";
+    if (/does not publish/i.test(amt.note)) return a.institution === "ANY" ? "Set by the provider" : `Set by ${a.institution}, based on need`;
+    return /\btier\b/i.test(amt.note) ? "Depends on your income tier" : "Depends on financial need";
   }
   const v = `S$${amt.value.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
   const basis: Record<string, string> = {

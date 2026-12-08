@@ -103,13 +103,8 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
                     {quote && (
                       <blockquote className="border-l-2 border-accent pl-3 text-xs text-muted italic">“{quote}”</blockquote>
                     )}
-                    {conf != null && (
-                      <div className="flex items-center gap-2 text-xs text-muted" title="How confident the extraction was for this field">
-                        <span className="h-1.5 w-20 rounded-full bg-surface-2 overflow-hidden">
-                          <span className={`block h-full ${conf >= 0.6 ? "bg-ok" : "bg-info"}`} style={{ width: `${Math.round(conf * 100)}%` }} />
-                        </span>
-                        {Math.round(conf * 100)}% confidence{conf < 0.6 && " · treated as unknown"}
-                      </div>
+                    {conf != null && conf < 0.6 && (
+                      <p className="text-xs text-info">The page is unclear here, so Scholaria treats this as unknown.</p>
                     )}
                   </dd>
                 </div>

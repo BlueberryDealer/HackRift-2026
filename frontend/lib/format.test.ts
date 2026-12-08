@@ -37,3 +37,13 @@ describe("documentsFor", () => {
     expect(s.docs.length).toBe(b.docs.length + 2);
   });
 });
+
+describe("formatAmount without a fixed value", () => {
+  const noted = (note: string, institution = "SIT") =>
+    ({ institution, amount: { value: null, currency: "SGD", basis: null, note } }) as unknown as AwardRecord;
+  it("says who sets an unpublished amount instead of 'Varies'", () => {
+    expect(formatAmount(noted("SIT does not publish bursary amounts"))).toBe("Set by SIT, based on need");
+    expect(formatAmount(noted("Tier 1 S$6,300; Tier 2 S$5,250", "ANY"))).toBe("Depends on your income tier");
+    expect(formatAmount(noted("need-assessed; from S$1,500", "NUS"))).toBe("Depends on financial need");
+  });
+});

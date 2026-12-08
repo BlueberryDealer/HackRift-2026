@@ -2,7 +2,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { normaliseCluster } from "./mockMatch";
-import { UNIVERSITIES, type AwardRecord, type FormOptions, type MoeTiers, type ProgrammeClusters, type University } from "./types";
+import { UNIVERSITIES, type AwardRecord, type FormOptions, type MoeTiers, type ProgrammeClusters, type RankingRules, type University } from "./types";
 
 // Draft only: reads the JSON files in /data directly. The database Mowli is building
 // follows the same shape, so this file is the only thing to replace later.
@@ -53,6 +53,20 @@ let moeCache: MoeTiers | null = null;
 export function getMoeTiers(): MoeTiers {
   moeCache ??= JSON.parse(readFileSync(path.join(DATA_DIR, "moe_bursary_tiers.json"), "utf-8")) as MoeTiers;
   return moeCache;
+}
+
+let rulesCache: Partial<RankingRules> | null = null;
+
+/** The points used to rank awards (data/ranking_rules.json, shared with the backend). Read on every call in
+ *  development, so you can change a number and re-run a search without restarting. */
+export function getRankingRules(): Partial<RankingRules> | null {
+  if (rulesCache && process.env.NODE_ENV === "production") return rulesCache;
+  try {
+    rulesCache = JSON.parse(readFileSync(path.join(DATA_DIR, "ranking_rules.json"), "utf-8")) as Partial<RankingRules>;
+  } catch {
+    rulesCache = null;
+  }
+  return rulesCache;
 }
 
 export function getAward(id: string): AwardRecord | undefined {

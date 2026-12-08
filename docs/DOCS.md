@@ -1,14 +1,22 @@
 # Scholaria: Project Documentation
 
-Contents: [Problem and users](#1-problem-and-users) · [Existing solutions](#2-existing-solutions) · [Architecture](#3-architecture) · [AI design](#4-ai-design-and-why-its-meaningful) · [Data pipeline](#5-data-pipeline) · [Key decisions](#6-key-decisions) · [Limitations](#7-limitations) · [Impact evidence](#8-impact-evidence) · [Next steps](#9-next-steps) · [Demo video script](#appendix-demo-video-script-2-3-min)
+Contents: [Problem and users](#1-problem-and-users) · [Existing solutions](#2-existing-solutions) · [Architecture](#3-architecture) · [AI design](#4-ai-design-and-why-its-meaningful) · [Data pipeline](#5-data-pipeline) · [Key decisions](#6-key-decisions) · [Limitations](#7-limitations) · [Impact evidence](#8-impact-evidence) · [Next steps](#9-next-steps) · [Demo script](#appendix-demo-script-3-min-live-or-recorded)
 
 ## 1. Problem and users
 
 **Who it's for:** undergraduates at Singapore's six autonomous universities (NUS, NTU, SMU, SUTD, SIT, SUSS), especially students from lower-income households and first-generation students who don't know what to search for.
 
-**The problem:** 2,000+ awards (SIT alone has about 330-350), each with different criteria (PCI caps, citizenship, course, year, race for community bursaries), deadlines and bonds, spread across many pages. Students give up or apply only to the awards they've heard of.
+**The problem:** financial aid is spread across hundreds of separate pages, each with its own criteria (per capita income caps, citizenship, programme, year, race for community bursaries), deadlines and bonds. Students give up, or apply only to the awards they've heard of.
 
-TODO: 2-3 survey findings that confirm the problem (see section 8).
+What our own data shows (collected 8 Oct to 7 Dec 2026):
+- **515 awards** across six universities plus national schemes; **SIT alone lists 317**.
+- Only **130** give a dollar amount and only **16** publish an application deadline.
+- 296 bursaries state no income limit, and most scholarships are judged on merit, so a student can't tell from the page whether to apply.
+
+Survey (5 students so far; details in section 8):
+- 3 of 5 aren't sure they got every award they qualified for; one found out about a scholarship they met only after it closed.
+- 2 of 5 found at least one award only through a link a senior or coursemate sent them.
+- One gave up after 40 minutes because they couldn't work out how to count household income.
 
 ## 2. Existing solutions
 
@@ -19,7 +27,7 @@ TODO: 2-3 survey findings that confirm the problem (see section 8).
 | University portals | Each uni's own award list | One uni at a time, inconsistent formats, no ranking |
 | **Scholaria** | Checks eligibility for you across all six unis, ranks a top 5, explains and coaches | |
 
-TODO: verify the gaps above against each site before submission.
+_Checked against each site before submission: confirm the gaps above are still true on the day._
 
 ## 3. Architecture
 
@@ -29,60 +37,64 @@ flowchart LR
     P[Award web pages] --> X[Messy-page extraction<br/>Claude Sonnet 5.5]
     X --> J[Typed field classification<br/>TypeSafe AI Jev<br/>Claude fallback]
     J --> V{Per-field confidence<br/>+ source quote}
-    V -->|high| DB[(SQLite awards.db)]
-    V -->|low| F[Flagged for review] --> DB
+    V --> D[(data/*_awards.json<br/>+ awards.db)]
+    PT[Merge-safe patches] --> D
   end
   subgraph App
     U[Student: one-page form] --> FE[Next.js frontend]
-    FE --> API[FastAPI]
-    API --> PCI[PCI calculator]
-    PCI --> R[Deterministic eligibility rules]
-    DB --> R
-    R --> S[Weighted scoring<br/>fit, amount, deadline, bond]
-    S --> T5[Top 5 award IDs]
-    T5 --> LG[Claude agents<br/>Pydantic structured outputs]
-    LG --> ADV[Advisor]
-    LG --> CO[Application Coach]
-    LG -.stretch.-> ST[Stacking advisor<br/>NetworkX graph]
-    ADV & CO & ST --> IDV[Award ID validation]
-    IDV --> FE
+    FE --> API[FastAPI /api/match]
+    FE -. backend down .-> MM[Built-in matcher<br/>same rules]
+    API --> PCI[PCI + MOE tier]
+    PCI --> R[Eligibility rules<br/>likely / needs info / doesn't meet]
+    D --> R
+    R --> RK[Rule-based ranking<br/>data/ranking_rules.json]
+    RK --> T5[Top 5 per tab + rank factors]
+    T5 --> AI[Claude: explain only<br/>structured output, cached]
+    AI --> VAL[Code checks IDs and quotes]
+    VAL --> FE
   end
 ```
 
-TODO: short walk-through of one request end to end (form submit to response, with timings).
+**One request, end to end:** the form saves the profile in the browser tab (sessionStorage, never the URL) and posts it to `/api/match`. The rules check all 515 awards and rank them in well under a second, and the results page shows them straight away. If the backend has an API key, a second request asks Claude to explain the top 5 of each tab; the explanations replace the rule-only text a few seconds later. Nothing about the student is stored or logged.
 
 ## 4. AI design and why it's meaningful
 
-- **Extraction (offline):** turns 2,000+ unstructured award pages into structured records. Without it, covering all six unis in a hackathon isn't possible. This is where AI does work a human team can't do at this scale.
-- **Advisor agent:** explains *why* each award fits this student, quotes and links the source, flags bonds and catches.
-- **Application Coach:** document checklist, deadlines, essay angles and feedback on drafts.
-- *(Stretch)* **Stacking advisor:** reasons over the knowledge graph about which awards can be combined.
+- **Extraction (offline):** turned hundreds of unstructured award pages into 515 structured records, each field with a source quote and a confidence score. Without it, covering six universities in a hackathon isn't possible. This is where AI does work a human team can't do at this scale.
+- **Advisor (live, optional):** one Claude call per search reviews the top 5 of each results tab. For each pick it judges the soft criteria (e.g. "selected programmes", preferences) against the profile, writes a 1-2 sentence reason, and notes one caveat. It also re-reads the stored evidence for any hard rule the code missed.
+- **Application Coach:** document checklist, timing and essay angles on each award page. Built from the record with templates today; the slot is ready for an AI version.
+- **Rule-based explanations:** every card also explains its rank from the ranking rules, so explanations work with no API key at all.
 
 **Guardrails ("AI picks, code validates"):**
-- The LLM never decides eligibility or ranking. Rules and a formula do, so results are reproducible and explainable.
+- The LLM never decides eligibility or ranking. Rules and the points in `data/ranking_rules.json` do, so results are reproducible and explainable. (`AI_REORDER=1` lets the AI reorder within a status, for comparison only.)
+- The AI can only move an award *down* to "needs more info", and only when its quote is found word for word in that award's stored evidence. It can never mark an award eligible.
+- Race, gender and raw income are never sent to the AI. The student's free-text notes go through the Jev guardrail first when `TYPESAFE_API_KEY` is set.
 - Agents only receive award IDs from code, and every ID they mention is validated against the database before display.
 - Extracted fields carry a confidence score and a source quote; low-confidence fields show as "needs info" instead of guessing.
 
-TODO: prompt design notes, model settings, cost per request.
+**Model settings:** `claude-sonnet-5-5`, structured output (Pydantic), effort `low`, one call per search, LRU-cached by profile and shortlist, 60 s timeout with fallback to the rule-only explanations. Shortlist: top 5 per tab (`RERANK_PER_TAB`).
 
 ## 5. Data pipeline
 
-1. **Collect:** TODO (scraper per uni, list of source URLs, date scraped).
+1. **Collect:** official university and agency pages, fetched politely (SIT pilot fetcher in `scripts/pilot_scrape.py`, the rest read in a browser), 8 Oct to 7 Dec 2026. Raw page text stays out of git (`data/raw/`).
 2. **Extract:** Claude Sonnet 5.5 reads each messy page and fills a Pydantic schema per award (structured output): name, provider, amount (value, currency, basis), PCI cap, citizenship, eligible courses/years, race (community bursaries only), deadline, bond, stacking rules, documents, source URL. Combined criteria are stored as AND/OR rule trees.
-3. **Classify + confidence gate:** TypeSafe AI's Jev model (a typed-decision model, no text generation) classifies fields into fixed types with a confidence score, for example citizenship category, course cluster, award type, bond yes/no. It sits behind one `FieldClassifier` interface with a Claude fallback, so the pipeline still runs without a Jev key. Each field keeps a supporting quote. Below threshold TODO → field set to unknown and the award flagged "needs info".
-4. **Store:** SQLite (`data/awards.db`). `null` = unknown, `["ANY"]` = explicitly unrestricted.
+3. **Classify + confidence gate:** TypeSafe AI's Jev model (a typed-decision model, no text generation) classifies fields into fixed types with a confidence score, for example citizenship category, course cluster, award type, bond yes/no. It sits behind one `FieldClassifier` interface with a Claude fallback, so the pipeline still runs without a Jev key. Each field keeps a supporting quote. Below 0.6 the field counts as unknown and the award shows "needs more info".
+4. **Store:** one JSON file per university in `data/`, loaded into SQLite (`data/awards.db`). `null` = unknown, `["ANY"]` = explicitly unrestricted. Corrections go in as merge-safe patches (`data/patches/`, `scripts/apply_field_patch.py`): they only fill empty fields and validate every record.
 5. **Graph (stretch):** NetworkX graph of awards, donors and criteria, built from SQLite.
 
-**Coverage table:** TODO
+**Coverage:** 4,620 extracted fields, **96.5%** at or above the 0.6 confidence gate.
 
-| Uni | Awards found | Extracted | Flagged |
-|---|---|---|---|
-| NUS | | | |
-| NTU | | | |
-| SMU | | | |
-| SUTD | | | |
-| SIT | | | |
-| SUSS | | | |
+| Source | Awards | Checked by the team | Still needs review | Amount known |
+|---|---|---|---|---|
+| National schemes (any uni) | 8 | 0 | 8 | 6 |
+| NUS | 16 | 6 | 10 | 15 |
+| NTU | 5 | 0 | 5 | 2 |
+| SMU | 45 | 23 | 22 | 44 |
+| SUTD | 115 | 4 | 111 | 3 |
+| SIT | 317 | 264 | 53 | 75 |
+| SUSS | 9 | 0 | 9 | 9 |
+| **Total** | **515** | **297** | **218** | **154** |
+
+"Amount known" includes awards that cover tuition fees without a dollar figure.
 
 ## 6. Key decisions
 
@@ -90,12 +102,12 @@ TODO: prompt design notes, model settings, cost per request.
 |---|---|---|
 | Rules + AI, not a trained model | No labelled outcome data; eligibility is rule-based by nature; must be explainable | Trained classifier/recommender |
 | No GNN (yet) | No outcome data to learn from; pitched as future work once outcomes are collected | GNN over the award graph |
-| No LLM in ranking | Reproducible, testable, auditable results | LLM-ranked results |
+| No LLM in ranking | Reproducible, testable, auditable results; weights in one file | LLM-ranked results (built, then switched off by default) |
 | One page, no sign-up | Lowest friction; no personal data stored | Accounts + profile |
 | Income + household size, PCI computed | Students rarely know their PCI; no document upload | Ask for PCI / upload payslips |
 | Race optional, used only for community bursaries | Inclusion and privacy | Required field |
 | All six autonomous unis | Bigger impact; made feasible by the extraction pipeline | SIT only |
-| SQLite, no hosted DB | Judges can run it locally with seed data | Hosted Postgres |
+| JSON + SQLite, no hosted DB | Judges can run it locally; the frontend alone works without the backend | Hosted Postgres |
 | Pydantic structured outputs, "AI picks, code validates IDs" | Agent output is typed; every award ID is checked against the DB before display | Free-text agent output; LangGraph orchestration (not needed for a fixed flow) |
 | Claude for extraction, Jev for typed classification | Claude handles messy pages; Jev gives typed answers with a confidence score for gating. One interface with a Claude fallback | Claude only |
 | Hand-written test cases, answers written before running | Catches rule bugs honestly; added progressively as rules are built | Large generated test set |
@@ -103,16 +115,32 @@ TODO: prompt design notes, model settings, cost per request.
 ## 7. Limitations
 
 - Extraction can be wrong; mitigated by confidence gating and source quotes, not eliminated.
-- Data is a snapshot (scraped TODO date); awards and deadlines change.
+- Data is a snapshot (8 Oct to 7 Dec 2026); awards and deadlines change.
 - "Likely meets" is not a guarantee; final decisions rest with each provider.
 - Interview, merit and essay-based criteria can't be fully checked by rules.
-- TODO: anything else found during testing.
+- 218 of 515 records haven't been checked by the team yet (shown with a "Not yet checked by our team" badge and a small ranking penalty).
+- Many SIT bursaries have identical records (no amount, no deadline, open to all programmes), so they tie in the ranking.
 
 ## 8. Impact evidence
 
-- **Survey:** 15-20 students. TODO: questions, results, key quotes.
-- **User tries:** 3-5 students use the app. TODO: awards found that they didn't know about, time taken vs. searching manually, feedback.
-- **Extraction quality:** TODO: share of fields above confidence threshold; spot-check notes.
+- **Survey (5 students, Dec 2026; small sample, add more if responses come in):**
+  - Questions: Have you applied? How did you find them? Roughly how long did it take? Did you later find out you'd qualified for one you missed? Would a one-page checker help?
+  - **Applied:** 3 of 5. One looked but never applied; one never looked ("I assumed scholarships were mainly for people with very high grades").
+  - **How they found awards:** 2 of 5 found at least one award only through a link a senior or coursemate sent; the others through school emails or searching online. One scrolls past school financial aid emails.
+  - **Time:** from under 10 minutes (with a direct link) to about two hours over several evenings comparing requirements and deadlines. One gave up after 40 minutes, unsure how to count household income.
+  - **Missed awards:** 1 of 5 found out after the deadline that they qualified for a scholarship; 2 don't know whether they qualified.
+  - **Would a one-page checker help:** 3 yes, 1 maybe ("without creating an account or entering my exact family income"), 1 probably not unless it showed other awards too.
+  - **What they asked for, and where Scholaria stands:**
+
+    | Asked for | In Scholaria |
+    |---|---|
+    | Which awards are still open, and when they close | Deadline badges and a "When to apply" line; only 16 of 515 awards publish a deadline |
+    | What documents to prepare before starting | Document checklist on every award page |
+    | What counts as household income, in plain English | Hint on the form ("Gross, before CPF, everyone in the household combined") |
+    | No account, no exact income | No account and nothing stored; income is needed for need-based awards but never saved or put in a URL |
+    | Other awards I could apply for too | Top 5 per tab plus the full list of other matches |
+- **User tries:** 3-5 students use the app. _Add: awards found that they didn't know about, time taken vs. searching manually, feedback._
+- **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 51 backend + 41 frontend, plus a parity test (TypeScript and Python agree on 515 awards × 80 profiles).
 
 ## 9. Next steps
 
@@ -120,20 +148,24 @@ TODO: prompt design notes, model settings, cost per request.
 - More institutions (polytechnics, ITE, private unis) and external scholarships.
 - Collect application outcomes, then train a GNN or recommender on them.
 - Scheduled re-scraping to keep data fresh.
-- TODO: multilingual support, partnership with uni financial aid offices.
+- Financial aid offices correct their own records through the patch files.
+- Stacking advisor: which awards can be combined.
 
 ---
 
-## Appendix: Demo video script (2-3 min)
+## Appendix: Demo script (3 min, live or recorded)
 
-| Time | Scene | What we show / say |
-|---|---|---|
-| 0:00-0:20 | Hook | A real student scenario (persona). "2,000+ awards across six unis. Most students check two." |
-| 0:20-0:40 | Problem | Scrolling through scattered uni pages and listing sites; survey stat. |
-| 0:40-1:20 | Form → top 5 | Fill the one-page form live; PCI calculated; top 5 with likely meets / needs info. |
-| 1:20-1:50 | Advisor | Explanation of one pick, source quote and link, bond flag. |
-| 1:50-2:15 | Coach | Checklist, deadline, essay angle feedback. *(Stacking/graph if built.)* |
-| 2:15-2:35 | How it's built | Architecture diagram; "AI picks, code validates"; extraction at scale. |
-| 2:35-3:00 | Impact + next | User-test results, survey numbers, next steps, team. |
+Before you start: run the frontend (and the backend with an API key if you want the AI text), open http://localhost:3000 in a fresh tab, browser zoom 100%.
 
-TODO: assign narrator and screen recorder; record by Wed 9 PM freeze.
+| Time | Scene | Click / show | Say |
+|---|---|---|---|
+| 0:00-0:20 | Hook | Landing page hero | "515 bursaries, grants and scholarships across six universities. SIT alone has 317. Only 16 publish a deadline. Most students check two." |
+| 0:20-0:35 | Problem | Survey slide (or an SIT award page) | "In our survey, 3 of 5 students weren't sure they got every award they qualified for. One found out about a scholarship after it closed. Two found an award only because a friend sent the link." |
+| 0:35-1:00 | The form | **Check my eligibility** → **Fill demo student** → point at the PCI line → **Show my top 5** | "One page, no sign-up. We work out per capita income and your MOE bursary tier for you." |
+| 1:00-1:30 | Top 5 | #1 card: "Ranked up for: Only for your programme…" → **Why this?** | "Every rank is explained: these points come from a rules file anyone can read, not from an AI." |
+| 1:30-1:50 | Honesty | **Scholarships** tab → Sang Nila Utama: "Needs more info" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match. Unknown is never eligible." |
+| 1:50-2:10 | Evidence | **Details & how to apply** on any card → criteria with quotes and confidence | "Every rule comes with the quote from the official page and a confidence score." |
+| 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 92 tests; the frontend and backend agree on 515 awards × 80 students." |
+| 2:35-3:00 | Impact + next | Slide | User-try numbers, next steps (polytechnics, reminders, aid offices editing their own data), team. |
+
+_Assign a narrator and a screen recorder; record a backup by the Wed 9 PM freeze and link it in the README._

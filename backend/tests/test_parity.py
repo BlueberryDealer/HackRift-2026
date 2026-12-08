@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pytest
 
-from scholaria.data import load_awards, moe_tiers, programme_clusters
+from scholaria.data import load_awards, moe_tiers, programme_clusters, ranking_rules
 from scholaria.models import StudentProfile
 from scholaria.rules.evaluator import match
 
@@ -46,7 +46,7 @@ def test_parity_with_frontend_matcher(tmp_path):
     awards = load_awards()  # fresh read, same files and order as the TS side
     assert len(profiles) == len(expected) == 80
     for i, (p, exp) in enumerate(zip(profiles, expected)):
-        got = match(StudentProfile(**p), awards, programme_clusters(), moe_tiers())
+        got = match(StudentProfile(**p), awards, programme_clusters(), moe_tiers(), ranking_rules())
         assert got["pci_monthly_sgd"] == exp["pci_monthly_sgd"], i
         assert got["moe_tier"] == exp["moe_tier"], i
         rows = [[r.award_id, r.status, r.score, digest(r.reasons, r.missing)] for r in got["results"]]

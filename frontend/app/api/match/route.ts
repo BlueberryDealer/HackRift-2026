@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getAwards, getMoeTiers, getProgrammeClusters } from "@/lib/awards";
+import { getAwards, getMoeTiers, getProgrammeClusters, getRankingRules } from "@/lib/awards";
 import { mockMatch } from "@/lib/mockMatch";
 import type { StudentProfile } from "@/lib/types";
 
@@ -33,5 +33,5 @@ export async function POST(req: Request) {
       console.warn(`backend unreachable (${(e as Error).message}); using the mock matcher`);
     }
   }
-  return NextResponse.json(mockMatch(profile, getAwards(), getProgrammeClusters(), getMoeTiers()));
+  return NextResponse.json(mockMatch(profile, getAwards(), getProgrammeClusters(), getMoeTiers(), getRankingRules()));
 }

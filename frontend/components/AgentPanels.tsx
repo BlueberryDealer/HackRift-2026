@@ -1,14 +1,43 @@
-// PREVIEW ONLY. These panels show where the Claude Advisor and Application Coach will appear.
-// The text is built from the award record with simple templates; swap the body for the
-// real agent response (validated award ids, structured output) once the backend serves it.
+// Explanation panels. Built from the award record and the rules engine's result (rank factors,
+// criteria met); when the backend's Claude step ran, its reason and soft-criteria judgements are added.
 import type { AwardRecord, MatchResult } from "@/lib/types";
-import { deadlineState, formatAmount } from "@/lib/format";
+import { deadlineState } from "@/lib/format";
 
-function PreviewTag() {
+function RulesTag() {
   return (
     <span className="rounded-full border border-line px-2 py-0.5 text-[10px] uppercase tracking-wide text-muted">
-      Preview · AI coming soon
+      From the published criteria
     </span>
+  );
+}
+
+const pts = (n: number) => `${n > 0 ? "+" : n < 0 ? "−" : ""}${Math.abs(n).toLocaleString("en-SG", { maximumFractionDigits: 1 })}`;
+
+/** "Why it's ranked here": every rule that moved this award up or down, with its points. */
+function RankWhy({ result }: { result: MatchResult }) {
+  const factors = (result.rank_factors ?? []).filter((f) => f.points !== 0).sort((x, y) => y.points - x.points);
+  const unknownAmount = (result.rank_factors ?? []).some((f) => f.label === "Amount not published");
+  if (!factors.length && !unknownAmount) return null;
+  return (
+    <div>
+      <p className="font-medium">Why it&apos;s ranked here</p>
+      <ul className="space-y-0.5">
+        {factors.map((f) => (
+          <li key={f.label} className="flex gap-2">
+            <span className={`w-10 shrink-0 text-right font-mono text-xs leading-5 ${f.points > 0 ? "text-ok" : "text-no"}`}>
+              {pts(f.points)}
+            </span>
+            <span>{f.label}</span>
+          </li>
+        ))}
+        {unknownAmount && (
+          <li className="flex gap-2 text-muted">
+            <span className="w-10 shrink-0 text-right font-mono text-xs leading-5">0</span>
+            <span>Amount not published, so it can&apos;t rank on value</span>
+          </li>
+        )}
+      </ul>
+    </div>
   );
 }
 
@@ -27,8 +56,8 @@ export function AdvisorPanel({ award, result }: { award: AwardRecord; result?: M
   return (
     <section className="rounded-xl border border-line bg-surface-2/60 p-4 space-y-2 text-sm">
       <div className="flex items-center justify-between gap-2">
-        <h4 className="font-semibold">Advisor</h4>
-        {ai ? <AiTag /> : <PreviewTag />}
+        <h4 className="font-semibold">Why this award</h4>
+        {ai ? <AiTag /> : <RulesTag />}
       </div>
       {ai && ai.soft_criteria.length > 0 && (
         <div>
@@ -56,13 +85,10 @@ export function AdvisorPanel({ award, result }: { award: AwardRecord; result?: M
           ))}
         </div>
       )}
-      <p>
-        <strong>{award.name}</strong>: {formatAmount(award)}
-        {award.provider ? `, funded by ${award.provider}` : ""}.
-      </p>
+      {result && <RankWhy result={result} />}
       {passes.length > 0 && (
         <div>
-          <p className="font-medium">Why it fits you</p>
+          <p className="font-medium">Criteria you meet</p>
           <ul className="list-disc pl-5 text-muted">
             {passes.map((x) => (
               <li key={x}>{x}</li>
@@ -114,7 +140,7 @@ export function CoachPanel({ award }: { award: AwardRecord }) {
     <section className="rounded-xl border border-line bg-surface p-4 space-y-3 text-sm">
       <div className="flex items-center justify-between gap-2">
         <h3 className="font-semibold">Application Coach</h3>
-        <PreviewTag />
+        <RulesTag />
       </div>
       <div>
         <h4 className="font-medium mb-1">Documents to prepare</h4>

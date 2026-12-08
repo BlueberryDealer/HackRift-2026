@@ -1,0 +1,22 @@
+{
+  "about": "Points used to rank awards that aren't ruled out. Read by backend/scholaria/rules/ranking.py and frontend/lib/ranking.ts (same maths). Change a number, restart, and compare with `python scripts/compare_ranking.py`. Every likely-meets award still ranks above every needs-info award; these points order awards within each group. Ties go to the higher yearly amount, then the award name.",
+  "status_base": { "likely_meets": 100, "needs_info": 50 },
+  "amount": {
+    "points_per_1000_a_year": 1,
+    "max_points": 25,
+    "covers_tuition": 20
+  },
+  "targeting": {
+    "programme": 12,
+    "course_cluster": 8,
+    "year_of_study": 4,
+    "own_university": 4,
+    "income_test_passed": 8
+  },
+  "need_tier": "Need-based awards with no income limit add need_score_by_tier from moe_bursary_tiers.json (Tier 1 = 10 points ... Tier 4 = 2.5).",
+  "bond_per_year": -5,
+  "deadline": { "open": 5, "closed": -15 },
+  "merit_competitive": -5,
+  "to_confirm": { "per_item": -3, "max_penalty": -15 },
+  "not_reviewed": -2
+}

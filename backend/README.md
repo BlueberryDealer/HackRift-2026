@@ -5,10 +5,10 @@ Rules decide eligibility. Claude only reranks and explains.
 ```
 POST /api/match?ai=true   profile JSON (frontend/lib/types.ts StudentProfile)
   1. rules engine   scholaria/rules/   every award -> likely meets / needs info / does not meet (no LLM)
-  2. formula rank   every likely meets above every needs info; then amount, bond, deadline, MOE need tier
+  2. rule rank      every likely meets above every needs info; then points from data/ranking_rules.json (rules/ranking.py)
   3. Claude step    scholaria/ai/      ONE batched call over the top 5 of each results tab (RERANK_PER_TAB):
                     - judges soft criteria (merit, "selected programmes", preferences) against the profile
-                    - reorders inside each status tier and writes a reason per pick
+                    - writes a reason per pick (order stays as ranked by the rules; AI_REORDER=1 lets it reorder within a tier)
                     - re-reads each award's stored evidence for hard rules the code missed
   4. code validates award ids not in the shortlist are dropped; statuses are never promoted;
                     likely meets -> needs info only if Claude's quote is found in the award's evidence

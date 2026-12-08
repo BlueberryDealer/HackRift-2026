@@ -66,6 +66,8 @@ export default function ResultsPage() {
   const shown = byTab[tab];
   const top = shown.slice(0, 5);
   const rest = shown.slice(5);
+  // Most awards don't publish a deadline: say so once, above the list, instead of on every card.
+  const noDeadline = top.filter((r) => !data.awards[r.award_id].application_deadline).length >= 3;
   const tabLabel = RESULT_TABS.find((t) => t.key === tab)!.label.toLowerCase();
   const { hidden, hidden_by_field } = data.counts;
   const skippedQuestions = Object.entries(hidden_by_field ?? {})
@@ -100,6 +102,8 @@ export default function ResultsPage() {
           <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if they fit.
         </p>
       )}
+
+      {noDeadline && <WhenToApply university={profile.university} />}
 
       <AiStatus state={aiState} data={data} note={aiNote} />
 
@@ -136,19 +140,17 @@ export default function ResultsPage() {
         </h2>
         {top.length === 0 && <p className="text-muted">No {tabLabel} matched. Try filling in more details.</p>}
         {top.map((r, i) => (
-          <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} />
+          <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} hideUnknownDeadline={noDeadline} />
         ))}
       </section>
 
-      {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} />}
+      {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} hideUnknownDeadline={noDeadline} />}
 
-      {data.engine === "mock" && (
-        <p className="text-xs text-muted">Results from the draft matcher. Ranking: every likely match first, then needs more info; within each, yearly amount, bond and deadline.</p>
-      )}
       <p className="text-xs text-muted">
-        Eligibility is decided by fixed rules from each award&apos;s official page. The AI only reorders awards within the same
-        status and explains them; it can move an award to &quot;needs more info&quot; when it quotes a rule from the source, but never the other way.
-        The provider makes the final decision.
+        Eligibility and ranking come from fixed rules applied to each award&apos;s official page: every likely match first,
+        then points for fit, amount, bond and deadline (open &quot;Why this?&quot; on any award to see them). The AI only
+        writes explanations. It can move an award to &quot;needs more info&quot; when it quotes a rule from the source, but
+        never the other way. The provider makes the final decision.
       </p>
     </Shell>
   );
@@ -163,6 +165,23 @@ const SKIPPED_LABELS: Record<string, string> = {
   course_cluster: "course cluster",
   gpa: "GPA",
 };
+
+// What each university publishes about its application window (from the award pages and FAS brochures).
+const APPLY_WINDOWS: Partial<Record<string, string>> = {
+  SIT: "SIT runs one financial aid window a year; the last one was 1 Jul to 31 Aug 2026. Most SIT awards don't publish their own deadline, so watch SIT's financial aid page for the next window.",
+};
+
+function WhenToApply({ university }: { university: string | null }) {
+  const text =
+    (university && APPLY_WINDOWS[university]) ??
+    "Most of these awards don't publish a deadline. Check each official page, or ask your university's financial aid office when applications open.";
+  return (
+    <p className="rounded-xl border border-line bg-surface-2/60 p-3 text-sm">
+      <span className="font-medium">When to apply: </span>
+      {text}
+    </p>
+  );
+}
 
 const sgd = (n: number) => `S$${n.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
 
@@ -205,7 +224,7 @@ function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; 
     return (
       <p className="text-sm text-muted flex items-center gap-2" role="status">
         <span aria-hidden className="inline-block size-2 rounded-full bg-accent animate-pulse" />
-        AI advisor is reading your top matches against their criteria…
+        AI advisor is writing explanations for your top matches…
       </p>
     );
   if (state === "off")
@@ -215,7 +234,7 @@ function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; 
   return (
     <div className="text-sm text-muted space-y-1" role="status">
       <p>
-        ✦ Ranked by the AI advisor ({ai.shortlist_size} best matches across both tabs reviewed{ai.cached ? ", cached" : ""})
+        ✦ Explanations by the AI advisor for your top {ai.shortlist_size} matches{ai.cached ? " (cached)" : ""}
         {ai.demoted ? `. ${ai.demoted} moved to “needs more info” because the source states a rule we hadn't checked.` : "."}
         {ai.guardrail === "checked" && " Explanations safety-checked by Jev."}
       </p>
@@ -232,13 +251,25 @@ function Shell({ children }: { children: React.ReactNode }) {
 const PAGE = 10;
 
 /** The awards after the top 5: split by status, searchable, shown ten at a time. */
-function MoreAwards({ rows, awards, label }: { rows: MatchResult[]; awards: Record<string, AwardRecord>; label: string }) {
+function MoreAwards({
+  rows,
+  awards,
+  label,
+  hideUnknownDeadline,
+}: {
+  rows: MatchResult[];
+  awards: Record<string, AwardRecord>;
+  label: string;
+  hideUnknownDeadline: boolean;
+}) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<"likely_meets" | "needs_info">(
     rows.some((r) => r.status === "likely_meets") ? "likely_meets" : "needs_info",
   );
   const [limit, setLimit] = useState(PAGE);
+  const likely = rows.filter((r) => r.status === "likely_meets").length;
+  const needs = rows.length - likely;
   const q = query.trim().toLowerCase();
   const matching = useMemo(
     () =>
@@ -262,22 +293,24 @@ function MoreAwards({ rows, awards, label }: { rows: MatchResult[]; awards: Reco
 
   return (
     <section className="space-y-4">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-expanded={open}
-        aria-controls="more-awards"
-        className="flex w-full items-center justify-between rounded-2xl border border-line bg-surface px-4 py-3 text-left font-semibold hover:bg-surface-2"
-      >
-        <span>
-          More {label} ({rows.length})
-          <span className="block text-xs font-normal text-muted">
-            {rows.filter((r) => r.status === "likely_meets").length} likely ·{" "}
-            {rows.filter((r) => r.status === "needs_info").length} need more info
-          </span>
-        </span>
-        <span aria-hidden className={`transition-transform ${open ? "rotate-180" : ""}`}>⌄</span>
-      </button>
+      <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5 space-y-3">
+        <div className="space-y-1">
+          <h2 className="font-serif text-xl font-semibold">Other {label} you could apply for</h2>
+          <p className="text-sm text-muted">
+            Your top 5 are above. These {rows.length} also passed the checks: {likely} likely meet the criteria and{" "}
+            {needs} need you to confirm something first. They&apos;re ranked the same way, so the best ones come first.
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setOpen((o) => !o)}
+          aria-expanded={open}
+          aria-controls="more-awards"
+          className="rounded-full border border-line px-4 py-2 text-sm font-medium hover:bg-surface-2"
+        >
+          {open ? "Hide the list" : `Show all ${rows.length}`}
+        </button>
+      </div>
 
       {open && (
         <div id="more-awards" className="space-y-4">
@@ -308,7 +341,7 @@ function MoreAwards({ rows, awards, label }: { rows: MatchResult[]; awards: Reco
                 setQuery(e.target.value);
                 setLimit(PAGE);
               }}
-              placeholder="Search by name or provider"
+              placeholder="Search these by name or provider"
               aria-label={`Search more ${label}`}
               className="field sm:ml-auto sm:max-w-xs"
             />
@@ -316,7 +349,7 @@ function MoreAwards({ rows, awards, label }: { rows: MatchResult[]; awards: Reco
 
           {visible.length === 0 && <p className="text-sm text-muted">No awards match &ldquo;{query}&rdquo;.</p>}
           {visible.map((r) => (
-            <AwardCard key={r.award_id} award={awards[r.award_id]} result={r} />
+            <AwardCard key={r.award_id} award={awards[r.award_id]} result={r} hideUnknownDeadline={hideUnknownDeadline} />
           ))}
 
           {filtered.length > limit && (

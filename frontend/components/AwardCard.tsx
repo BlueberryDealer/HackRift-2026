@@ -9,9 +9,24 @@ import { AdvisorPanel } from "./AgentPanels";
 
 const FIT_TEXT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit", weak: "Weak fit" } as const;
 
-export function AwardCard({ award, result, rank }: { award: AwardRecord; result: MatchResult; rank?: number }) {
+export function AwardCard({
+  award,
+  result,
+  rank,
+  hideUnknownDeadline = false,
+}: {
+  award: AwardRecord;
+  result: MatchResult;
+  rank?: number;
+  hideUnknownDeadline?: boolean;
+}) {
   const [open, setOpen] = useState(false);
   const fails = result.reasons.filter((r) => r.startsWith("✗"));
+  // The two rules that lifted it most, shown on the card itself; the full list is under "Why this?".
+  const lifts = (result.rank_factors ?? [])
+    .filter((f) => f.points > 0)
+    .sort((x, y) => y.points - x.points)
+    .slice(0, 2);
   return (
     <article className="rounded-2xl border border-line bg-surface p-4 sm:p-5 shadow-sm space-y-3">
       <div className="flex flex-wrap sm:flex-nowrap items-start gap-x-3 gap-y-1">
@@ -41,9 +56,15 @@ export function AwardCard({ award, result, rank }: { award: AwardRecord; result:
       </div>
 
       <div className="flex flex-wrap gap-1.5">
-        <DeadlineBadge award={award} />
+        <DeadlineBadge award={award} hideUnknown={hideUnknownDeadline} />
         <BondBadge award={award} />
       </div>
+
+      {lifts.length > 0 && result.status !== "does_not_meet" && (
+        <p className="text-sm text-muted">
+          <span className="font-medium text-ink">Ranked up for:</span> {lifts.map((f) => f.label).join(" · ")}
+        </p>
+      )}
 
       {result.ai && (
         <div className="rounded-xl bg-surface-2/60 p-3 text-sm space-y-1">

@@ -39,7 +39,17 @@ def pick(i, fit="good", **kw):
     return LLMPick(award_id=i, fit=fit, reason=f"Because {i}.", **kw)
 
 
-def test_reorders_within_tier_and_rejects_unknown_ids():
+def test_keeps_the_rule_order_by_default():
+    # Rules rank; Claude only explains. Its order is ignored unless AI_REORDER=1.
+    assert config.AI_REORDER is False
+    before = [r.award_id for r in match(student(), AWARDS)["results"]]
+    results, info = run(lambda s, u: RerankOutput(ranking=[pick("sit-d"), pick("sit-b"), pick("sit-a"), pick("sit-c")]))
+    assert info.used and [r.award_id for r in results] == before
+    assert all(r.ai and r.ai.reason for r in results)  # every pick still gets its explanation
+
+
+def test_reorders_within_tier_and_rejects_unknown_ids(monkeypatch):
+    monkeypatch.setattr(config, "AI_REORDER", True)
     seen = {}
 
     def call(system, user):
@@ -146,7 +156,8 @@ def test_guardrail_hook():
     assert all(r.ai is None for r in results)
 
 
-def test_shortlist_takes_the_top_of_each_tab():
+def test_shortlist_takes_the_top_of_each_tab(monkeypatch):
+    monkeypatch.setattr(config, "AI_REORDER", True)
     # 3 bursaries rank above 2 scholarships and a grant; with 2 per tab, both tabs still get reviewed
     awards = [
         award(id="sit-b1", type="bursary", amount={"value": 9000, "currency": "SGD", "basis": "per_year", "note": None}),
@@ -179,9 +190,9 @@ def test_shortlist_takes_the_top_of_each_tab():
     assert tabs["bursaries_grants"] == ["sit-b2", "sit-b1", "sit-g1"]
 
 
-def test_default_reviews_only_the_top_5_per_tab():
+def test_default_reviews_only_the_top_5_per_tab(monkeypatch):
     # Saves API credits: Claude (and Jev on its text) only see the 5 picks each tab shows.
-    assert config.RERANK_PER_TAB == 5
+    monkeypatch.setattr(config, "RERANK_PER_TAB", 5)  # whatever .env says
     awards = [award(id=f"sit-b{i}", type="bursary") for i in range(7)] + [award(id=f"sit-s{i}", type="scholarship") for i in range(7)]
     by_id = {a["id"]: a for a in awards}
     res = match(student(), awards)

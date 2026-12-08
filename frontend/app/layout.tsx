@@ -1,11 +1,24 @@
 import type { Metadata } from "next";
-import { Manrope, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import Link from "next/link";
 import "./globals.css";
 
-// Type dealt by taste-skill for the landing page (public/home.html): Manrope / JetBrains Mono.
-const text = Manrope({ variable: "--font-text-face", subsets: ["latin"] });
-const mono = JetBrains_Mono({ variable: "--font-mono-face", subsets: ["latin"], weight: ["400", "500"] });
+// Manrope / JetBrains Mono, the landing page's type (public/home.html). Self-hosted (latin, variable weight,
+// SIL OFL, see app/fonts) so `next build` never downloads from Google Fonts: that download made CI fail at random.
+const text = localFont({
+  src: "./fonts/manrope-latin-wght.woff2",
+  variable: "--font-text-face",
+  weight: "200 800",
+  display: "swap",
+  fallback: ["system-ui", "Segoe UI", "Helvetica", "Arial", "sans-serif"],
+});
+const mono = localFont({
+  src: "./fonts/jetbrains-mono-latin-wght.woff2",
+  variable: "--font-mono-face",
+  weight: "100 800",
+  display: "swap",
+  fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
+});
 
 export const metadata: Metadata = {
   title: "Scholaria: financial aid checker for Singapore university students",

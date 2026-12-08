@@ -1,6 +1,8 @@
 """The Claude step with a mocked model: no network, no key needed."""
 from __future__ import annotations
 
+import json
+
 import pytest
 
 from scholaria import config
@@ -175,3 +177,20 @@ def test_shortlist_takes_the_top_of_each_tab():
     tabs = {t: [i for i in ids if reranker.tab_of(by_id[i]) == t] for t in ("bursaries_grants", "scholarships")}
     assert tabs["scholarships"] == ["sit-s2", "sit-s1"]
     assert tabs["bursaries_grants"] == ["sit-b2", "sit-b1", "sit-g1"]
+
+
+def test_default_reviews_only_the_top_5_per_tab():
+    # Saves API credits: Claude (and Jev on its text) only see the 5 picks each tab shows.
+    assert config.RERANK_PER_TAB == 5
+    awards = [award(id=f"sit-b{i}", type="bursary") for i in range(7)] + [award(id=f"sit-s{i}", type="scholarship") for i in range(7)]
+    by_id = {a["id"]: a for a in awards}
+    res = match(student(), awards)
+    seen = {}
+
+    def call(system, user):
+        seen["ids"] = [a["award_id"] for a in json.loads(user)["shortlist"]]
+        return RerankOutput(ranking=[])
+
+    _, info = reranker.rerank(student(), res["pci_monthly_sgd"], res["results"], by_id, call=call, guardrail=NoGuardrail())
+    assert info.shortlist_size == 10 and len(seen["ids"]) == 10
+    assert sum(i.startswith("sit-b") for i in seen["ids"]) == 5 and sum(i.startswith("sit-s") for i in seen["ids"]) == 5

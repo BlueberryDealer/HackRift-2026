@@ -22,9 +22,11 @@ TODAY = os.getenv("SCHOLARIA_TODAY", "2026-12-07")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY") or None
 MODEL = os.getenv("MODEL", "claude-sonnet-5-5")
 AI_ENABLED = _bool("AI_ENABLED", True)
-# Claude reviews the top RERANK_PER_TAB awards of each results tab (bursaries & grants, scholarships)
-# in one call. RERANK_SHORTLIST (old name, a total) still works: it is split between the two tabs.
-RERANK_PER_TAB = int(os.getenv("RERANK_PER_TAB") or int(os.getenv("RERANK_SHORTLIST", "20")) // 2)
+# Claude (and the Jev checks on its text) reviews only the top RERANK_PER_TAB awards of each results tab
+# (bursaries & grants, scholarships): the top 5 the student sees, to save API credits. One call per search.
+# RERANK_SHORTLIST (old name, a total) still works if set: it is split between the two tabs.
+_legacy = os.getenv("RERANK_SHORTLIST")
+RERANK_PER_TAB = int(os.getenv("RERANK_PER_TAB") or (int(_legacy) // 2 if _legacy else 5))
 RERANK_EFFORT = os.getenv("RERANK_EFFORT", "low")  # low keeps the one rerank call fast
 RERANK_TIMEOUT_S = float(os.getenv("RERANK_TIMEOUT_S", "60"))
 RERANK_CACHE_SIZE = int(os.getenv("RERANK_CACHE_SIZE", "256"))

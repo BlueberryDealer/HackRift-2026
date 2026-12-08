@@ -1,16 +1,7 @@
-// PREVIEW ONLY. These panels show where the Claude Advisor and Application Coach will appear.
-// The text is built from the award record with simple templates; swap the body for the
-// real agent response (validated award ids, structured output) once the backend serves it.
+// Explanation panels. Built from the award record and the rules engine's result (rank factors,
+// criteria met); when the backend's Claude step ran, its reason and soft-criteria judgements are added.
 import type { AwardRecord, MatchResult } from "@/lib/types";
 import { deadlineState } from "@/lib/format";
-
-function PreviewTag() {
-  return (
-    <span className="rounded-full border border-line px-2 py-0.5 text-[10px] uppercase tracking-wide text-muted">
-      Preview · AI coming soon
-    </span>
-  );
-}
 
 function RulesTag() {
   return (
@@ -149,7 +140,7 @@ export function CoachPanel({ award }: { award: AwardRecord }) {
     <section className="rounded-xl border border-line bg-surface p-4 space-y-3 text-sm">
       <div className="flex items-center justify-between gap-2">
         <h3 className="font-semibold">Application Coach</h3>
-        <PreviewTag />
+        <RulesTag />
       </div>
       <div>
         <h4 className="font-medium mb-1">Documents to prepare</h4>

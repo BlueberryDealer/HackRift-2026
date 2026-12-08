@@ -77,7 +77,13 @@ def rank_factors(
     am = rules["amount"]
     yearly = yearly_amount(a)
     if yearly is not None:
-        add(f"Pays about {money(yearly)} a year", min(am["max_points"], yearly / 1000 * am["points_per_1000_a_year"]))
+        basis = a["amount"].get("basis")
+        what = (
+            f"Pays about {money(yearly)} a year"
+            if basis in ("per_year", "per_month", "per_semester")
+            else f"Pays {money(yearly)} once" if basis == "one_off" else f"Pays about {money(yearly)}"
+        )
+        add(what, min(am["max_points"], yearly / 1000 * am["points_per_1000_a_year"]))
     elif (a.get("amount") or {}).get("basis") == "tuition_based":
         add("Covers tuition fees", am["covers_tuition"])
     else:

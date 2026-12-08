@@ -9,7 +9,17 @@ import { AdvisorPanel } from "./AgentPanels";
 
 const FIT_TEXT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit", weak: "Weak fit" } as const;
 
-export function AwardCard({ award, result, rank }: { award: AwardRecord; result: MatchResult; rank?: number }) {
+export function AwardCard({
+  award,
+  result,
+  rank,
+  hideUnknownDeadline = false,
+}: {
+  award: AwardRecord;
+  result: MatchResult;
+  rank?: number;
+  hideUnknownDeadline?: boolean;
+}) {
   const [open, setOpen] = useState(false);
   const fails = result.reasons.filter((r) => r.startsWith("✗"));
   // The two rules that lifted it most, shown on the card itself; the full list is under "Why this?".
@@ -46,7 +56,7 @@ export function AwardCard({ award, result, rank }: { award: AwardRecord; result:
       </div>
 
       <div className="flex flex-wrap gap-1.5">
-        <DeadlineBadge award={award} />
+        <DeadlineBadge award={award} hideUnknown={hideUnknownDeadline} />
         <BondBadge award={award} />
       </div>
 

@@ -434,6 +434,10 @@ function evaluate(
   if (cit == null || lowConfidence(a, "citizenship")) {
     t.missing.push("Citizenship rules aren't clear on the source page");
     checks.push(null);
+  } else if (cit.some((c) => c.toUpperCase() === "ANY")) {
+    // Open to everyone: passes whether or not the student said.
+    t.reasons.push("✓ Open to any citizenship");
+    checks.push(true);
   } else if (p.citizenship == null) {
     t.missing.push(`Citizenship: open to ${cit.join(", ")} (you didn't say)`);
     checks.push(null);

@@ -1,0 +1,795 @@
+{
+  "generated": "2026-12-08",
+  "rule": "Scholarships whose own evidence says the provider picks 'deserving' or 'talented' students get that phrase, word for word, as a merit requirement. Fills only a null merit_requirements; never replaces a value. The matcher then shows them as needs more info (assessed by the provider), never likely meets.",
+  "counts": {
+    "merit_requirements": {
+      "found": 56
+    }
+  },
+  "patches": [
+    {
+      "id": "sit-abbvie-talent-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support financially disadvantaged but deserving undergraduates pursuing in the full-time Pharmaceutical Engineering undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-abeo-consulting-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree programme offered by the Health and Social Sciences Cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-applied-materials-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing any full-time Engineering undergraduate degree programmes offered by",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-bestim-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving students pursuing the following full-time degree programmes ... Bachelor of Science with Honours in Nursing",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-bo-rui-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing any of the full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-boc-aviation-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing the full-time Bachelor of Science with Honours in Air Transport Management",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-br-metals-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing the full-time Sustainable Built Environment undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-choo-lim-allied-health-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving students pursuing full-time undergraduate degree programmes in Occupational Therapy, Physiotherapy or Speech and Language Therapy",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-choo-lim-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving full-time students enrolled in an undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-cla-global-ts-public-accounting-corporation-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing the full-time Accountancy undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-dr-tsoi-wing-foo-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree programme under the Health and Social Sciences cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-engro-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving students pursuing any one of the selected full-time Degree Programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-foo-kon-tan-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving students pursuing a full-time Bachelor of Accountancy with Honours degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-gong-hao-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing any full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-henry-hl-kwee-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "nurture deserving students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-ho-bee-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-igg-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing selected full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-irene-tan-liang-kheng-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates enrolled in the Nursing degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-isparkle-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-kilowatts-engineering-and-construction-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing the full-time Bachelor of Engineering with Honours in Mechanical Engineering",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-kkh-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented and deserving"
+      ],
+      "evidence": "support talented and deserving undergraduates of any nationality pursuing a full-time degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented and deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-lim-doa-hin-allied-health-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing any full-time degree programmes under the Health and Social Sciences (HSS) cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-lim-doa-hin-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-mei-kun-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing a full-time undergraduate programme offered by the Food, Chemical and Biotechnology Cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-mr-and-mrs-david-poon-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing any of the full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-obayashi-singapore-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving students pursuing the full-time Bachelor of Engineering with Honours in Civil Engineering",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-oue-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving undergraduate students who are enrolled in full-time degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-play-lam-family-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-peter-lim-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-phua-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving students pursuing any full-time undergraduate degree programmes under the Health and Social Sciences Cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-prima-group-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing a full-time Food Technology undergraduate degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-real-time-interactive-simulation-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving undergraduates pursuing the Bachelor of Science with Honours in Computer Science in Real-Time Interactive Simulation",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-rotary-club-tanglin-alvin-goh-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving students pursuing selected full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-rotary-club-tanglin-tong-kok-chiang-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-rsm-singapore-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "open to financially disadvantaged and deserving undergraduates who are pursuing a Bachelor of Accountancy with Honours",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-sang-nila-utama-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing a full-time Engineering, Infocomm Technology or Health and Social Sciences undergraduate degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-scatech-philanthropy-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing the Bachelor of Engineering with Honours in Civil Engineering or Bachelor of Business with Honours in Accountancy",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-select-group-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving students pursuing the Bachelor of Food Technology or Culinary Institute of America's Bachelor of Business",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-shu-yuqiang-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing any of the full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-shu-yuran-charity-fund-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing any of the full-time undergraduate degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-sing-lun-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support and recognise deserving undergraduates enrolled in a full-time degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-singapore-chemical-industry-council-financial-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing a degree in chemical engineering",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-sodexo-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing the full-time Hospitality Business and/or Food Business Management",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-tan-sri-dr-tan-chin-tuan-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-td-family-foundation-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving undergraduates pursuing any full-time undergraduate degree programme under the Health & Social Sciences cluster",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-g-muthukumarasamy-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-nithiah-nandan-arumugam-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-temasek-foundation-sunburst-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented"
+      ],
+      "evidence": "nurture and recognise talented students pursuing a full-time undergraduate degree programme",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-ngee-ann-kongsi-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving undergraduate students who are enrolled in full-time degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-tucss-engineering-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving students pursuing full-time undergraduate degree programmes in Civil Engineering or Sustainable Infrastructure Engineering (Land)",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-wilmar-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "talented and deserving"
+      ],
+      "evidence": "support talented and deserving undergraduates of any nationality pursuing a full-time degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('talented and deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-woh-hup-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "deserving students who are pursuing the Bachelor of Engineering with Honours in Civil Engineering or Sustainable Built Environment",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-women-aviation-singapore-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "support deserving undergraduates pursuing selected full-time degree programmes",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-yap-kim-huay-kidzmonte-child-development-centre-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged and deserving students pursuing the full-time Bachelor of Science with Honours in Occupational Therapy",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-yusof-ishak-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing a full-time undergraduate degree",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    },
+    {
+      "id": "sit-yvon-bock-scholarship",
+      "file": "sit_awards.json",
+      "field": "merit_requirements",
+      "status": "found",
+      "value": [
+        "deserving"
+      ],
+      "evidence": "financially disadvantaged but deserving undergraduates pursuing either the full-time Nursing or Nursing (Pre-registration and Specialty Training)",
+      "confidence": 0.8,
+      "warnings": [
+        "merit_requirements from the award's own wording ('deserving'): SIT selects recipients, so this is never shown as a sure match (added 2026-12-08)"
+      ]
+    }
+  ]
+}

@@ -18,8 +18,11 @@ export function StatusChip({ status }: { status: MatchStatus }) {
   );
 }
 
-export function DeadlineBadge({ award }: { award: AwardRecord }) {
+/** `hideUnknown`: the results page already says once, at the top, that most deadlines aren't published. */
+export function DeadlineBadge({ award, hideUnknown = false }: { award: AwardRecord; hideUnknown?: boolean }) {
   const d = deadlineState(award);
+  if (hideUnknown && d.state === "unknown")
+    return d.stale ? <span className={`${base} bg-info-bg text-info`}>⚠ Dates may be outdated</span> : null;
   const cls =
     d.state === "open" ? "bg-ok-bg text-ok" : d.state === "closed" ? "bg-no-bg text-no" : "bg-surface-2 text-muted";
   return (

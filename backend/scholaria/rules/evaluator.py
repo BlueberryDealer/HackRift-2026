@@ -336,6 +336,10 @@ def evaluate(
     if cit is None or low_confidence(a, "citizenship"):
         t.missing.append("Citizenship rules aren't clear on the source page")
         checks.append(None)
+    elif any(c.upper() == "ANY" for c in cit):
+        # Open to everyone: passes whether or not the student said.
+        t.reasons.append("✓ Open to any citizenship")
+        checks.append(True)
     elif p.citizenship is None:
         t.missing.append(f"Citizenship: open to {', '.join(cit)} (you didn't say)")
         checks.append(None)

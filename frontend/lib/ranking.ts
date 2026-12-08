@@ -54,8 +54,16 @@ export function rankFactors(
   // Value
   const am = rules.amount;
   const yearly = yearlyAmount(a);
-  if (yearly != null) add(`Pays about ${money(yearly)} a year`, Math.min(am.max_points, (yearly / 1000) * am.points_per_1000_a_year));
-  else if (a.amount?.basis === "tuition_based") add("Covers tuition fees", am.covers_tuition);
+  if (yearly != null) {
+    const basis = a.amount?.basis;
+    const what =
+      basis === "per_year" || basis === "per_month" || basis === "per_semester"
+        ? `Pays about ${money(yearly)} a year`
+        : basis === "one_off"
+          ? `Pays ${money(yearly)} once`
+          : `Pays about ${money(yearly)}`;
+    add(what, Math.min(am.max_points, (yearly / 1000) * am.points_per_1000_a_year));
+  } else if (a.amount?.basis === "tuition_based") add("Covers tuition fees", am.covers_tuition);
   else add("Amount not published", 0);
 
   // Made for students like you (only when the check passed, so never on a guess)

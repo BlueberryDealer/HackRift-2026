@@ -90,7 +90,7 @@ python scripts/pilot_scrape.py --terms-reviewed
 | Backend | Python, FastAPI, Pydantic |
 | Data | SQLite (`data/awards.db`), no hosted DB |
 | Eligibility | Deterministic rules engine (no LLM); MOE AY2026 bursary tiers for need-based awards |
-| Ranking | Weighted formula, then one Claude call reranks the top 5 of each tab within each status and explains each pick (code validates ids; never promotes) |
+| Ranking | Rule-based points from `data/ranking_rules.json` (fit, amount, bond, deadline, merit); each result lists the rules behind its rank. One Claude call explains the top 5 of each tab but doesn't reorder them (`AI_REORDER=1` to compare). Try weights with `python scripts/compare_ranking.py` |
 | Agents | Claude Sonnet 5.5 (`claude-sonnet-5-5`) with Pydantic structured outputs |
 | Extraction | Claude for messy pages; TypeSafe AI Jev for typed field classification with confidence (Claude fallback) |
 | Graph (stretch) | NetworkX, built from SQLite |

@@ -499,8 +499,8 @@
     "race": null,
     "eligibility": {
       "field": "pci_monthly_sgd",
-      "op": "<=",
-      "value": 1100
+      "op": "<",
+      "value": 3000
     },
     "merit_requirements": null,
     "bond_years": null,
@@ -512,10 +512,11 @@
       "new BSW students in first semester; interview in mid-August (from page summary)",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
       "assumed unrestricted: no citizenship rule found on source or online search (checked 2026-12-07)",
-      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)",
+      "income limit corrected from PCI <= S$1,100 after re-checking the live page on 2026-12-08"
     ],
     "evidence_by_field": {
-      "eligibility": "Monthly household per capita income (PCI) must not exceed S$1,100",
+      "eligibility": "Monthly household per capita income (PCI) of less than S$3,000",
       "amount": "awarded the amount of $3,000 in each academic year throughout the 4 years",
       "duration_years": "awarded the amount of $3,000 in each academic year throughout the 4 years",
       "programmes": "New Bachelor of Social Work students (summary)",

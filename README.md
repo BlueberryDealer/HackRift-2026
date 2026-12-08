@@ -52,7 +52,7 @@ Every result links to the official source. The award provider makes the final de
 ## How we know it works
 
 - **96 automated tests**: 51 backend (rules, MOE tiers, ranking, the AI step with a mocked model, guardrail) and 45 frontend.
-- **Accuracy spot check** ([docs/spot_check.md](docs/spot_check.md)): 20 random awards checked by hand against their official pages. **105 of 116 checkable fields match (91%)**; only 1 was wrong (the page had changed). Most errors are blanks, which show as "needs more info", never a false match.
+- **Accuracy spot check** ([docs/spot_check.md](docs/spot_check.md)): 20 random awards checked by hand against their official pages. **105 of 116 checkable fields match (91%)**; only 1 was wrong (the page had changed). Most errors are blanks, which show as "needs more info", never a false match. All of them are now fixed, and a follow-up re-read of every SUTD page filled 54 missing amounts and 32 income limits.
 - **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 515 awards × 80 varied student profiles. It runs on the current data every time.
 - **Merge-safe data patches** in [`data/patches/`](data/patches/): they only fill empty fields, never overwrite a checked value, validate every record, and change nothing when run twice.
 - **Graceful fallback**: without the backend or an API key, the site still works with the same rules, just without AI text.

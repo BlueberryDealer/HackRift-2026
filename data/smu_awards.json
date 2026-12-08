@@ -822,7 +822,20 @@
     ],
     "enrolment_status": "full-time",
     "race": null,
-    "eligibility": null,
+    "eligibility": {
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 12000
+        }
+      ]
+    },
     "merit_requirements": null,
     "bond_years": null,
     "stacking": {
@@ -834,7 +847,8 @@
     "warnings": [
       "income cap = the prevailing government bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
       "restricted to 'Singapore Citizens from minority groups'; the page does not define which groups, so race is left null and must be set by hand",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "income limit set to the current MOE bursary limit (PCI <= S$3,000 or GHI <= S$12,000), which the page refers to; checked 2026-12-08"
     ],
     "evidence_by_field": {
       "amount": "$12,000 per annum (towards subsidised tuition fees)",
@@ -853,7 +867,7 @@
       "programmes": 0.9,
       "enrolment_status": 0.9,
       "study_year": 0.9,
-      "eligibility": 0.6,
+      "eligibility": 0.75,
       "stacking": 0.9
     }
   },
@@ -2520,7 +2534,20 @@
     ],
     "enrolment_status": "full-time",
     "race": null,
-    "eligibility": null,
+    "eligibility": {
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 12000
+        }
+      ]
+    },
     "merit_requirements": [
       "good academic achievements"
     ],
@@ -2534,7 +2561,8 @@
     "warnings": [
       "income cap = the prevailing government-funded bursary per-capita income limit (not a number on this page); link to the HECB/HEB record for the figure",
       "Indonesian citizens or people of Indonesian ethnicity only; the form needs nationality/ethnicity fields",
-      "verified verbatim against the live official page in a browser on 2026-12-07"
+      "verified verbatim against the live official page in a browser on 2026-12-07",
+      "income limit set to the current MOE bursary limit (PCI <= S$3,000 or GHI <= S$12,000), which the page refers to; checked 2026-12-08"
     ],
     "evidence_by_field": {
       "amount": "$26,666 per annum (towards subsidised tuition fee)",
@@ -2555,7 +2583,7 @@
       "enrolment_status": 0.9,
       "study_year": 0.9,
       "merit_requirements": 0.85,
-      "eligibility": 0.6,
+      "eligibility": 0.75,
       "stacking": 0.9
     }
   },

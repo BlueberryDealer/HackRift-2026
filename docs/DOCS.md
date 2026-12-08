@@ -141,7 +141,7 @@ flowchart LR
     | Other awards I could apply for too | Top 5 per tab plus the full list of other matches |
 - **User tries:** 3-5 students use the app. _Add: awards found that they didn't know about, time taken vs. searching manually, feedback._
 - **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 51 backend + 45 frontend, plus a parity test (TypeScript and Python agree on 515 awards × 80 profiles).
-- **Accuracy spot check (8 Dec 2026):** 20 random awards checked by hand against their official pages ([spot_check.md](spot_check.md)). 105 of 116 checkable fields match (91%). 1 was wrong (the page had changed since collection), 7 were left blank where the page states a value (shown to students as "needs more info"), and 3 SIT citizenships were inferred.
+- **Accuracy spot check (8 Dec 2026):** 20 random awards checked by hand against their official pages ([spot_check.md](spot_check.md)). 105 of 116 checkable fields match (91%). 1 was wrong (the page had changed since collection), 7 were left blank where the page states a value (shown to students as "needs more info"), and 3 SIT citizenships were inferred. The wrong value and the blanks are fixed (`data/patches/spot_check_fixes_2026-12-08.json`), and because the blanks pointed to a SUTD-wide gap, every SUTD page was re-read: 54 amounts and 32 income limits filled.
 
 ## 9. Next steps
 

@@ -1,8 +1,8 @@
 """Apply a field-fix patch (e.g. data/patches/field_fixes_2026-12-07.json) to data/*_awards.json.
 
 Merge-safe:
-- Only touches citizenship, programmes, enrolment_status, amount, eligibility and
-  merit_requirements, plus
+- Only touches citizenship, programmes, enrolment_status, amount, eligibility,
+  merit_requirements and bond_years, plus
   evidence_by_field, confidence_by_field and warnings for those fields, on ids
   that already exist.
 - Only fills a field that is still null. It never replaces a value that is
@@ -23,6 +23,7 @@ Usage:
     python scripts/apply_field_patch.py data/patches/sit_citizenship_default_2026-12-07.json [--dry-run]
     python scripts/apply_field_patch.py data/patches/national_programmes_2026-12-07.json [--dry-run]
     python scripts/apply_field_patch.py data/patches/merit_requirements_2026-12-08.json [--dry-run]
+    python scripts/apply_field_patch.py data/patches/spot_check_fixes_2026-12-08.json [--dry-run]
     python scripts/extract_awards.py --load data/*_awards.json
 """
 from __future__ import annotations
@@ -38,7 +39,9 @@ from award_schema import AwardRecord  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-ALLOWED = {"citizenship", "programmes", "enrolment_status", "amount", "eligibility", "merit_requirements"}
+ALLOWED = {
+    "citizenship", "programmes", "enrolment_status", "amount", "eligibility", "merit_requirements", "bond_years",
+}
 
 
 def is_empty(r: dict, field: str) -> bool:

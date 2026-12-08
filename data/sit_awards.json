@@ -493,7 +493,7 @@
     "race": null,
     "eligibility": null,
     "merit_requirements": null,
-    "bond_years": null,
+    "bond_years": 0,
     "stacking": {
       "allowed_with_other_awards": null,
       "note": "shared terms: no scholarship/sponsorship covering more than tuition in the same year; other concurrent awards case by case"
@@ -506,19 +506,22 @@
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
       "residency from an SIT financial-aid brochure (no newer edition online); award pages do not state it",
       "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
-      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no enrolment rule found on source or online search (checked 2026-12-07)",
+      "bond from SIT's shared terms for donated awards, checked 2026-12-08"
     ],
     "evidence_by_field": {
       "stacking": "may not hold scholarships or sponsorships that cover more than tuition (shared terms, paraphrase)",
       "citizenship": "SIT \"Scholarships & Financial Assistance 2023\" brochure, Donor-Supported Bursaries/Study Grants table (Residency Criterion column): 'SIT Opportunity Bursary | SC/SPR' [source: https://singaporetech.edu.sg/media/fas]",
       "programmes": "No programme rule on the award page or shared terms page",
-      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page"
+      "enrolment_status": "No full-time/part-time rule on the award page or shared terms page",
+      "bond_years": "This one-time Award is tenable for one academic year only. No bond is required of the recipient. (SIT shared terms and conditions, Donated Awards)"
     },
     "confidence_by_field": {
       "stacking": 0.7,
       "citizenship": 0.75,
       "programmes": 0.6,
-      "enrolment_status": 0.6
+      "enrolment_status": 0.6,
+      "bond_years": 0.8
     }
   },
   {

@@ -46,13 +46,16 @@
 | 19 | The Ngee Ann Kongsi – SUTD Scholarship | ✓ | ○ | ✓ | ✓ | ✓ | ✓ | Page: S$15,000 a year |
 | 20 | Higher Education Bursary (MOE) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | PCI ≤ S$3,000 or GHI ≤ S$12,000; amount depends on tier |
 
-## Fixes to make
-- **Blanks (fill with a patch in `data/patches/`):**
-  - SUTD amounts: #16 S$7,500, #17 and #19 S$15,000 (per year);
-  - #16 PCI ≤ 2,500;
-  - #6 bond 0.
+## Fixes made (8 Dec 2026)
+All in one patch, `data/patches/spot_check_fixes_2026-12-08.json`, applied with `scripts/apply_field_patch.py`. Every value has a short evidence quote from the official page.
 
-  The SUTD gaps suggest other SUTD awards have the same problem.
-- **Wrong value:** #15's PCI limit needs changing from 1,100 to < 3,000. The patch script only fills empty fields, so this needs a hand edit with fresh evidence.
-- **Government bursary limit:** #13 and #14 should count as need-based (checked against the MOE tiers), like #18.
-- **Inferred citizenships (#4, #10, #11):** keep them, but show them as "needs info" for international students, or confirm with SIT.
+- **Blanks in the sample:** #16 S$7,500 a year and PCI ≤ S$2,500; #17 and #19 S$15,000 a year; #6 bond 0 (SIT's shared terms: "No bond is required" for donated awards).
+- **Wrong value:** #15's income limit corrected from PCI ≤ S$1,100 to PCI < S$3,000, using a targeted correction (it only replaces the value if it is still the old one).
+- **Government bursary limit:** #13 and #14 now use the current MOE limit the page refers to (PCI ≤ S$3,000 or household income ≤ S$12,000).
+- **The same SUTD gap elsewhere:** the sample showed SUTD amounts being dropped, so all 112 SUTD awards with no amount were re-read from their live pages. **54 amounts and 32 income limits** were filled where the page states them plainly ("valued at S$X per academic year", "Per Capita Income of S$X and below").
+  - Left blank on purpose: pages that say the amount is "commensurate with financial need", give only an "up to" or multi-year total, or set the income limit as "S$X, or the prevailing government limit".
+  - 58 SUTD awards still have no fixed amount for these reasons.
+- **Other sources:** SIT also has many blank amounts, but the spot check found its award pages genuinely don't state one (✓ in the table above), so nothing was filled.
+- **Still open, inferred citizenships (#4, #10, #11):** kept for now. Confirm with SIT, or show them as "needs info" for international students.
+
+After the fixes, 113 of the 116 checkable sampled fields match (the 3 left are the inferred citizenships). The headline stays **91%**, because that's what a random sample measured before any fixing. Re-scoring the same sample after fixing it would overstate accuracy; a fresh sample (`--seed` other than 2026) would give a fair new number.

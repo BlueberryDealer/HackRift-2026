@@ -31,6 +31,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <nav className="flex items-center gap-5 text-sm">
               <a href="/#how" className="text-muted hover:text-ink hidden sm:inline">How it works</a>
               <a href="/#faq" className="text-muted hover:text-ink hidden sm:inline">Questions</a>
+              <Link href="/chat" className="text-muted hover:text-ink">
+                Ask Scholaria
+              </Link>
               <Link href="/check" className="rounded-full bg-brand text-brand-ink px-4 py-2 font-medium transition hover:-translate-y-px">
                 Check my eligibility
               </Link>

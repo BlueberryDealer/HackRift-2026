@@ -1,7 +1,7 @@
 // Client-side calls. Today they hit the Next.js mock routes in app/api.
 // When the FastAPI backend is ready, set NEXT_PUBLIC_API_URL (e.g. http://localhost:8000)
 // and make sure it serves the same paths and response shapes (see lib/types.ts).
-import type { AwardRecord, FormOptions, MatchResponse, StudentProfile } from "./types";
+import type { AwardRecord, ChatResponse, FormOptions, MatchResponse, StudentProfile } from "./types";
 
 const BASE = process.env.NEXT_PUBLIC_API_URL ?? "";
 
@@ -20,6 +20,14 @@ export const api = {
     }).then(json<MatchResponse>),
   award: (id: string) => fetch(`${BASE}/api/awards/${encodeURIComponent(id)}`).then(json<AwardRecord>),
   options: () => fetch(`${BASE}/api/options`).then(json<FormOptions>),
+
+  chat: (message: string, profile: StudentProfile | null) =>
+    fetch(`${BASE}/api/chat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message, profile }),
+    }).then(json<ChatResponse>),
+
 };
 
 // The profile holds household income, so it lives in sessionStorage (this tab only),

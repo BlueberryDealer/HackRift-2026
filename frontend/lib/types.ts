@@ -200,3 +200,25 @@ export interface FormOptions {
   programmes: Record<University, string[]>;
   course_clusters: string[];
 }
+
+
+// ---------- rule-based chatbot ----------
+
+export interface ChatScheme {
+  id: string;
+  name: string;
+  status: MatchStatus;
+  reasons: string[];
+  missing: string[];
+  required_documents: string[];
+  source_url: string | null;
+  application_url: string | null;
+}
+
+export interface ChatResponse {
+  reply: string;
+  schemes: ChatScheme[];
+  pci_monthly_sgd: number | null;
+  suggestions: string[];
+  profile?: StudentProfile | null;
+}

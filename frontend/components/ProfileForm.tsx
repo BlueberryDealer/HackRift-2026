@@ -73,9 +73,15 @@ export function ProfileForm() {
 
   const pci = computePci(p);
   const programmes = useMemo(
-    () => (p.university && options ? options.programmes[p.university] : []),
+    () => (p.university && options ? (options.programmes[p.university] ?? []) : []),
     [p.university, options],
   );
+
+  // A saved programme that isn't in this university's list would sit in state while the select
+  // shows "skip", and still be sent. Clear it once the list has loaded.
+  useEffect(() => {
+    if (options && p.programme && !programmes.includes(p.programme)) set("programme", null);
+  }, [options, programmes, p.programme]);
 
   function fillDemo() {
     const swe = options?.programmes.SIT.find((x) => /software engineering/i.test(x)) ?? null;

@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AwardCard } from "@/components/AwardCard";
 import { api, profileStore } from "@/lib/api";
-import { RESULT_TABS, tabOf, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
+import { RESULT_TABS, tabOf, type AwardRecord, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
 
 type AiState = "loading" | "done" | "off";
 
@@ -65,9 +65,9 @@ export default function ResultsPage() {
   ) as Record<ResultTab, MatchResult[]>;
   const shown = byTab[tab];
   const top = shown.slice(0, 5);
-  const moreNeedsInfo = shown.slice(5);
+  const rest = shown.slice(5);
   const tabLabel = RESULT_TABS.find((t) => t.key === tab)!.label.toLowerCase();
-  const { checked, likely_meets, needs_info, does_not_meet, hidden, hidden_by_field } = data.counts;
+  const { hidden, hidden_by_field } = data.counts;
   const skippedQuestions = Object.entries(hidden_by_field ?? {})
     .sort((x, y) => (y[1] ?? 0) - (x[1] ?? 0))
     .map(([f, n]) => `${SKIPPED_LABELS[f] ?? f} (${n})`)
@@ -93,13 +93,6 @@ export default function ResultsPage() {
       </div>
 
       <MoeTierLine tier={data.moe_tier ?? null} />
-
-      <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
-        <span><strong className="text-ok">{likely_meets}</strong> likely meet</span>
-        <span><strong className="text-info">{needs_info}</strong> need more info</span>
-        <span><strong className="text-no">{does_not_meet}</strong> don&apos;t meet</span>
-        <span className="text-muted">of {checked} awards checked</span>
-      </div>
 
       {hidden > 0 && (
         <p className="text-sm text-muted">
@@ -147,16 +140,7 @@ export default function ResultsPage() {
         ))}
       </section>
 
-      {moreNeedsInfo.length > 0 && (
-        <details key={tab} className="space-y-4">
-          <summary className="cursor-pointer font-semibold">More {tabLabel} that might fit ({moreNeedsInfo.length})</summary>
-          <div className="space-y-4 mt-4">
-            {moreNeedsInfo.map((r) => (
-              <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} />
-            ))}
-          </div>
-        </details>
-      )}
+      {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} />}
 
       {data.engine === "mock" && (
         <p className="text-xs text-muted">Results from the draft matcher. Ranking: every likely match first, then needs more info; within each, yearly amount, bond and deadline.</p>
@@ -243,4 +227,109 @@ function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; 
 
 function Shell({ children }: { children: React.ReactNode }) {
   return <div className="mx-auto max-w-3xl px-4 py-8 space-y-6">{children}</div>;
+}
+
+const PAGE = 10;
+
+/** The awards after the top 5: split by status, searchable, shown ten at a time. */
+function MoreAwards({ rows, awards, label }: { rows: MatchResult[]; awards: Record<string, AwardRecord>; label: string }) {
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const [status, setStatus] = useState<"likely_meets" | "needs_info">(
+    rows.some((r) => r.status === "likely_meets") ? "likely_meets" : "needs_info",
+  );
+  const [limit, setLimit] = useState(PAGE);
+  const q = query.trim().toLowerCase();
+  const matching = useMemo(
+    () =>
+      q
+        ? rows.filter((r) => {
+            const a = awards[r.award_id];
+            return `${a.name} ${a.provider ?? ""} ${a.institution}`.toLowerCase().includes(q);
+          })
+        : rows,
+    [rows, awards, q],
+  );
+  const counts = {
+    likely_meets: matching.filter((r) => r.status === "likely_meets").length,
+    needs_info: matching.filter((r) => r.status === "needs_info").length,
+  };
+  // A search with no hits under the chosen status shows the other status's hits instead.
+  const other = status === "likely_meets" ? "needs_info" : "likely_meets";
+  const activeStatus = counts[status] === 0 && counts[other] > 0 ? other : status;
+  const filtered = matching.filter((r) => r.status === activeStatus);
+  const visible = filtered.slice(0, limit);
+
+  return (
+    <section className="space-y-4">
+      <button
+        type="button"
+        onClick={() => setOpen((o) => !o)}
+        aria-expanded={open}
+        aria-controls="more-awards"
+        className="flex w-full items-center justify-between rounded-2xl border border-line bg-surface px-4 py-3 text-left font-semibold hover:bg-surface-2"
+      >
+        <span>
+          More {label} ({rows.length})
+          <span className="block text-xs font-normal text-muted">
+            {rows.filter((r) => r.status === "likely_meets").length} likely ·{" "}
+            {rows.filter((r) => r.status === "needs_info").length} need more info
+          </span>
+        </span>
+        <span aria-hidden className={`transition-transform ${open ? "rotate-180" : ""}`}>⌄</span>
+      </button>
+
+      {open && (
+        <div id="more-awards" className="space-y-4">
+          <div className="flex flex-col sm:flex-row gap-2 sm:items-center">
+            <div role="group" aria-label="Filter by status" className="flex gap-2">
+              {(["likely_meets", "needs_info"] as const).map((s) => (
+                <button
+                  key={s}
+                  type="button"
+                  aria-pressed={activeStatus === s}
+                  disabled={counts[s] === 0}
+                  onClick={() => {
+                    setStatus(s);
+                    setLimit(PAGE);
+                  }}
+                  className={`rounded-full border px-3 py-1.5 text-sm whitespace-nowrap disabled:opacity-40 ${
+                    activeStatus === s ? "border-ink bg-accent font-medium" : "border-line hover:bg-surface-2"
+                  }`}
+                >
+                  {s === "likely_meets" ? "Likely meets" : "Needs more info"} ({counts[s]})
+                </button>
+              ))}
+            </div>
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setLimit(PAGE);
+              }}
+              placeholder="Search by name or provider"
+              aria-label={`Search more ${label}`}
+              className="field sm:ml-auto sm:max-w-xs"
+            />
+          </div>
+
+          {visible.length === 0 && <p className="text-sm text-muted">No awards match &ldquo;{query}&rdquo;.</p>}
+          {visible.map((r) => (
+            <AwardCard key={r.award_id} award={awards[r.award_id]} result={r} />
+          ))}
+
+          {filtered.length > limit && (
+            <button
+              type="button"
+              onClick={() => setLimit((n) => n + PAGE)}
+              className="w-full rounded-full border border-line py-2.5 text-sm font-medium hover:bg-surface-2"
+            >
+              Show {Math.min(PAGE, filtered.length - limit)} more of {filtered.length - limit}
+            </button>
+          )}
+        </div>
+      )}
+    </section>
+  );
 }

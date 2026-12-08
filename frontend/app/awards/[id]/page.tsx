@@ -5,6 +5,7 @@ import { BondBadge, DeadlineBadge, ReviewBadge, TypeBadge } from "@/components/B
 import { getAward } from "@/lib/awards";
 import { FIELD_NAMES, formatAmount, institutionLabel } from "@/lib/format";
 import type { AwardRecord, RuleNode } from "@/lib/types";
+import { splitWarnings } from "@/lib/warnings";
 
 // Reads the JSON data directly for now. When the backend exists, swap getAward for a fetch
 // to GET /awards/{id}.
@@ -45,6 +46,7 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
   const { id } = await params;
   const a = getAward(id);
   if (!a) notFound();
+  const warn = splitWarnings(a.warnings);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 space-y-6">
@@ -77,11 +79,11 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
         </div>
       </header>
 
-      {a.warnings.length > 0 && (
+      {warn.forStudent.length > 0 && (
         <section className="rounded-xl border border-info/40 bg-info-bg p-4 text-sm">
           <h2 className="font-semibold text-info mb-1">Check before you rely on this</h2>
           <ul className="list-disc pl-5 space-y-0.5">
-            {a.warnings.map((w) => <li key={w}>{w}</li>)}
+            {warn.forStudent.map((w) => <li key={w}>{w}</li>)}
           </ul>
         </section>
       )}
@@ -117,6 +119,14 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
           <p className="p-4 border-t border-line text-xs text-muted">
             Source: <a href={a.source_url} target="_blank" rel="noreferrer" className="underline break-all">{a.source_url}</a>, retrieved {a.source_retrieved_at}.
           </p>
+          {warn.dataNotes.length > 0 && (
+            <details className="px-4 pb-4 text-xs text-muted">
+              <summary className="cursor-pointer">How we read this page ({warn.dataNotes.length} notes from our data check)</summary>
+              <ul className="list-disc pl-5 mt-2 space-y-0.5">
+                {warn.dataNotes.map((w) => <li key={w}>{w}</li>)}
+              </ul>
+            </details>
+          )}
         </section>
 
         <CoachPanel award={a} />

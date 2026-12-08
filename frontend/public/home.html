@@ -85,6 +85,8 @@
 .close__word { line-height: 1.05; overflow: clip visible; }
 .facts { display: grid; gap: var(--s-3); margin-block: var(--s-6); }
 .facts b { font-weight: 500; }
+.ui-win__st.is-likely { color: var(--u-accent-text); background: var(--u-tint); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--u-accent) 22%, transparent); }
+.ui-win__st.is-likely::before { opacity: 1; }
 .how-steps { list-style: none; padding: 0; margin: var(--s-5) 0 0; display: grid; gap: var(--s-5); grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1023px) { .how-steps { grid-template-columns: minmax(0, 1fr); gap: var(--s-4); } }
 .how-steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: var(--s-3); align-items: start; }
@@ -92,9 +94,9 @@
 .how-steps h3 { font: 500 18px/1.3 var(--font-display); letter-spacing: -0.01em; margin: 4px 0 2px; }
 .how-steps p { margin: 0; color: var(--p-muted); }
 /* the flow diagram card */
-#how .panel { --p-h: 300px; margin-top: var(--s-5); }
-@media (max-width: 1023px) { #how .panel { --p-h: 320px; } }
-@media (max-width: 639px) { #how .panel { --p-h: 420px; background: color-mix(in oklab, var(--ground-surface) 55%, white); } }
+#how .panel { --p-h: 420px; margin-top: var(--s-5); }
+@media (max-width: 1023px) { #how .panel { --p-h: 440px; } }
+@media (max-width: 639px) { #how .panel { --p-h: 620px; background: color-mix(in oklab, var(--ground-surface) 55%, white); } }
 
 /* the FAQ's checklist panel on the lit sage ground */
 .faq-panel { --p-h: 500px; margin-top: var(--s-7); background:
@@ -172,8 +174,8 @@
   <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text grid hero__grid">
       <div class="hero__text span-5">
-        <h1 id="hero-h">Bursary checker for Singapore uni students</h1>
-        <p class="hero__lead">Scholaria checks bursaries, grants and scholarships from 6 Singapore universities against your course, citizenship and income, then ranks your top 5.</p>
+        <h1 id="hero-h">Scholarships, bursaries and grants, matched to you</h1>
+        <p class="hero__lead">Scholaria checks awards from 6 Singapore universities against your course, citizenship and income, ranks your top 5, and tells you what to check and how to apply.</p>
         <div class="btn-row"><a class="btn btn--primary" href="/check">Check my eligibility</a><a class="link" href="/awards">Or browse all awards</a></div>
         <p class="hero__proof">No sign-up. Every result links to the university's own page.</p>
       </div>
@@ -187,7 +189,7 @@
             </div>
             <div class="d-main">
               <div class="d-main__head"><h4>Your awards</h4><span class="d-btn">Edit profile</span></div>
-              <div class="d-tabs"><span class="is-on">Top picks</span><span>123 likely</span><span>47 possible</span></div>
+              <div class="d-tabs"><span class="is-on">Top picks</span><span>125 likely</span><span>47 possible</span></div>
               <div class="d-rows">
                 <div class="d-row"><span class="d-thumb" style="background:#d9f5e4">AM</span><div><b>AM Family Capital Foundation Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely</span></div>
                 <div class="d-row"><span class="d-thumb" style="background:#e9e4d6">AMP</span><div><b>AMPxSIT Tech Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely</span></div>
@@ -218,9 +220,9 @@
           <p><a class="link" href="/check">Start the checker</a></p>
         </div>
       </div>
-      <div class="ui app fill" role="img" aria-label="The award list for a second-year SIT student beside the SYNthesize Bursary's source page, its income and citizenship rules marked as met" data-ui-pause-host>
+      <div class="ui app fill" role="img" aria-label="The award list for a second-year SIT software engineering student, with the Ascentis Bursary open beside its SIT page: the programme and financial need lines marked as matching, no bond, and a limit on holding other scholarships flagged to check" data-ui-pause-host>
         <div class="app__pane app__pane--list">
-          <div class="ui ui-panel ui-win" data-ui="window" data-open="Not checked" data-work="Checking" data-done="Likely eligible">
+          <div class="ui ui-panel ui-win" data-ui="window">
             <div class="ui-win__bar">
               <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="ui-win__crumb">Scholaria <i>/</i> <b>Your awards</b></span>
@@ -229,28 +231,22 @@
             </div>
             <div class="ui-win__body">
               <nav class="ui-win__side" aria-hidden="true">
-                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Likely<em>124</em></span>
+                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Likely<em>125</em></span>
                 <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Possible<em>47</em></span>
-                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg>No<em>339</em></span>
                 <span class="ui-win__label">Type</span>
-                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Bursaries</span>
-                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Grants</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Bursaries &amp; grants</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Scholarships</span>
               </nav>
               <div class="ui-win__main">
                 <div class="ui-win__cols" aria-hidden="true"><span>Provider</span><span>Award</span><span>Status</span><span>Value</span></div>
                 <ul class="ui-win__rows">
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SY</span><span class="ui-win__who">SYNthesize Bursary</span><span class="ui-win__sub">SIT · S$5,000 for one year</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">S$5k</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">MO</span><span class="ui-win__who">MOE Tuition Grant</span><span class="ui-win__sub">All universities · part of your fees</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">EA</span><span class="ui-win__who">EA University Bursary</span><span class="ui-win__sub">All universities · each year</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">S$10k</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">HC</span><span class="ui-win__who">Higher Education Community Bursary</span><span class="ui-win__sub">All universities · first degree</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">Yearly</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">HE</span><span class="ui-win__who">Higher Education Bursary</span><span class="ui-win__sub">All universities · first degree</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">Yearly</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">ME</span><span class="ui-win__who">MENDAKI Tuition Subsidy</span><span class="ui-win__sub">Community bursary · race not given</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SS</span><span class="ui-win__who">SIT Scholarship</span><span class="ui-win__sub">SIT · merit, assessed by SIT</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">OC</span><span class="ui-win__who">OCBC SIT Scholarship</span><span class="ui-win__sub">SIT · for your programme</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">S$11k</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">SI</span><span class="ui-win__who">SINDA-SIET Bursary</span><span class="ui-win__sub">Community bursary · S$250 a month</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">S$250</span></li>
-                  
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">FS</span><span class="ui-win__who">Forward SITizen Initiative</span><span class="ui-win__sub">SIT · income limit S$750 a head</span><span class="ui-win__st" data-st>Not eligible</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">SA</span><span class="ui-win__who">SMU Access Plus</span><span class="ui-win__sub">Only for SMU students</span><span class="ui-win__st" data-st>Not eligible</span><span class="ui-win__age">Fees</span></li>
+                  <li class="ui-win__row is-sel" data-row><span class="ui-avatar" data-tone="2">AS</span><span class="ui-win__who">Ascentis Bursary</span><span class="ui-win__sub">SIT · for your programme</span><span class="ui-win__st is-likely" data-st>Likely eligible</span><span class="ui-win__age">By need</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">VG</span><span class="ui-win__who">VGC Technology Bursary</span><span class="ui-win__sub">SIT · for your programme</span><span class="ui-win__st is-likely" data-st>Likely eligible</span><span class="ui-win__age">By need</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">AM</span><span class="ui-win__who">AM Family Capital Foundation Bursary</span><span class="ui-win__sub">SIT · Infocomm Technology cluster</span><span class="ui-win__st is-likely" data-st>Likely eligible</span><span class="ui-win__age">By need</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">OC</span><span class="ui-win__who">OCBC SIT Scholarship</span><span class="ui-win__sub">SIT · no bond</span><span class="ui-win__st is-likely" data-st>Likely eligible</span><span class="ui-win__age">S$11k</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">KS</span><span class="ui-win__who">Kampung Spirit Fund Scholarship</span><span class="ui-win__sub">SIT · one-off</span><span class="ui-win__st is-likely" data-st>Likely eligible</span><span class="ui-win__age">S$10k</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SN</span><span class="ui-win__who">Sang Nila Utama Scholarship</span><span class="ui-win__sub">SIT · chosen on merit</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">S$15k</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">YI</span><span class="ui-win__who">Yusof Ishak Scholarship</span><span class="ui-win__sub">SIT · chosen on merit</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">S$15k</span></li>
                 </ul>
               </div>
             </div>
@@ -259,21 +255,17 @@
         <div class="app__pane app__pane--open" data-ui-loop>
           <div class="ui ui-doc" data-ui="doc">
             <article class="ui-doc__page">
-              <div class="ui-doc__label">SYNthesize Bursary · singaporetech.edu.sg</div>
+              <div class="ui-doc__label">Ascentis Bursary · singaporetech.edu.sg</div>
               <div class="ui-doc__title">Who can apply</div>
-              <div class="ui-doc__text">Full-time students pursuing the Bachelor of Engineering with Honours in Information and Communications Technology.</div>
-              <div class="ui-doc__text">Have a household per capita income (PCI) <mark class="ui-doc__mark is-on">less than or equal to $1,000</mark>.</div>
-              <div class="ui-doc__text">Are <mark class="ui-doc__mark" data-kind="Matches" data-msg="You said you are a Singapore Citizen." data-where="Your answers, question 4">Singapore Citizens</mark> or Singapore Permanent Residents.</div>
-              <div class="ui-doc__title">What it gives</div>
-              <div class="ui-doc__text">Each bursary is valued at S$5,000 and is tenable for one academic year. Recipients may <mark class="ui-doc__mark" data-kind="Good to know" data-msg="You can hold this with another bursary." data-where="Source page, Terms">accept another bursary</mark> concurrently.</div>
-              <div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Check" data-msg="This page is not in SIT's current bursary listing. Ask SIT before you apply." data-where="Checked 7 Dec 2026">No bond is required of the recipient.</mark></div>
-              <div class="ui-doc__title">How to apply</div>
-              <div class="ui-doc__text">Application dates are not stated on the page. Apply through SIT's financial aid portal when the window opens.</div>
-              <div class="ui-doc__text">Terms and conditions of the award are on SIT's scholarship terms page.</div>
+              <div class="ui-doc__text">The Ascentis Bursary was established to support <mark class="ui-doc__mark is-on">financially disadvantaged</mark> and deserving undergraduates pursuing any of the full-time programme under Information and Communications Technology in Information Security, <mark class="ui-doc__mark" data-kind="Matches" data-msg="You picked Information and Communications Technology (Software Engineering)." data-where="Your answers, Programme">Information and Communications Technology in Software Engineering</mark> or Computing Science undergraduate degree programme at the Singapore Institute of Technology (SIT).</div>
+              <div class="ui-doc__title">Terms</div>
+              <div class="ui-doc__text">This one-time Award is tenable for one academic year only.</div>
+              <div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Good to know" data-msg="No bond: you don't owe any work after you graduate." data-where="SIT terms page, Donated Awards">No bond is required of the recipient.</mark></div>
+              <div class="ui-doc__text">… <mark class="ui-doc__mark" data-kind="Check" data-msg="You can't also hold a scholarship that pays more than your tuition in the same year." data-where="SIT terms page, Donated Awards">not permitted to concurrently hold scholarships/sponsorships</mark> that offers coverage beyond than your tuition fees within the same Academic Year.</div>
             </article>
             <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
               <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Matches</span></div>
-              <div class="ui-doc__msg" data-doc-msg>Your PCI is S$900: S$3,600 shared by 4 people.</div>
+              <div class="ui-doc__msg" data-doc-msg>Need-based: your PCI is S$900, MOE bursary Tier 1.</div>
               <div class="ui-doc__where" data-doc-where>From your household income and size</div>
             </aside>
           </div>
@@ -286,11 +278,11 @@
     <div class="wrap">
       <div class="section-head"><h2 id="how-h">How it works</h2>
       <p class="t-lead">3 steps, about 2 minutes, no sign-up.</p></div>
-      <div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "ground": "none", "alt": "Your profile goes to Scholaria, which checks each award's published rules, sorts the awards you can apply for into likely eligible and possible matches, and ranks your top 5.", "input": {"label": "Your profile", "icon": "ui:clipboard-list", "sub": "Course, citizenship, income"}, "core": {"label": "Scholaria", "icon": "ui:graduation-cap", "sub": "Checks each award's rules"}, "lanes": [{"label": "Likely eligible", "icon": "ui:circle-check", "done": true, "sub": "You meet every rule"}, {"label": "Possible match", "icon": "ui:circle-question-mark", "sub": "One thing to check"}], "output": {"label": "Top 5", "icon": "text:5", "sub": "Ranked, with how to apply"}}</script></div></div>
+      <div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "free", "ground": "none", "alt": "Your profile goes to Scholaria, which checks each award's published rules, sorts the awards into likely eligible and possible matches and ranks your top 5. Then the Scholaria Advisor explains why each pick fits, the Application Coach lists what to prepare, and the Stacking Advisor shows which awards you can hold together. Jev, a safety check, reviews the AI-written text before you see it.", "nodes": [{"id": "you", "label": "Your profile", "icon": "ui:clipboard-list", "sub": "Course, citizenship, income", "at": [0.08, 0.5], "atCompact": [0.5, 0.06]}, {"id": "core", "role": "core", "label": "Scholaria", "icon": "ui:graduation-cap", "sub": "Checks each award's rules", "at": [0.27, 0.5], "atCompact": [0.5, 0.21]}, {"id": "likely", "label": "Likely eligible", "icon": "ui:circle-check", "done": true, "sub": "You meet every rule", "at": [0.46, 0.24], "atCompact": [0.27, 0.37]}, {"id": "possible", "label": "Possible match", "icon": "ui:circle-question-mark", "sub": "One thing to check", "at": [0.46, 0.76], "atCompact": [0.73, 0.37]}, {"id": "top", "label": "Top 5", "icon": "text:5", "sub": "Ranked by the rules", "at": [0.64, 0.5], "atCompact": [0.5, 0.53]}, {"id": "advisor", "label": "Scholaria Advisor", "icon": "ui:sparkles", "sub": "AI: why each pick fits", "at": [0.87, 0.18], "atCompact": [0.27, 0.72]}, {"id": "coach", "label": "Application Coach", "icon": "ui:list-checks", "sub": "AI: what to prepare, by when", "at": [0.87, 0.5], "atCompact": [0.73, 0.72]}, {"id": "stack", "label": "Stacking Advisor", "icon": "ui:layers", "sub": "Which awards combine", "at": [0.87, 0.82], "atCompact": [0.5, 0.9]}], "edges": ["you>core", "core>likely", "core>possible", "likely>top", "possible>top", "top>advisor", "top>coach", "top>stack"]}</script></div></div>
         <ol class="how-steps">
           <li><span class="how-steps__n">1</span><div><h3>Tell us about you</h3><p>Your university, course, year, citizenship and household income. Nothing is saved.</p></div></li>
           <li><span class="how-steps__n">2</span><div><h3>We check each award's rules</h3><p>Scholaria compares your answers with the rules each award publishes on its official page.</p></div></li>
-          <li><span class="how-steps__n">3</span><div><h3>See your top picks</h3><p>Each one is marked Likely eligible or Possible match, with how to apply.</p></div></li>
+          <li><span class="how-steps__n">3</span><div><h3>Get your top 5, explained</h3><p>The Advisor says why each one fits, the Coach lists what to prepare and the Stacking Advisor shows what you can combine. Jev checks the AI's words first.</p></div></li>
         </ol>
     </div>
   </section>
@@ -360,7 +352,7 @@
 <script type="module" src="assets/diagrams/mount.js"></script>
 <script>
   // Award counts come from the data (GET /api/stats), so they never go stale. The numbers written
-  // above are a fallback snapshot. The "Fill demo student" profile's 124 / 47 / 339 split (SIT Y2 software engineering, first degree) in the hero and diagram is
+  // above are a fallback snapshot. The "Fill demo student" profile's 125 likely / 47 possible (SIT Y2 ICT (Software Engineering), S$900 a head) in the hero and award preview is
   // a snapshot too: re-check it with "Fill demo student" if the data or matcher rules change.
   fetch("/api/stats").then((r) => (r.ok ? r.json() : null)).then((s) => {
     if (!s) return;

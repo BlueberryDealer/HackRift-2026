@@ -320,7 +320,7 @@ def api_chat(request: ChatRequest):
                 "reply": (
                     f"Here's what we have on {best_award['name']}:\n\n"
                     + "\n".join(details)
-                    + "\n\nOpen the award page for each rule and the quote it came from."
+                    + "\n\nOpen the award page for who can apply and how to apply."
                 ),
                 "profile": profile.model_dump(),
                 "schemes": [{

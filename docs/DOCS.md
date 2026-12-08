@@ -9,7 +9,7 @@ Contents: [Problem and users](#1-problem-and-users) · [Existing solutions](#2-e
 **The problem:** financial aid is spread across hundreds of separate pages, each with its own criteria (per capita income caps, citizenship, programme, year, race for community bursaries), deadlines and bonds. Students give up, or apply only to the awards they've heard of.
 
 What our own data shows (collected 8 Oct to 7 Dec 2026):
-- **515 awards** across six universities plus national schemes; **SIT alone lists 317**.
+- **514 awards** across six universities plus national schemes; **SIT alone lists 316**.
 - Only **130** give a dollar amount and only **16** publish an application deadline.
 - 296 bursaries state no income limit, and most scholarships are judged on merit, so a student can't tell from the page whether to apply.
 
@@ -55,13 +55,16 @@ flowchart LR
   end
 ```
 
-**One request, end to end:** the form saves the profile in the browser tab (sessionStorage, never the URL) and posts it to `/api/match`. The rules check all 515 awards and rank them in well under a second, and the results page shows them straight away. If the backend has an API key, a second request asks Claude to explain the top 5 of each tab; the explanations replace the rule-only text a few seconds later. Nothing about the student is stored or logged.
+**One request, end to end:** the form saves the profile in the browser tab (sessionStorage, never the URL) and posts it to `/api/match`. The rules check all 514 awards and rank them in well under a second, and the results page shows them straight away. If the backend has an API key, a second request asks Claude to explain the top 5 of each tab; the explanations replace the rule-only text a few seconds later. Nothing about the student is stored or logged.
 
 ## 4. AI design and why it's meaningful
 
 - **Extraction (offline):** turned hundreds of unstructured award pages into 515 structured records, each field with a source quote and a confidence score. Without it, covering six universities in a hackathon isn't possible. This is where AI does work a human team can't do at this scale.
 - **Advisor (live, optional):** one Claude call per search reviews the top 5 of each results tab. For each pick it judges the soft criteria (e.g. "selected programmes", preferences) against the profile, writes a 1-2 sentence reason, and notes one caveat. It also re-reads the stored evidence for any hard rule the code missed.
-- **Application Coach:** document checklist, timing and essay angles on each award page. Built from the record with templates today; the slot is ready for an AI version.
+- **Application Coach (live, optional):** the same Claude call also writes an application plan for each top pick: the next step given the deadline, documents to prepare (the award's own list when published) and 2-3 essay or interview angles drawn from the profile. It shows under **How to apply** on the award page and is safety-checked with the rest of the AI text. Without a key, or for awards outside the top picks, the page falls back to a checklist built from the record.
+- **Agent labels in the UI:** every block of advice names its agent ("Scholaria Advisor", "Application Coach", "Stacking Advisor") and shows an **AI** badge only when Claude wrote the text, so students (and judges) can see what the AI wrote.
+- **GPA (ranking only):** students give GPA with its scale (/5.00 or /4.00, defaulting by university). GPA ÷ scale falls in a hidden band: outstanding (≥ 0.85, +8 points on merit awards), above average (≥ 0.75, +4) or average (no points), from `merit_gpa` in data/ranking_rules.json. Status never changes, because the provider decides. Students never see the band or a grade of their GPA: only the outstanding band is named, as "strong GPA". Claude gets the band, not the number, and is told the same rule.
+- **Stacking note (rules):** below the results, the published "can it be combined" rules of the student's top picks, grouped by rule, plus the general advice to declare other awards to the financial aid office. No AI: few awards publish a rule, so it never guesses that two awards combine.
 - **Rule-based explanations:** every card also explains its rank from the ranking rules, so explanations work with no API key at all.
 
 **Guardrails ("AI picks, code validates"):**
@@ -89,10 +92,10 @@ flowchart LR
 | NUS | 16 | 6 | 10 | 15 |
 | NTU | 5 | 0 | 5 | 2 |
 | SMU | 45 | 23 | 22 | 44 |
-| SUTD | 115 | 4 | 111 | 3 |
-| SIT | 317 | 264 | 53 | 75 |
+| SUTD | 115 | 4 | 111 | 57 |
+| SIT | 316 | 264 | 52 | 74 |
 | SUSS | 9 | 0 | 9 | 9 |
-| **Total** | **515** | **297** | **218** | **154** |
+| **Total** | **514** | **297** | **217** | **207** |
 
 "Amount known" includes awards that cover tuition fees without a dollar figure.
 
@@ -118,7 +121,7 @@ flowchart LR
 - Data is a snapshot (8 Oct to 7 Dec 2026); awards and deadlines change.
 - "Likely meets" is not a guarantee; final decisions rest with each provider.
 - Interview, merit and essay-based criteria can't be fully checked by rules.
-- 218 of 515 records haven't been checked by the team yet (shown with a "Not yet checked by our team" badge and a small ranking penalty).
+- 217 of 514 records haven't been checked by the team yet (they get a small ranking penalty; students don't see a badge).
 - Many SIT bursaries have identical records (no amount, no deadline, open to all programmes), so they tie in the ranking.
 
 ## 8. Impact evidence
@@ -134,13 +137,13 @@ flowchart LR
 
     | Asked for | In Scholaria |
     |---|---|
-    | Which awards are still open, and when they close | Deadline badges and a "When to apply" line; only 16 of 515 awards publish a deadline |
+    | Which awards are still open, and when they close | Deadline badges and a "When to apply" line; only 16 of 514 awards publish a deadline |
     | What documents to prepare before starting | Document checklist on every award page |
     | What counts as household income, in plain English | Hint on the form ("Gross, before CPF, everyone in the household combined") |
     | No account, no exact income | No account and nothing stored; income is needed for need-based awards but never saved or put in a URL |
     | Other awards I could apply for too | Top 5 per tab plus the full list of other matches |
 - **User tries:** 3-5 students use the app. _Add: awards found that they didn't know about, time taken vs. searching manually, feedback._
-- **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 51 backend + 45 frontend, plus a parity test (TypeScript and Python agree on 515 awards × 80 profiles).
+- **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 63 backend + 60 frontend, plus a parity test (TypeScript and Python agree on 514 awards × 80 profiles).
 - **Accuracy spot check (8 Dec 2026):** 20 random awards checked by hand against their official pages ([spot_check.md](spot_check.md)). 105 of 116 checkable fields match (91%). 1 was wrong (the page had changed since collection), 7 were left blank where the page states a value (shown to students as "needs more info"), and 3 SIT citizenships were inferred. The wrong value and the blanks are fixed (`data/patches/spot_check_fixes_2026-12-08.json`), and because the blanks pointed to a SUTD-wide gap, every SUTD page was re-read: 54 amounts and 32 income limits filled.
 
 ## 9. Next steps
@@ -150,7 +153,7 @@ flowchart LR
 - Collect application outcomes, then train a GNN or recommender on them.
 - Scheduled re-scraping to keep data fresh.
 - Financial aid offices correct their own records through the patch files.
-- Stacking advisor: which awards can be combined.
+- Stacking advisor: a full "which combination pays most" plan, once more awards publish their stacking rules.
 
 ---
 
@@ -160,14 +163,14 @@ Before you start: run the frontend (and the backend with an API key if you want 
 
 | Time | Scene | Click / show | Say |
 |---|---|---|---|
-| 0:00-0:20 | Hook | Landing page hero | "515 bursaries, grants and scholarships across six universities. SIT alone has 317. Only 16 publish a deadline. Most students check two." |
+| 0:00-0:20 | Hook | Landing page hero | "514 bursaries, grants and scholarships across six universities. SIT alone has 316. Only 16 publish a deadline. Most students check two." |
 | 0:20-0:35 | Problem | Survey slide (or an SIT award page) | "In our survey, 3 of 5 students weren't sure they got every award they qualified for. One found out about a scholarship after it closed. Two found an award only because a friend sent the link." |
-| 0:35-1:00 | The form | **Check my eligibility** → **Fill demo student** → point at the PCI line → **Show my top 5** | "One page, no sign-up. We work out per capita income and your MOE bursary tier for you." |
-| 1:00-1:30 | Top 5 | #1 card: "Ranked up for: Only for your programme…" → **Why this?** | "Every rank is explained: these points come from a rules file anyone can read, not from an AI." |
-| 1:30-1:50 | Honesty | **Scholarships** tab → Sang Nila Utama: "Needs more info" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match. Unknown is never eligible." |
-| 1:50-2:10 | Evidence | **Details & how to apply** on any card → criteria with quotes and confidence | "Every rule comes with the quote from the official page and a confidence score." |
-| (optional, +10 s) | Browse | **Browse awards** in the top bar → search "engineering" → tick **Deadline still open** | "No details at all? Search all 515 awards and filter by uni, type, open deadline or bond." |
-| 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 96 tests; the frontend and backend agree on 515 awards × 80 students; and a hand check of 20 random awards found 91% of fields match the official page." |
+| 0:35-1:00 | The form | Open **/check?demo=1** → **Fill demo student** → point at the PCI line → **Show my matches** | "One page, no sign-up. We work out per capita income and your government bursary tier for you." |
+| 1:00-1:30 | Top 5 | Summary box (likely, possible, highest award) → #1 card: the "✦ Scholaria Advisor · AI" line → **Why it fits** | "Rules decide who's eligible; the AI Advisor only explains why each pick fits you." |
+| 1:30-1:50 | Honesty | **Scholarships** toggle → Sang Nila Utama: "Possible match" + "Check first" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match." |
+| 1:50-2:10 | Coach + stacking | **How to apply** on a top card → the Coach's plan and the Stacking Advisor; back on results, **Save as PDF** | "The Coach plans your application, we flag awards you can't hold together, and you can take the plan with you." |
+| (optional, +10 s) | Browse | **Browse awards** in the top bar → search "engineering" → tick **Deadline still open** | "No details at all? Search all 514 awards and filter by uni, type, open deadline or bond." |
+| 2:10-2:35 | How it's built | Architecture diagram (section 3) | "Claude extracted the data; rules decide; Claude only explains, and code checks every ID and quote. 123 tests; the frontend and backend agree on 514 awards × 80 students; and a hand check of 20 random awards found 91% of fields match the official page." |
 | 2:35-3:00 | Impact + next | Slide | User-try numbers, next steps (polytechnics, reminders, aid offices editing their own data), team. |
 
 _Assign a narrator and a screen recorder; record a backup by the Wed 9 PM freeze and link it in the README._

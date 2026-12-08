@@ -7,10 +7,11 @@
 <meta name="description" content="Answer a few questions about your course, citizenship and household income and see which university bursaries, grants and scholarships you are likely to meet.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Scholaria: financial aid checker for Singapore university students">
-<meta property="og:description" content="See which bursaries, grants and scholarships from six Singapore universities fit you. No sign-up.">
+<meta property="og:description" content="See which bursaries, grants and scholarships from 6 Singapore universities fit you. No sign-up.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
 <!-- TODO(team): add <link rel="canonical" href="https://YOUR-DEPLOYED-URL/"> once the site has a public URL (e.g. after the Vercel deploy). -->
 <meta name="site-kind" content="software">
@@ -54,8 +55,8 @@
 .d-thumb { display: grid; place-items: center; font: 500 11px/1 var(--font-mono); color: #232323; }
 @media (max-width: 639px) { .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 104px; } }
 @media (max-width: 1023px) { .hero__art > .ly-piece--note { left: var(--s-4); bottom: var(--s-4); width: 270px; } }
-/* from 1024 to 1279px the mock sits in a narrow half column: drop its sidebar and amounts so award names keep their room */
-@media (min-width: 1024px) and (max-width: 1279px) { .ly-piece--main .d-win__body { grid-template-columns: minmax(0, 1fr); } .ly-piece--main .d-side { display: none; } .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 104px; } .ly-piece--main .d-row .num { display: none; } }
+/* from 1024 to 1359px the mock sits in a narrow half column: drop its sidebar and amounts so award names keep their room */
+@media (min-width: 1024px) and (max-width: 1359px) { .ly-piece--main .d-win__body { grid-template-columns: minmax(0, 1fr); } .ly-piece--main .d-side { display: none; } .ly-piece--main .d-row { grid-template-columns: 36px minmax(0, 1fr) 104px; } .ly-piece--main .d-row .num { display: none; } }
 
 /* app-frame (sections-library.md): the award list beside the open award's source page */
 .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
@@ -78,25 +79,31 @@
   .app > .app__pane + .app__pane { border-top: 0; }
 }
 
-/* the lanes diagram card */
-#how .panel { --p-h: 560px; }
-@media (max-width: 639px) { #how .panel { background: color-mix(in oklab, var(--ground-surface) 55%, white); } }
 /* the open award fills its pane */
 .app .ui-doc { width: 100%; }
 /* the closing name: a line tall enough for its ascenders */
 .close__word { line-height: 1.05; overflow: clip visible; }
-@media (max-width: 639px) { #how .panel { --p-h: 300px; } }
 .facts { display: grid; gap: var(--s-3); margin-block: var(--s-6); }
 .facts b { font-weight: 500; }
+.how-steps { list-style: none; padding: 0; margin: var(--s-5) 0 0; display: grid; gap: var(--s-5); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1023px) { .how-steps { grid-template-columns: minmax(0, 1fr); gap: var(--s-4); } }
+.how-steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: var(--s-3); align-items: start; }
+.how-steps__n { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 999px; background: var(--p-accent); color: var(--p-accent-ink); font: 500 14px/1 var(--font-mono); }
+.how-steps h3 { font: 500 18px/1.3 var(--font-display); letter-spacing: -0.01em; margin: 4px 0 2px; }
+.how-steps p { margin: 0; color: var(--p-muted); }
+/* the flow diagram card */
+#how .panel { --p-h: 300px; margin-top: var(--s-5); }
+@media (max-width: 1023px) { #how .panel { --p-h: 320px; } }
+@media (max-width: 639px) { #how .panel { --p-h: 420px; background: color-mix(in oklab, var(--ground-surface) 55%, white); } }
 
 /* the FAQ's checklist panel on the lit sage ground */
 .faq-panel { --p-h: 500px; margin-top: var(--s-7); background:
     radial-gradient(80% 70% at 20% 0%, color-mix(in oklab, var(--ground-surface) 80%, white), transparent 70%), var(--ground-bg); }
 .faq-panel .stage > .at-rise { --ax: 40px; --ay: 56px; --fit-max: 420px; }
-@media (max-width: 1023px) { .faq-panel { --p-h: 300px; } #how .panel { --p-h: 400px; } }
+@media (max-width: 1023px) { .faq-panel { --p-h: 300px; } }
 @media (max-width: 639px) { .faq-panel { --p-h: 220px; } }
 /* a phone: the hero's proof line and the footer's lede wait for a wider screen; at 320 the nav keeps its toggle */
-@media (max-width: 639px) { .hero__proof, .footer__lede, #coverage .rows { display: none; } .faq-panel { --p-h: 168px; margin-top: var(--s-5); } .faq-panel .stage > .at-rise { --ax: 16px; --ay: 20px; } #how .facts { margin-block: var(--s-4); } }
+@media (max-width: 639px) { .hero__proof, .footer__lede { display: none; } .faq-panel { --p-h: 168px; margin-top: var(--s-5); } .faq-panel .stage > .at-rise { --ax: 16px; --ay: 20px; }  }
 @media (max-width: 359px) { .nav:not(.is-open) .nav__actions { display: none; } }
 
 /* the counter-rolls figures */
@@ -144,16 +151,14 @@
 <body>
 <!-- type: software (site-kind software)
      deal: hero collage, palette white-mint-tiles, type manrope (funnel failed hero-lines at 48 characters), radius soft, nav nav-centre, footer footer-dark,
-     close close-word, rhythm surface-pairs, buttons pill, mark stack, ground sage, grounds none, effect none
-     moments: counter-rolls in #coverage (the coverage figures roll once as the row comes on screen) -->
+     close close-word, rhythm surface-pairs, buttons pill, mark stack, ground sage, grounds none, effect none -->
 <header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Scholaria</a>
+    <a class="nav__logo" href="#top"><img src="brand/scholaria-icon.png" alt="" width="28" height="28">Scholaria</a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="/awards">Browse awards</a></div>
       <div class="nav__item"><a class="nav__link" href="#how">How it works</a></div>
-      <div class="nav__item"><a class="nav__link" href="#coverage">Coverage</a></div>
       <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
     </nav>
     <div class="nav__actions">
@@ -168,37 +173,37 @@
     <div class="wrap"><div class="hero-text grid hero__grid">
       <div class="hero__text span-5">
         <h1 id="hero-h">Bursary checker for Singapore uni students</h1>
-        <p class="hero__lead">Scholaria checks <span data-stat="total">515</span> bursaries, grants and scholarships from six Singapore universities against your course, citizenship and income, then ranks your top five.</p>
+        <p class="hero__lead">Scholaria checks bursaries, grants and scholarships from 6 Singapore universities against your course, citizenship and income, then ranks your top 5.</p>
         <div class="btn-row"><a class="btn btn--primary" href="/check">Check my eligibility</a><a class="link" href="/awards">Or browse all awards</a></div>
         <p class="hero__proof">No sign-up. Every result links to the university's own page.</p>
       </div>
-      <div class="hero__art span-6 start-7" role="img" aria-label="Scholaria's results for a second-year SIT software engineering student: SYNthesize Bursary and the OCBC SIT Scholarship ranked first, and the Sang Nila Utama Scholarship flagged as needing more info because SIT selects on merit">
+      <div class="hero__art span-6 start-7" role="img" aria-label="Scholaria's results for a second-year SIT software engineering student with S$900 a head (MOE Tier 1): the AM Family Capital Foundation Bursary and the OCBC SIT Scholarship ranked first, and the Sang Nila Utama Scholarship flagged as a possible match because SIT selects on merit">
         <div class="ly-piece ly-piece--main d-win" aria-hidden="true">
           <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>Scholaria · Results for SIT, Year 2</span></div>
           <div class="d-win__body">
             <div class="d-side">
               <span class="is-on"><i></i>Top picks</span><span><i></i>Bursaries &amp; grants</span><span><i></i>Scholarships</span>
-              <span class="d-side__label">Your answers</span><span><i></i>S$900 a head</span><span><i></i>Citizen</span>
+              <span class="d-side__label">Your profile</span><span><i></i>S$900 a head</span><span><i></i>MOE Tier 1</span><span><i></i>Citizen</span>
             </div>
             <div class="d-main">
-              <div class="d-main__head"><h4>Your awards</h4><span class="d-btn">Edit answers</span></div>
-              <div class="d-tabs"><span class="is-on">Top five</span><span>124 likely</span><span>47 need info</span></div>
+              <div class="d-main__head"><h4>Your awards</h4><span class="d-btn">Edit profile</span></div>
+              <div class="d-tabs"><span class="is-on">Top picks</span><span>123 likely</span><span>47 possible</span></div>
               <div class="d-rows">
-                <div class="d-row"><span class="d-thumb" style="background:#d9f5e4">SYN</span><div><b>SYNthesize Bursary</b><small>Only for your programme</small></div><span class="num">S$5,000</span><span class="d-chip">Likely meets</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#e9e4d6">AMP</span><div><b>AMPxSIT Tech Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely meets</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">OCBC</span><div><b>OCBC SIT Scholarship</b><small>SIT · no bond</small></div><span class="num">S$11,000</span><span class="d-chip">Likely meets</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">KS</span><div><b>Kampung Spirit Fund Scholarship</b><small>For your course cluster</small></div><span class="num">S$10,000</span><span class="d-chip">Likely meets</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#f0e2c8">SNU</span><div><b>Sang Nila Utama Scholarship</b><small>Selected on merit</small></div><span class="num">S$15,000</span><span class="d-chip d-chip--low">Needs info</span></div>
-                <div class="d-row"><span class="d-thumb" style="background:#f0e2c8">YI</span><div><b>Yusof Ishak Scholarship</b><small>Selected on merit</small></div><span class="num">S$15,000</span><span class="d-chip d-chip--low">Needs info</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#d9f5e4">AM</span><div><b>AM Family Capital Foundation Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#e9e4d6">AMP</span><div><b>AMPxSIT Tech Bursary</b><small>For your course cluster</small></div><span class="num">Set by SIT</span><span class="d-chip">Likely</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">OCBC</span><div><b>OCBC SIT Scholarship</b><small>SIT · no bond</small></div><span class="num">S$11,000</span><span class="d-chip">Likely</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#dfe9f3">KS</span><div><b>Kampung Spirit Fund Scholarship</b><small>For your course cluster</small></div><span class="num">S$10,000</span><span class="d-chip">Likely</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#f0e2c8">SNU</span><div><b>Sang Nila Utama Scholarship</b><small>Selected on merit</small></div><span class="num">S$15,000</span><span class="d-chip d-chip--low">Possible</span></div>
+                <div class="d-row"><span class="d-thumb" style="background:#f0e2c8">YI</span><div><b>Yusof Ishak Scholarship</b><small>Selected on merit</small></div><span class="num">S$15,000</span><span class="d-chip d-chip--low">Possible</span></div>
               </div>
             </div>
           </div>
         </div>
         <div class="ly-piece ly-piece--note d-card" aria-hidden="true" data-ly-steps="700">
-          <div class="d-card__row"><h5>Sang Nila Utama Scholarship</h5><span class="d-chip d-chip--low" data-step data-step-at="4">Needs info</span></div>
+          <div class="d-card__row"><h5>Sang Nila Utama Scholarship</h5><span class="d-chip d-chip--low" data-step data-step-at="4">Possible match</span></div>
           <div class="d-note__line" data-step><i>✓</i><span>For your <b>Infocomm Technology</b> cluster</span></div>
           <div class="d-note__line" data-step><i>✓</i><span>Need-based: you're in <b>MOE Tier 1</b></span></div>
-          <div class="d-note__line" data-step><i class="warn">!</i><span>SIT picks <b>"deserving"</b> students: never shown as a sure match</span></div>
+          <div class="d-note__line" data-step><i class="warn">!</i><span>SIT picks <b>"deserving"</b> students, so check this before you apply</span></div>
         </div>
       </div>
     </div></div>
@@ -209,13 +214,13 @@
       <div class="grid grid--top">
         <h2 class="span-5" id="awards-h">Eligibility checked against each award's own page</h2>
         <div class="span-6 start-7">
-          <p class="t-lead">Open an award and Scholaria shows the line on the university's page that each of your answers was checked against, with anything doubtful flagged before you apply.</p>
+          <p class="t-lead">Open an award to see who can apply, what it pays and how to apply, with a link to the university's own page. Anything you still need to check is flagged before you apply.</p>
           <p><a class="link" href="/check">Start the checker</a></p>
         </div>
       </div>
       <div class="ui app fill" role="img" aria-label="The award list for a second-year SIT student beside the SYNthesize Bursary's source page, its income and citizenship rules marked as met" data-ui-pause-host>
         <div class="app__pane app__pane--list">
-          <div class="ui ui-panel ui-win" data-ui="window" data-open="Not checked" data-work="Checking" data-done="Likely meets">
+          <div class="ui ui-panel ui-win" data-ui="window" data-open="Not checked" data-work="Checking" data-done="Likely eligible">
             <div class="ui-win__bar">
               <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span class="ui-win__crumb">Scholaria <i>/</i> <b>Your awards</b></span>
@@ -225,9 +230,9 @@
             <div class="ui-win__body">
               <nav class="ui-win__side" aria-hidden="true">
                 <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Likely<em>124</em></span>
-                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Needs info<em>47</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Possible<em>47</em></span>
                 <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg>No<em>339</em></span>
-                <span class="ui-win__label">Kinds</span>
+                <span class="ui-win__label">Type</span>
                 <span class="ui-win__nav"><span class="ui-win__hash">#</span>Bursaries</span>
                 <span class="ui-win__nav"><span class="ui-win__hash">#</span>Grants</span>
               </nav>
@@ -239,13 +244,13 @@
                   <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">EA</span><span class="ui-win__who">EA University Bursary</span><span class="ui-win__sub">All universities · each year</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">S$10k</span></li>
                   <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">HC</span><span class="ui-win__who">Higher Education Community Bursary</span><span class="ui-win__sub">All universities · first degree</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">Yearly</span></li>
                   <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">HE</span><span class="ui-win__who">Higher Education Bursary</span><span class="ui-win__sub">All universities · first degree</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">Yearly</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">ME</span><span class="ui-win__who">MENDAKI Tuition Subsidy</span><span class="ui-win__sub">Community bursary · race not given</span><span class="ui-win__st is-you" data-st>Needs info</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SS</span><span class="ui-win__who">SIT Scholarship</span><span class="ui-win__sub">SIT · merit, assessed by SIT</span><span class="ui-win__st is-you" data-st>Needs info</span><span class="ui-win__age">Fees</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">ME</span><span class="ui-win__who">MENDAKI Tuition Subsidy</span><span class="ui-win__sub">Community bursary · race not given</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">Fees</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">SS</span><span class="ui-win__who">SIT Scholarship</span><span class="ui-win__sub">SIT · merit, assessed by SIT</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">Fees</span></li>
                   <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">OC</span><span class="ui-win__who">OCBC SIT Scholarship</span><span class="ui-win__sub">SIT · for your programme</span><span class="ui-win__st" data-st>Not checked</span><span class="ui-win__age">S$11k</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">SI</span><span class="ui-win__who">SINDA-SIET Bursary</span><span class="ui-win__sub">Community bursary · S$250 a month</span><span class="ui-win__st is-you" data-st>Needs info</span><span class="ui-win__age">S$250</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">SI</span><span class="ui-win__who">SINDA-SIET Bursary</span><span class="ui-win__sub">Community bursary · S$250 a month</span><span class="ui-win__st is-you" data-st>Possible match</span><span class="ui-win__age">S$250</span></li>
                   
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">FS</span><span class="ui-win__who">Forward SITizen Initiative</span><span class="ui-win__sub">SIT · income limit S$750 a head</span><span class="ui-win__st" data-st>Doesn't meet</span><span class="ui-win__age">Fees</span></li>
-                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">SA</span><span class="ui-win__who">SMU Access Plus</span><span class="ui-win__sub">Only for SMU students</span><span class="ui-win__st" data-st>Doesn't meet</span><span class="ui-win__age">Fees</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">FS</span><span class="ui-win__who">Forward SITizen Initiative</span><span class="ui-win__sub">SIT · income limit S$750 a head</span><span class="ui-win__st" data-st>Not eligible</span><span class="ui-win__age">Fees</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">SA</span><span class="ui-win__who">SMU Access Plus</span><span class="ui-win__sub">Only for SMU students</span><span class="ui-win__st" data-st>Not eligible</span><span class="ui-win__age">Fees</span></li>
                 </ul>
               </div>
             </div>
@@ -269,7 +274,7 @@
             <aside class="ui-doc__note ui-panel is-on" aria-live="polite">
               <div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Matches</span></div>
               <div class="ui-doc__msg" data-doc-msg>Your PCI is S$900: S$3,600 shared by 4 people.</div>
-              <div class="ui-doc__where" data-doc-where>Your answers, questions 6 and 7</div>
+              <div class="ui-doc__where" data-doc-where>From your household income and size</div>
             </aside>
           </div>
         </div>
@@ -278,45 +283,18 @@
   </section>
 
   <section class="section ground-surface" id="how" aria-labelledby="how-h">
-    <div class="wrap grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="how-h">Three eligibility answers, never a guess</h2>
-        <p class="t-lead">Each award's published rules are checked one by one. When a rule needs something you haven't told us, Scholaria says so.</p></div>
-        <div class="facts">
-          <p><b>Likely meets:</b> you pass every published rule.</p>
-          <p><b>Needs more info:</b> merit, race or a missing rule.</p>
-          <p><b>Doesn't meet:</b> a rule you fail, with the reason.</p>
-        </div>
-        <a class="link" href="#faq">Read what each answer means</a>
-      </div>
-      <div class="span-6 start-7">
-        <div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "ground": "none", "alt": "Your answers go to Scholaria, which sorts all 515 awards into 124 likely, 47 needing more info and 339 not met (5 more wait on optional questions).", "input": {"label": "Answers", "icon": "ui:clipboard-list", "sub": "S$900 a head"}, "core": {"label": "Scholaria", "icon": "ui:graduation-cap"}, "lanes": [{"label": "Likely", "icon": "ui:circle-check", "done": true, "sub": "124 awards"}, {"label": "More info", "icon": "ui:circle-question-mark", "sub": "47 awards"}, {"label": "Not met", "icon": "ui:circle-x", "sub": "339 awards"}]}</script></div></div>
-      </div>
+    <div class="wrap">
+      <div class="section-head"><h2 id="how-h">How it works</h2>
+      <p class="t-lead">3 steps, about 2 minutes, no sign-up.</p></div>
+      <div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "ground": "none", "alt": "Your profile goes to Scholaria, which checks each award's published rules, sorts the awards you can apply for into likely eligible and possible matches, and ranks your top 5.", "input": {"label": "Your profile", "icon": "ui:clipboard-list", "sub": "Course, citizenship, income"}, "core": {"label": "Scholaria", "icon": "ui:graduation-cap", "sub": "Checks each award's rules"}, "lanes": [{"label": "Likely eligible", "icon": "ui:circle-check", "done": true, "sub": "You meet every rule"}, {"label": "Possible match", "icon": "ui:circle-question-mark", "sub": "One thing to check"}], "output": {"label": "Top 5", "icon": "text:5", "sub": "Ranked, with how to apply"}}</script></div></div>
+        <ol class="how-steps">
+          <li><span class="how-steps__n">1</span><div><h3>Tell us about you</h3><p>Your university, course, year, citizenship and household income. Nothing is saved.</p></div></li>
+          <li><span class="how-steps__n">2</span><div><h3>We check each award's rules</h3><p>Scholaria compares your answers with the rules each award publishes on its official page.</p></div></li>
+          <li><span class="how-steps__n">3</span><div><h3>See your top picks</h3><p>Each one is marked Likely eligible or Possible match, with how to apply.</p></div></li>
+        </ol>
     </div>
   </section>
 
-  <section class="section ground-surface statement" id="coverage" aria-labelledby="coverage-h">
-    <div class="wrap grid grid--top">
-      <div class="span-5">
-        <div class="section-head"><h2 id="coverage-h">Every bursary rule from the universities' own pages</h2>
-        <p class="t-lead">Each rule keeps the sentence it came from, so you can check it yourself.</p></div>
-        <ul class="rows">
-          <li><span class="rows__name">SIT</span><span class="rows__value" data-stat="SIT" data-stat-unit>317 awards</span></li>
-          <li><span class="rows__name">SUTD</span><span class="rows__value" data-stat="SUTD" data-stat-unit>115 awards</span></li>
-          <li><span class="rows__name">SMU</span><span class="rows__value" data-stat="SMU" data-stat-unit>45 awards</span></li>
-          <li><span class="rows__name">NUS</span><span class="rows__value" data-stat="NUS" data-stat-unit>16 awards</span></li>
-          <li><span class="rows__name">SUSS</span><span class="rows__value" data-stat="SUSS" data-stat-unit>9 awards</span></li>
-          <li><span class="rows__name">NTU</span><span class="rows__value" data-stat="NTU" data-stat-unit>5 awards</span></li>
-          <li><span class="rows__name">National schemes, any university</span><span class="rows__value" data-stat="ANY" data-stat-unit>8 awards</span></li>
-        </ul>
-      </div>
-      <div class="span-6 start-7 stats" data-moment="counter-rolls">
-        <div class="stat"><p class="t-stat" data-stat="total">515</p><p class="t-small muted">bursaries, grants and scholarships</p></div>
-        <div class="stat"><p class="t-stat">6</p><p class="t-small muted">universities, plus national schemes</p></div>
-        <div class="stat"><p class="t-stat">5</p><p class="t-small muted">top matches ranked for you</p></div>
-      </div>
-    </div>
-  </section>
 
   <section class="section" id="faq" aria-labelledby="faq-h">
     <div class="wrap grid grid--top">
@@ -342,8 +320,8 @@
       <div class="span-6 start-7 faq">
         <div class="faq__item"><h3>Do I need an account to check eligibility?</h3><p>No. Your answers stay in this browser tab and go when you close it.</p></div>
         <div class="faq__item"><h3>Is my income saved after the eligibility check?</h3><p>No. It is used to rank your awards and never stored or put in a link.</p></div>
-        <div class="faq__item"><h3>What is per capita income for a bursary?</h3><p>Your household's gross monthly income divided by the people in it. S$3,600 for four is S$900.</p></div>
-        <div class="faq__item"><h3>Does "likely meets" mean I'll get the bursary?</h3><p>No. You pass the published rules; the award provider makes the final decision.</p></div>
+        <div class="faq__item"><h3>What is per capita income for a bursary?</h3><p>Your household's gross monthly income divided by the people in it. S$3,600 for 4 people is S$900.</p></div>
+        <div class="faq__item"><h3>Does "likely eligible" mean I'll get the bursary?</h3><p>No. You meet the published rules; the award provider makes the final decision.</p></div>
       </div>
     </div>
   </section>
@@ -361,12 +339,11 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Scholaria</a>
+          <a class="nav__logo" href="#top"><img src="brand/scholaria-icon.png" alt="" width="28" height="28">Scholaria</a>
           <p class="footer__lede">Financial aid, matched to you.</p>
         </div>
         <div class="span-2 footer__col"><h3>Awards</h3><ul><li><a href="/awards">Browse all awards</a></li><li><a href="/check">Check eligibility</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>How it works</h3><ul><li><a href="#how">Three answers</a></li><li><a href="#awards">Source pages</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Coverage</h3><ul><li><a href="#coverage">Universities</a></li><li><a href="#coverage">National schemes</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>How it works</h3><ul><li><a href="#how">3 steps</a></li><li><a href="#awards">Source pages</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Questions</h3><ul><li><a href="#faq">Your data</a></li><li><a href="#faq">What results mean</a></li></ul></div>
       </div>
       <div class="footer__legal">
@@ -377,17 +354,6 @@
   </div>
 </footer>
 
-<a href="/chat" class="chat-float" aria-label="Chat with Scholaria" title="Ask Scholaria">
-  <svg viewBox="0 0 24 24" fill="none"
-       stroke="currentColor" stroke-width="2"
-       stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5
-             8.4 8.4 0 0 1-4-.9L3 21l1.9-5.5
-             a8.4 8.4 0 0 1-.9-4
-             A8.5 8.5 0 0 1 12.5 3
-             h.5a8.5 8.5 0 0 1 8 8v.5z"/>
-  </svg>
-</a>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>

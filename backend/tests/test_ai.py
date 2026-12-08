@@ -8,7 +8,7 @@ import pytest
 from scholaria import config
 from scholaria.ai import reranker
 from scholaria.ai.guardrail import GuardResult, Guardrail, NoGuardrail
-from scholaria.models import LLMPick, MissedRule, RerankOutput, SoftCriterionJudgement, StudentProfile
+from scholaria.models import CoachPlan, LLMPick, MissedRule, RerankOutput, SoftCriterionJudgement, StudentProfile
 from scholaria.rules.evaluator import match
 from tests.test_evaluator import award, student
 
@@ -205,3 +205,38 @@ def test_default_reviews_only_the_top_5_per_tab(monkeypatch):
     _, info = reranker.rerank(student(), res["pci_monthly_sgd"], res["results"], by_id, call=call, guardrail=NoGuardrail())
     assert info.shortlist_size == 10 and len(seen["ids"]) == 10
     assert sum(i.startswith("sit-b") for i in seen["ids"]) == 5 and sum(i.startswith("sit-s") for i in seen["ids"]) == 5
+
+
+def test_coach_plan_reaches_the_result_and_the_output_check():
+    plan = CoachPlan(documents=["Latest transcript"], essay_tips=["Your robotics CCA leadership"], next_step="Apply when the window opens.")
+    seen = {}
+
+    class Spy(NoGuardrail):
+        def check_output(self, text):
+            seen["text"] = text
+            return super().check_output(text)
+
+    p = student(highlights="Led the robotics CCA")
+    res = match(p, AWARDS)
+    results, info = reranker.rerank(
+        p, res["pci_monthly_sgd"], res["results"], BY_ID,
+        call=lambda s, u: RerankOutput(ranking=[pick("sit-a", coach=plan)]), guardrail=Spy(),
+    )
+    a = next(r for r in results if r.award_id == "sit-a")
+    assert info.used and a.ai.coach == plan
+    assert "robotics CCA leadership" in seen["text"]  # the Coach's text is safety-checked too
+
+
+# ---------- GPA: Claude sees a band, never the number ----------
+@pytest.mark.parametrize("gpa,scale,band", [
+    (4.27, 5.0, "outstanding"),     # 0.854
+    (3.76, 5.0, "above_average"),   # 0.752
+    (3.2, 5.0, "average"),          # 0.64
+    (3.4, 4.0, "outstanding"),      # 0.85
+    (None, None, None),
+])
+def test_ai_profile_sends_gpa_band_not_number(gpa, scale, band):
+    prof = reranker.ai_profile(student(gpa=gpa, gpa_scale=scale), 900.0, None)
+    assert "gpa" not in prof and "gpa_scale" not in prof
+    assert prof["gpa_band"] == band
+    assert "strong GPA" in reranker.SYSTEM and "Never write a GPA number" in reranker.SYSTEM

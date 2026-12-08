@@ -4,6 +4,8 @@
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { api, profileStore } from "@/lib/api";
+import { STATUS_TEXT } from "@/lib/format";
+import { plainMissing, plainReason } from "@/lib/plain";
 import type { ChatScheme, StudentProfile } from "@/lib/types";
 
 type ChatMessage = {
@@ -122,7 +124,7 @@ export default function ChatPage() {
             <p className="text-xs text-muted">
             {fromForm
               ? `Using your answers from the form (${profile?.university ?? ""}). Nothing is saved.`
-              : "Rule-based financial assistance recommendations. Nothing is saved."}
+              : "Matches come from each award's published rules. Nothing is saved."}
             </p>
         </div>
 
@@ -181,22 +183,18 @@ export default function ChatPage() {
                                   : "bg-no-bg text-no"
                             }`}
                           >
-                            {scheme.status === "likely_meets"
-                              ? "Likely meets"
-                              : scheme.status === "needs_info"
-                                ? "Needs more information"
-                                : "Doesn't match your details"}
+                            {STATUS_TEXT[scheme.status]}
                           </span>
                         </div>
 
                         {scheme.reasons.length > 0 && (
                           <div className="mt-3">
                             <p className="text-xs font-medium text-muted">
-                              WHY IT MATCHED
+                              WHY IT FITS
                             </p>
                             <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-muted">
                               {scheme.reasons.map((reason, i) => (
-                                <li key={i}>{reason}</li>
+                                <li key={i}>{plainReason(reason)}</li>
                               ))}
                             </ul>
                           </div>
@@ -205,11 +203,11 @@ export default function ChatPage() {
                         {scheme.missing.length > 0 && (
                           <div className="mt-3">
                             <p className="text-xs font-medium text-muted">
-                              INFORMATION STILL NEEDED
+                              CHECK BEFORE APPLYING
                             </p>
                             <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-muted">
                               {scheme.missing.map((item, i) => (
-                                <li key={i}>{item}</li>
+                                <li key={i}>{plainMissing(item)}</li>
                               ))}
                             </ul>
                           </div>
@@ -238,7 +236,7 @@ export default function ChatPage() {
                             href={`/awards/${encodeURIComponent(scheme.id)}`}
                             className="font-medium underline underline-offset-4"
                           >
-                            Rules and evidence
+                            How to apply
                           </Link>
                           {scheme.source_url && (
                             <a

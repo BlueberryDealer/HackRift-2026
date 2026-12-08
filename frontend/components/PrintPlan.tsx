@@ -1,6 +1,7 @@
 // "Save my plan": a print-only summary of the results (the browser's print dialog saves it as a PDF).
 // It never shows the raw household income, and nothing is sent or stored.
 import { deadlineState, documentsFor, formatAmount, institutionLabel, STATUS_TEXT } from "@/lib/format";
+import { plainMissing } from "@/lib/plain";
 import { RESULT_TABS, tabOf, type MatchResponse, type StudentProfile } from "@/lib/types";
 
 const sgd = (n: number) => `S$${n.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
@@ -25,7 +26,7 @@ export function PrintPlan({ data, profile }: { data: MatchResponse; profile: Stu
             .join(" · ")}
         </p>
         <p>
-          Per capita income: {data.pci_monthly_sgd != null ? `${sgd(data.pci_monthly_sgd)} a month` : "not given"}
+          Household income per person: {data.pci_monthly_sgd != null ? `${sgd(data.pci_monthly_sgd)} a month` : "not given"}
           {tier?.eligible && tier.tier ? ` · MOE bursary Tier ${tier.tier}` : ""} · Made on {today}
         </p>
       </header>
@@ -49,7 +50,7 @@ export function PrintPlan({ data, profile }: { data: MatchResponse; profile: Stu
                     {a.bond_years ? ` · ${a.bond_years}-year bond` : ""}
                   </p>
                   {r.status === "needs_info" && r.missing.length > 0 && (
-                    <p>Check before applying: {r.missing.slice(0, 2).join("; ")}</p>
+                    <p>Check before applying: {r.missing.slice(0, 2).map(plainMissing).join("; ")}</p>
                   )}
                   <p className="break-all text-[9pt]">Official page: {a.source_url}</p>
                 </li>

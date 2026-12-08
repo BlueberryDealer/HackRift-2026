@@ -12,14 +12,13 @@ export default function CheckPage() {
         </h1>
         <p className="text-lg text-muted">
           Scholarships, bursaries and grants are scattered across dozens of pages. Answer a few questions and Scholaria
-          checks the published criteria for you, ranks your top 5, and shows exactly why, with a link to the official
-          source.
+          checks the published criteria for you and shows your best matches, with what to check and how to apply.
         </p>
         <ul className="space-y-3 text-sm">
           {[
-            ["Honest results", "Each award is marked likely meets, needs more info, or doesn't meet. Unknown is never shown as eligible."],
-            ["Explained, with sources", "Every result quotes the source page and flags bonds, closed windows and outdated dates."],
-            ["Private by design", "No sign-up, no NRIC, no payslips. Your answers aren't stored."],
+            ["Honest results", "Each award is marked likely eligible or a possible match, with what to check. We never guess that you qualify."],
+            ["From the official pages", "Every award links to its official page and flags bonds and deadlines."],
+            ["Private", "No sign-up, no NRIC, no payslips. Your answers aren't stored."],
           ].map(([t, d]) => (
             <li key={t} className="flex gap-3">
               <span aria-hidden className="mt-0.5 text-ok">●</span>
@@ -29,7 +28,7 @@ export default function CheckPage() {
             </li>
           ))}
         </ul>
-        <p className="text-xs text-muted">{count} awards checked. Records are still under review.</p>
+        <p className="text-xs text-muted">{count} awards from 6 universities and national schemes.</p>
       </section>
       <ProfileForm />
     </div>

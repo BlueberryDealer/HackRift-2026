@@ -164,7 +164,7 @@ export function chatReply(rawMessage: string, given: StudentProfile | null, d: C
       const pci = computePci(profile);
       const r = evaluate(best, profile, pci, d.clusters, d.tiers, studentTier(profile, pci, d.tiers), mergeRules(d.rules)).result;
       return reply(
-        `Here's what we have on ${best.name}:\n\n${awardFacts(best).join("\n")}\n\nOpen the award page for each rule and the quote it came from.`,
+        `Here's what we have on ${best.name}:\n\n${awardFacts(best).join("\n")}\n\nOpen the award page for who can apply and how to apply.`,
         { schemes: [scheme(best, r)], suggestions: ["What documents do I need?", "Show me other scholarships", "Find bursaries for me"] },
       );
     }

@@ -36,9 +36,9 @@ export function deadlineState(a: AwardRecord): { state: DeadlineState; label: st
 }
 
 export const STATUS_TEXT: Record<MatchStatus, string> = {
-  likely_meets: "Likely meets known criteria",
-  needs_info: "Needs more info",
-  does_not_meet: "Doesn't meet",
+  likely_meets: "Likely eligible",
+  needs_info: "Possible match",
+  does_not_meet: "Not eligible",
 };
 
 export function institutionLabel(a: AwardRecord): string {
@@ -71,8 +71,8 @@ export function documentsFor(award: AwardRecord): { docs: string[]; general: boo
   return {
     general: true,
     docs: [
-      "NRIC or passport (you'll show it to the uni, not to Scholaria)",
-      "Household income documents for every member (e.g. payslips, CPF statements)",
+      "NRIC or passport (you show it to the university, never to Scholaria)",
+      "Household income documents for everyone in your household (e.g. payslips, CPF statements)",
       "Latest academic results",
       ...(award.type === "scholarship" ? ["CCA, leadership and volunteering records", "Personal statement or essay"] : []),
     ],

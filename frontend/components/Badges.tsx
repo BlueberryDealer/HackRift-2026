@@ -9,33 +9,31 @@ export function StatusChip({ status }: { status: MatchStatus }) {
     needs_info: "bg-info-bg text-info",
     does_not_meet: "bg-no-bg text-no",
   }[status];
-  const icon = { likely_meets: "✓", needs_info: "?", does_not_meet: "✗" }[status];
+  const icon = { likely_meets: "✓", needs_info: "", does_not_meet: "✗" }[status];
   return (
     <span className={`${base} ${cls}`}>
-      <span aria-hidden>{icon}</span>
+      {icon && <span aria-hidden>{icon}</span>}
       {STATUS_TEXT[status]}
     </span>
   );
 }
 
-/** `hideUnknown`: the results page already says once, at the top, that most deadlines aren't published. */
+/** `hideUnknown`: the results page already says once, at the top, when to apply, so cards skip
+ *  "Deadline not published". Dates that look old are flagged on the award page, not on cards. */
 export function DeadlineBadge({ award, hideUnknown = false }: { award: AwardRecord; hideUnknown?: boolean }) {
   const d = deadlineState(award);
-  if (hideUnknown && d.state === "unknown")
-    return d.stale ? <span className={`${base} bg-info-bg text-info`}>⚠ Dates may be outdated</span> : null;
+  if (hideUnknown && d.state === "unknown") return null;
   const cls =
     d.state === "open" ? "bg-ok-bg text-ok" : d.state === "closed" ? "bg-no-bg text-no" : "bg-surface-2 text-muted";
-  return (
-    <span className="inline-flex flex-wrap gap-1">
-      <span className={`${base} ${cls}`}>{d.label}</span>
-      {d.stale && <span className={`${base} bg-info-bg text-info`}>⚠ Dates may be outdated</span>}
-    </span>
-  );
+  return <span className={`${base} ${cls}`}>{d.label}</span>;
 }
 
 export function BondBadge({ award }: { award: AwardRecord }) {
-  if (award.bond_years == null) return <span className={`${base} bg-surface-2 text-muted`}>Bond not stated</span>;
-  if (award.bond_years === 0) return <span className={`${base} bg-surface-2 text-ink`}>No bond</span>;
+  // Bonds come with scholarships; on a bursary or grant an unstated bond is just noise.
+  if (award.bond_years == null)
+    return award.type === "scholarship" ? <span className={`${base} bg-surface-2 text-muted`}>Bond not stated</span> : null;
+  if (award.bond_years === 0)
+    return award.type === "scholarship" ? <span className={`${base} bg-surface-2 text-ink`}>No bond</span> : null;
   return (
     <span className={`${base} bg-info-bg text-info`}>
       ⚠ {award.bond_years}-year bond
@@ -45,10 +43,4 @@ export function BondBadge({ award }: { award: AwardRecord }) {
 
 export function TypeBadge({ award }: { award: AwardRecord }) {
   return <span className={`${base} bg-surface-2 text-muted capitalize`}>{award.type}</span>;
-}
-
-export function ReviewBadge({ award }: { award: AwardRecord }) {
-  return award.review_status === "approved" ? (
-    <span className={`${base} bg-ok-bg text-ok`}>Checked by team</span>
-  ) : null;
 }

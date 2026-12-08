@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AwardCard } from "@/components/AwardCard";
+import { api, coachStore, picksStore, profileStore } from "@/lib/api";
 import { PrintPlan } from "@/components/PrintPlan";
-import { biggestAward, formatAmount } from "@/lib/format";
-import { api, profileStore } from "@/lib/api";
-import { RESULT_TABS, tabOf, type AwardRecord, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
+import { StackingNote } from "@/components/StackingNote";
+import { yearlyAmount } from "@/lib/ranking";
+import { RESULT_TABS, tabOf, type AwardRecord, type CoachPlan, type MatchResponse, type MatchResult, type ResultTab, type StudentProfile } from "@/lib/types";
 
 type AiState = "loading" | "done" | "off";
 
@@ -15,7 +16,6 @@ export default function ResultsPage() {
   const [data, setData] = useState<MatchResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [aiState, setAiState] = useState<AiState>("loading");
-  const [aiNote, setAiNote] = useState<string | null>(null);
   const [tab, setTab] = useState<ResultTab>("bursaries_grants");
 
   // Two steps: the rules-only ranking shows at once, then the AI rerank (one Claude call on the
@@ -40,13 +40,26 @@ export default function ResultsPage() {
         if (d.ai?.used) setData(d);
         else setData((cur) => cur ?? d);
         setAiState(d.ai?.used ? "done" : "off");
-        if (d.ai && !d.ai.used) setAiNote(d.ai.note ?? null);
+        // The Coach's plans for the top picks, for the award pages.
+        const plans: Record<string, CoachPlan> = {};
+        for (const r of d.ai?.used ? d.results : []) if (r.ai?.coach) plans[r.award_id] = r.ai.coach;
+        if (Object.keys(plans).length) coachStore.save(plans);
+        else coachStore.clear();
       })
       .catch(() => !cancelled && setAiState("off"));
     return () => {
       cancelled = true;
     };
   }, []);
+
+  // Remember the top picks of both tabs for the Stacking Advisor on each award page.
+  useEffect(() => {
+    if (!data) return;
+    const picks = RESULT_TABS.flatMap((t) =>
+      data.results.filter((r) => tabOf(data.awards[r.award_id].type) === t.key).slice(0, 5),
+    ).map((r) => data.awards[r.award_id]);
+    picksStore.save(picks.map(({ id, name, type, stacking }) => ({ id, name, type, stacking })));
+  }, [data]);
 
   if (profile === null) {
     return (
@@ -58,7 +71,7 @@ export default function ResultsPage() {
     );
   }
   if (error) return <Shell><p className="text-no">Couldn&apos;t load results: {error}</p></Shell>;
-  if (!data || !profile) return <Shell><p className="text-muted">Checking every award against your answers…</p></Shell>;
+  if (!data || !profile) return <Shell><p className="text-muted">Finding awards that match your answers…</p></Shell>;
 
   // /match returns only awards that aren't "does not meet", every likely-meets ranked first.
   // Each tab keeps that order (and the AI's order within a status) for its own award types.
@@ -68,14 +81,19 @@ export default function ResultsPage() {
   const shown = byTab[tab];
   const top = shown.slice(0, 5);
   const rest = shown.slice(5);
-  // Most awards don't publish a deadline: say so once, above the list, instead of on every card.
-  const noDeadline = top.filter((r) => !data.awards[r.award_id].application_deadline).length >= 3;
   const tabLabel = RESULT_TABS.find((t) => t.key === tab)!.label.toLowerCase();
   const { hidden, hidden_by_field } = data.counts;
   const skippedQuestions = Object.entries(hidden_by_field ?? {})
     .sort((x, y) => (y[1] ?? 0) - (x[1] ?? 0))
-    .map(([f, n]) => `${SKIPPED_LABELS[f] ?? f} (${n})`)
-    .join(", ");
+    .map(([f]) => SKIPPED_LABELS[f] ?? f);
+  const skippedText =
+    skippedQuestions.length > 1
+      ? `${skippedQuestions.slice(0, -1).join(", ")} and ${skippedQuestions.at(-1)}`
+      : (skippedQuestions[0] ?? "a few optional questions");
+  const likelyAll = data.results.filter((r) => r.status === "likely_meets");
+  // The most any single likely award pays a year. Not a total: most awards can't be held together.
+  const bestYearly = Math.max(0, ...likelyAll.map((r) => yearlyAmount(data.awards[r.award_id]) ?? 0));
+  const when = applyWindow(profile.university);
 
   const { likely: likelyHere, biggest } = biggestAward(shown, data.awards);
 
@@ -83,105 +101,78 @@ export default function ResultsPage() {
     <>
     <PrintPlan data={data} profile={profile} />
     <Shell print>
-      <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
-        <div className="text-sm space-y-0.5">
-          <p className="font-medium">
-            {[profile.university, profile.study_year && `Year ${profile.study_year}`, profile.citizenship, profile.enrolment_status]
-              .filter(Boolean)
-              .join(" · ")}
-          </p>
-          <p className="text-muted line-clamp-2 sm:line-clamp-none">
-            {profile.programme ?? "Programme not given"} · PCI{" "}
-            {data.pci_monthly_sgd != null ? `S$${data.pci_monthly_sgd.toLocaleString("en-SG", { maximumFractionDigits: 0 })}/month` : "unknown"}
-          </p>
+      <SummaryStrip
+        profile={profile}
+        data={data}
+        likely={likelyAll.length}
+        possible={data.results.length - likelyAll.length}
+        bestYearly={bestYearly}
+        when={when}
+      />
+
+      {hidden > 0 && (
+        <p className="text-sm text-muted">
+          {hidden} more award{hidden === 1 ? " depends" : "s depend"} on questions you skipped ({skippedText}).{" "}
+          <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if you qualify.
+        </p>
+      )}
+
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start">
+        <div className="min-w-0 space-y-5">
+          <div role="tablist" aria-label="Award type" className="flex w-full sm:w-fit rounded-full bg-surface-2 p-1">
+            {RESULT_TABS.map((t) => {
+              const on = tab === t.key;
+              return (
+                <button
+                  key={t.key}
+                  id={`tab-${t.key}`}
+                  role="tab"
+                  type="button"
+                  aria-selected={on}
+                  aria-controls="tab-panel"
+                  onClick={() => setTab(t.key)}
+                  className={`flex-1 sm:flex-none rounded-full px-4 py-2 text-sm whitespace-nowrap transition ${
+                    on ? "bg-surface font-semibold shadow-sm" : "text-muted hover:text-ink"
+                  }`}
+                >
+                  {t.label}
+                  <span className={`ml-1.5 font-mono text-xs ${on ? "text-ink" : "text-muted"}`}>{byTab[t.key].length}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          <section id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="space-y-4">
+            {top.length > 0 && (
+              <div className="space-y-1">
+                <h2 className="font-serif text-2xl font-semibold">
+                  Your top {top.length} {tabLabel}
+                </h2>
+                <AiStatus state={aiState} />
+              </div>
+            )}
+            {top.length === 0 && (
+              <p className="text-muted">
+                No {tabLabel} match your answers yet.{" "}
+                <Link href="/check" className="text-brand hover:underline">Add more details</Link> to check more awards.
+              </p>
+            )}
+            {top.map((r, i) => (
+              <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} hideUnknownDeadline />
+            ))}
+          </section>
+
+          {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} />}
         </div>
-        <div className="flex shrink-0 items-center gap-4 text-sm">
-          <button
-            type="button"
-            onClick={() => window.print()}
-            className="rounded-full border border-line px-3 py-1.5 font-medium hover:bg-surface-2"
-          >
-            Save my plan (PDF)
-          </button>
-          <Link href="/check" className="font-medium text-brand hover:underline">
-            ← Edit answers
-          </Link>
-        </div>
+
+        <aside className="space-y-4 lg:sticky lg:top-20">
+          <StackingNote awards={top.map((r) => data.awards[r.award_id])} />
+          <section className="hidden lg:block rounded-2xl border border-line bg-surface p-5 space-y-2 text-sm">
+            <h2 className="font-serif text-lg font-semibold">When to apply</h2>
+            <p className="text-muted">{when.detail}</p>
+          </section>
+        </aside>
       </div>
-
-      <AiStatus state={aiState} data={data} note={aiNote} />
-
-      <div role="tablist" aria-label="Award type" className="flex gap-2 border-b border-line">
-        {RESULT_TABS.map((t) => {
-          const rows = byTab[t.key];
-          const likely = rows.filter((r) => r.status === "likely_meets").length;
-          const on = tab === t.key;
-          return (
-            <button
-              key={t.key}
-              id={`tab-${t.key}`}
-              role="tab"
-              type="button"
-              aria-selected={on}
-              aria-controls="tab-panel"
-              onClick={() => setTab(t.key)}
-              className={`-mb-px border-b-2 px-3 py-2 text-sm text-left ${
-                on ? "border-ink font-semibold" : "border-transparent text-muted hover:text-ink"
-              }`}
-            >
-              {t.label}
-              <span className="block text-xs font-normal text-muted">
-                {likely} likely · {rows.length - likely} need info
-              </span>
-            </button>
-          );
-        })}
-      </div>
-
-      <section id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="space-y-4">
-        <h2 className="font-serif text-2xl font-semibold">
-          Your top {top.length} {tabLabel}
-        </h2>
-        {likelyHere > 0 && (
-          <p className="text-sm">
-            You likely qualify for <strong>{likelyHere}</strong> {tabLabel}.
-            {biggest && (
-              <>
-                {" "}Of those that publish an amount, the biggest pays <strong>{formatAmount(biggest)}</strong> (
-                {biggest.name}).
-              </>
-            )}{" "}
-            <span className="text-muted">Some awards can&apos;t be combined, so check each one&apos;s terms.</span>
-          </p>
-        )}
-        {top.length === 0 && <p className="text-muted">No {tabLabel} matched. Try filling in more details.</p>}
-        {top.map((r, i) => (
-          <AwardCard key={r.award_id} award={data.awards[r.award_id]} result={r} rank={i + 1} hideUnknownDeadline={noDeadline} />
-        ))}
-      </section>
-
-      <section aria-label="Before you apply" className="space-y-3 rounded-2xl border border-line p-4 sm:p-5">
-        <h2 className="font-semibold">Before you apply</h2>
-        <MoeTierLine tier={data.moe_tier ?? null} />
-
-        {hidden > 0 && (
-          <p className="text-sm text-muted">
-            {hidden} award{hidden === 1 ? " is" : "s are"} hidden because you skipped optional questions: {skippedQuestions}.{" "}
-            <Link href="/check" className="text-brand hover:underline">Answer them</Link> to see if they fit.
-          </p>
-        )}
-
-        {noDeadline && <WhenToApply university={profile.university} />}
-      </section>
-
-      {rest.length > 0 && <MoreAwards key={tab} rows={rest} awards={data.awards} label={tabLabel} hideUnknownDeadline={noDeadline} />}
-
-      <p className="text-xs text-muted">
-        Eligibility and ranking come from fixed rules applied to each award&apos;s official page: every likely match first,
-        then points for fit, amount, bond and deadline (open &quot;Why this?&quot; on any award to see them). The AI only
-        writes explanations. It can move an award to &quot;needs more info&quot; when it quotes a rule from the source, but
-        never the other way. The provider makes the final decision.
-      </p>
     </Shell>
     </>
   );
@@ -197,87 +188,137 @@ const SKIPPED_LABELS: Record<string, string> = {
   gpa: "GPA",
 };
 
+type ApplyWindow = { short: string; detail: string };
+
 // What each university publishes about its application window (from the award pages and FAS brochures).
-const APPLY_WINDOWS: Partial<Record<string, string>> = {
-  SIT: "SIT runs one financial aid window a year; the last one was 1 Jul to 31 Aug 2026. Most SIT awards don't publish their own deadline, so watch SIT's financial aid page for the next window.",
+const APPLY_WINDOWS: Partial<Record<string, ApplyWindow>> = {
+  SIT: {
+    short: "SIT opens one financial aid window a year (last: 1 Jul to 31 Aug 2026).",
+    detail:
+      "SIT runs one financial aid window a year; the last one was 1 Jul to 31 Aug 2026. Most SIT awards don't publish their own deadline, so watch SIT's financial aid page for the next window.",
+  },
 };
 
-function WhenToApply({ university }: { university: string | null }) {
-  const text =
-    (university && APPLY_WINDOWS[university]) ??
-    "Most of these awards don't publish a deadline. Check each official page, or ask your university's financial aid office when applications open.";
+function applyWindow(university: string | null): ApplyWindow {
   return (
-    <p className="rounded-xl border border-line bg-surface-2/60 p-3 text-sm">
-      <span className="font-medium">When to apply: </span>
-      {text}
-    </p>
+    (university && APPLY_WINDOWS[university]) || {
+      short: "Most awards don't publish a deadline, so check each official page.",
+      detail:
+        "Most of these awards don't publish a deadline. Check each official page, or ask your university's financial aid office when applications open.",
+    }
   );
 }
 
 const sgd = (n: number) => `S$${n.toLocaleString("en-SG", { maximumFractionDigits: 0 })}`;
 
-/** "Your PCI of S$1,575 is Tier 3" for MOE government bursaries, with the source. */
-function MoeTierLine({ tier }: { tier: MatchResponse["moe_tier"] }) {
-  if (!tier) return null;
-  const measure =
-    tier.basis === "ghi" && tier.ghi_monthly_sgd != null
-      ? `gross household income of ${sgd(tier.ghi_monthly_sgd)}/month`
-      : tier.pci_monthly_sgd != null
-        ? `PCI of ${sgd(tier.pci_monthly_sgd)}`
-        : "household income";
+/** One box above the results: who you are, your MOE tier, three numbers, and when to apply. */
+function SummaryStrip({
+  profile,
+  data,
+  likely,
+  possible,
+  bestYearly,
+  when,
+}: {
+  profile: StudentProfile;
+  data: MatchResponse;
+  likely: number;
+  possible: number;
+  bestYearly: number;
+  when: ApplyWindow;
+}) {
+  const tier = data.moe_tier ?? null;
+  const tierText = tier ? (tier.eligible ? `MOE bursary Tier ${tier.tier}` : "Above MOE bursary tiers") : null;
   return (
-    <p className="text-sm">
-      {tier.eligible ? (
-        <>
-          Your {measure} is <strong>Tier {tier.tier}</strong> for government bursaries
-        </>
-      ) : (
-        <>Your household income is above the government bursary tiers (PCI over S$3,000 and income over S$12,000)</>
-      )}{" "}
-      <span className="text-muted">
-        (MOE, {tier.academic_year ?? "AY2026"}
-        {tier.source_url && (
-          <>
-            ,{" "}
-            <a href={tier.source_url} target="_blank" rel="noreferrer" className="underline">
-              source
-            </a>
-          </>
-        )}
-        ). Need-based awards that don&apos;t state an income limit are checked against these tiers.
-      </span>
-    </p>
+    <section className="rounded-2xl border border-line bg-surface p-4 sm:p-5 flex flex-col gap-4">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 space-y-0.5">
+          <p className="font-semibold">
+            {[profile.university, profile.study_year && `Year ${profile.study_year}`].filter(Boolean).join(" · ")}
+            {tierText && (
+              <>
+                {" · "}
+                {tier?.source_url ? (
+                  <a
+                    href={tier.source_url}
+                    target="_blank"
+                    rel="noreferrer"
+                    title={`Government bursary bands, ${tier.academic_year ?? "AY2026"}`}
+                    className="whitespace-nowrap underline decoration-dotted underline-offset-4"
+                  >
+                    {tierText}
+                  </a>
+                ) : (
+                  tierText
+                )}
+              </>
+            )}
+          </p>
+          <p className="text-sm text-muted">
+            {[
+              profile.programme,
+              profile.citizenship,
+              data.pci_monthly_sgd != null ? `${sgd(data.pci_monthly_sgd)} per person a month` : "Income not given",
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+        </div>
+        <div className="flex shrink-0 flex-col items-end gap-2 text-sm sm:flex-row sm:items-center sm:gap-4">
+          <Link href="/check" className="font-medium text-brand hover:underline">
+            Edit profile
+          </Link>
+          <button
+            type="button"
+            onClick={() => window.print()}
+            className="rounded-full border border-line px-3 py-1.5 font-medium whitespace-nowrap hover:bg-surface-2"
+          >
+            Save as PDF
+          </button>
+        </div>
+      </div>
+      <dl className={`grid gap-2 sm:gap-3 ${bestYearly > 0 ? "grid-cols-3" : "grid-cols-2"}`}>
+        <Stat value={String(likely)} label="Likely eligible" />
+        <Stat value={String(possible)} label="Possible matches" />
+        {bestYearly > 0 && <Stat value={sgd(bestYearly)} label="Highest award, per year" />}
+      </dl>
+      <p className="text-sm lg:hidden">
+        <span className="font-medium">When to apply: </span>
+        <span className="text-muted">{when.short}</span>
+      </p>
+    </section>
   );
 }
 
-function AiStatus({ state, data, note }: { state: AiState; data: MatchResponse; note: string | null }) {
+function Stat({ value, label }: { value: string; label: string }) {
+  return (
+    <div className="flex flex-col rounded-xl bg-surface-2/60 px-3 py-2.5">
+      <dt className="order-2 text-xs text-muted leading-snug">{label}</dt>
+      <dd className="order-1 font-serif text-lg sm:text-2xl font-semibold leading-tight">{value}</dd>
+    </div>
+  );
+}
+
+function AiStatus({ state }: { state: AiState }) {
   if (state === "loading")
     return (
       <p className="text-sm text-muted flex items-center gap-2" role="status">
         <span aria-hidden className="inline-block size-2 rounded-full bg-accent animate-pulse" />
-        AI advisor is writing explanations for your top matches…
+        Personalising your top picks…
       </p>
     );
-  if (state === "off")
-    return note ? <p className="text-xs text-muted">AI advisor not used: {note}.</p> : null;
-  const ai = data.ai;
-  if (!ai?.used) return null;
+  if (state === "off") return null;
   return (
-    <div className="text-sm text-muted space-y-1" role="status">
-      <p>
-        ✦ Explanations by the AI advisor for your top {ai.shortlist_size} matches{ai.cached ? " (cached)" : ""}
-        {ai.demoted ? `. ${ai.demoted} moved to “needs more info” because the source states a rule we hadn't checked.` : "."}
-        {ai.guardrail === "checked" && " Explanations safety-checked by Jev."}
-      </p>
-      {ai.note && <p className="text-xs">Note: {ai.note}.</p>}
-      {ai.disclaimer && <p className="text-xs text-info">⚠ {ai.disclaimer}</p>}
-    </div>
+    <p className="text-xs text-muted" role="status">
+      Notes marked AI are written from each award&apos;s official page and can be wrong, so check the official page before
+      you apply.
+    </p>
   );
 }
 
 function Shell({ children, print = false }: { children: React.ReactNode; print?: boolean }) {
   // `print`: this page has a print-only plan (PrintPlan), so the screen version is hidden when printing.
-  return <div className={`mx-auto max-w-3xl px-4 py-8 space-y-6 ${print ? "print:hidden" : ""}`}>{children}</div>;
+  return <div className={`mx-auto max-w-6xl px-4 py-8 space-y-6 ${print ? "print:hidden" : ""}`}>{children}</div>;
 }
 
 const PAGE = 10;
@@ -287,12 +328,10 @@ function MoreAwards({
   rows,
   awards,
   label,
-  hideUnknownDeadline,
 }: {
   rows: MatchResult[];
   awards: Record<string, AwardRecord>;
   label: string;
-  hideUnknownDeadline: boolean;
 }) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -329,8 +368,9 @@ function MoreAwards({
         <div className="space-y-1">
           <h2 className="font-serif text-xl font-semibold">Other {label} you could apply for</h2>
           <p className="text-sm text-muted">
-            Your top 5 are above. These {rows.length} also passed the checks: {likely} likely meet the criteria and{" "}
-            {needs} need you to confirm something first. They&apos;re ranked the same way, so the best ones come first.
+            {likely > 0 && `${likely} more you're likely eligible for`}
+            {likely > 0 && needs > 0 && ", and "}
+            {needs > 0 && `${needs} ${likely > 0 ? "" : "more "}possible match${needs === 1 ? "" : "es"}`}, best matches first.
           </p>
         </div>
         <button
@@ -362,7 +402,7 @@ function MoreAwards({
                     activeStatus === s ? "border-ink bg-accent font-medium" : "border-line hover:bg-surface-2"
                   }`}
                 >
-                  {s === "likely_meets" ? "Likely meets" : "Needs more info"} ({counts[s]})
+                  {s === "likely_meets" ? "Likely eligible" : "Possible match"} ({counts[s]})
                 </button>
               ))}
             </div>
@@ -373,7 +413,7 @@ function MoreAwards({
                 setQuery(e.target.value);
                 setLimit(PAGE);
               }}
-              placeholder="Search these by name or provider"
+              placeholder="Search by name or provider"
               aria-label={`Search more ${label}`}
               className="field sm:ml-auto sm:max-w-xs"
             />
@@ -381,7 +421,7 @@ function MoreAwards({
 
           {visible.length === 0 && <p className="text-sm text-muted">No awards match &ldquo;{query}&rdquo;.</p>}
           {visible.map((r) => (
-            <AwardCard key={r.award_id} award={awards[r.award_id]} result={r} hideUnknownDeadline={hideUnknownDeadline} />
+            <AwardCard key={r.award_id} award={awards[r.award_id]} result={r} hideUnknownDeadline />
           ))}
 
           {filtered.length > limit && (

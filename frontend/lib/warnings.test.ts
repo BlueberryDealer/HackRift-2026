@@ -12,7 +12,7 @@ describe("splitWarnings", () => {
     ]);
     expect(forStudent).toEqual([
       "Recipient must have taken up the Tuition Grant Scheme during enrolment.",
-      "The page describes an earlier academic year, so details may change for the next cycle.",
+      "The official page may be from an earlier year, so check this year's dates and amounts.",
     ]);
     expect(dataNotes).toHaveLength(4);
   });

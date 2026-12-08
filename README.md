@@ -16,8 +16,8 @@ Financial aid in Singapore's universities is easy to miss. It is spread across h
 
 What we found while collecting the data (`data/`, collected 8 Oct to 7 Dec 2026):
 
-- **515 awards** from six universities plus national schemes. **SIT alone lists 317.**
-- Only **130 of 515** give a dollar amount, and only **16** publish an application deadline.
+- **514 awards** from six universities plus national schemes. **SIT alone lists 316.**
+- Only **183 of 514** give a dollar amount, and only **16** publish an application deadline.
 - 150 are scholarships, mostly judged on merit, and 296 bursaries state no income limit. The rules are often vague, so a student can't tell at a glance whether an award is worth applying for.
 
 The students who need aid most are the least likely to have time to read 300 pages.
@@ -36,7 +36,7 @@ From our student survey (5 students so far, Dec 2026):
 5. **Award pages** show each rule with the quote from the official page it came from, plus a document checklist and timing advice.
 6. **AI explanations (optional).** With an API key, one Claude call writes a plain-language reason for each top pick and judges soft criteria. It never decides eligibility or order.
 7. **Save my plan**: one click prints or saves a PDF of your top picks in both tabs, what to confirm, a combined document checklist and every official link. Nothing is stored.
-8. **Browse all awards** at `/awards`: search all 515 by name, provider or course, and filter by university, type, published amount, open deadline or no bond. No personal details needed.
+8. **Browse all awards** at `/awards`: search all 514 by name, provider or course, and filter by university, type, published amount, open deadline or no bond. No personal details needed.
 9. **Ask Scholaria** at `/chat`: a rule-based chat (no AI) that asks for your university and programme and shows matching awards, or answers "tell me about…" questions about one award.
 
 Every result links to the official source. The award provider makes the final decision.
@@ -53,7 +53,7 @@ Every result links to the official source. The award provider makes the final de
 
 - **96 automated tests**: 51 backend (rules, MOE tiers, ranking, the AI step with a mocked model, guardrail) and 45 frontend.
 - **Accuracy spot check** ([docs/spot_check.md](docs/spot_check.md)): 20 random awards checked by hand against their official pages. **105 of 116 checkable fields match (91%)**; only 1 was wrong (the page had changed). Most errors are blanks, which show as "needs more info", never a false match. All of them are now fixed, and a follow-up re-read of every SUTD page filled 54 missing amounts and 32 income limits.
-- **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 515 awards × 80 varied student profiles. It runs on the current data every time.
+- **Parity test**: the frontend matcher (TypeScript) and the backend (Python) must give the same status, score and reasons for all 514 awards × 80 varied student profiles. It runs on the current data every time.
 - **Merge-safe data patches** in [`data/patches/`](data/patches/): they only fill empty fields, never overwrite a checked value, validate every record, and change nothing when run twice.
 - **Graceful fallback**: without the backend or an API key, the site still works with the same rules, just without AI text.
 
@@ -68,7 +68,7 @@ npm install
 npm run dev                  # http://localhost:3000
 ```
 
-That's enough to try everything except the AI explanations: the frontend has the same rules built in. Click **Check my eligibility**, then **Fill demo student**.
+That's enough to try everything except the AI explanations: the frontend has the same rules built in. Open http://localhost:3000/check?demo=1 and click **Fill demo student** (the button only shows with `?demo=1`).
 
 <details><summary>With the backend and AI explanations</summary>
 
@@ -163,7 +163,7 @@ docs/                       spec, execution plan, submission docs
 ## Limits and next steps
 
 - **Limits:** merit, interviews and essays are judged by the provider, so those awards stay "needs more info". Many records have no published amount or deadline. The data is a snapshot (collected 8 Oct to 7 Dec 2026).
-- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a stacking advisor (which awards can be combined).
+- **Next:** polytechnics and ITE; deadline reminder emails; a way for financial aid offices to correct their own records through the patch files; a fuller stacking advisor (which combination of awards pays most).
 - **Running cost:** the rules run on our own server; the AI step is one cached Claude call per search and is optional.
 
 ## Data conventions (read before touching `data/`)

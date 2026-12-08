@@ -112,6 +112,7 @@ export interface StudentProfile {
   gender?: Gender | null; // optional; only used for gender-restricted awards
   course_cluster?: string | null; // optional; only some (SIT) awards name clusters
   gpa?: number | null; // optional; on the student's own uni's scale (SMU rules use 4.0)
+  gpa_scale?: number | null; // 4 or 5; null = the university's usual scale (SMU 4, others 5). Ranking only
   highlights?: string | null; // optional free text (CCAs, leadership, volunteering). Only the AI step reads it; never affects eligibility
 }
 
@@ -132,6 +133,7 @@ export interface RankingRules {
   bond_per_year: number;
   deadline: { open: number; closed: number };
   merit_competitive: number;
+  merit_gpa: { strong_min: number; strong: number; good_min: number; good: number };
   to_confirm: { per_item: number; max_penalty: number };
   not_reviewed: number;
 }
@@ -153,7 +155,15 @@ export interface AIReview {
   soft_criteria: { criterion: string; verdict: "likely_meets" | "unlikely" | "unknown"; reason: string }[];
   missed_rules: { criterion: string; quote: string; verdict: "not_met" | "unclear" }[];
   watch_out: string | null;
+  coach?: CoachPlan | null; // the Application Coach's plan, from the same Claude call
   demoted: boolean; // was likely meets; a rule quoted from the source moved it to needs info
+}
+
+/** The Application Coach's plan for one award (backend/scholaria/models.py CoachPlan). */
+export interface CoachPlan {
+  documents: string[];
+  essay_tips: string[];
+  next_step: string;
 }
 
 export interface AIInfo {

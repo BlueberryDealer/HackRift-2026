@@ -10,6 +10,7 @@ export const DEFAULT_RULES: RankingRules = {
   bond_per_year: -5,
   deadline: { open: 5, closed: -15 },
   merit_competitive: -5,
+  merit_gpa: { strong_min: 0.85, strong: 8, good_min: 0.75, good: 4 },
   to_confirm: { per_item: -3, max_penalty: -15 },
   not_reviewed: -2,
 };
@@ -31,6 +32,18 @@ export function yearlyAmount(a: AwardRecord): number | null {
   const amt = a.amount;
   if (amt?.value == null) return null;
   return amt.basis === "per_month" ? amt.value * 12 : amt.basis === "per_semester" ? amt.value * 2 : amt.value;
+}
+
+/** The scale the student's GPA is on: what they picked, else their university's usual one. */
+export const gpaScale = (p: StudentProfile): number => p.gpa_scale ?? (p.university === "SMU" ? 4 : 5);
+
+/** Internal GPA band (GPA / scale): outstanding >= strong_min, above average >= good_min, else average.
+ *  Never shown to students; only "outstanding" is ever named, as "strong GPA". */
+export type GpaBand = "outstanding" | "above_average" | "average";
+export function gpaBand(p: StudentProfile, rules: RankingRules = DEFAULT_RULES): GpaBand | null {
+  if (p.gpa == null) return null;
+  const g = p.gpa / gpaScale(p);
+  return g >= rules.merit_gpa.strong_min ? "outstanding" : g >= rules.merit_gpa.good_min ? "above_average" : "average";
 }
 
 const money = (n: number) => `S$${Math.round(n).toLocaleString("en-SG")}`;
@@ -86,7 +99,16 @@ export function rankFactors(
   }
 
   // Uncertainty
-  if (a.merit_requirements?.length) add("Selected on merit, so competitive", rules.merit_competitive);
+  if (a.merit_requirements?.length) {
+    add("Selected on merit, so competitive", rules.merit_competitive);
+    // A strong GPA makes a merit award more worth the effort. Ranking only, never eligibility.
+    if (p.gpa != null) {
+      const g = p.gpa / gpaScale(p);
+      const mg = rules.merit_gpa;
+      if (g >= mg.strong_min) add("Strong GPA for merit awards", mg.strong);
+      else if (g >= mg.good_min) add("Above-average GPA for merit awards", mg.good);
+    }
+  }
   if (status === "needs_info" && missing.length) {
     const n = missing.length;
     add(`${n} thing${n !== 1 ? "s" : ""} to confirm`, Math.max(rules.to_confirm.max_penalty, rules.to_confirm.per_item * n));

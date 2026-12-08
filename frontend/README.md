@@ -8,7 +8,7 @@ npm install
 npm run dev      # http://localhost:3000
 ```
 
-Click **Fill demo student** on the form to load the synthetic SIT demo profile (PCI S$900).
+Open `/check?demo=1` and click **Fill demo student** to load the synthetic SIT demo profile (PCI S$900). The button is hidden without `?demo=1`, so real users never see it.
 
 ## Pages
 

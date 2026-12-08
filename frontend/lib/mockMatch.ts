@@ -26,7 +26,7 @@ import { mergeRules, rankFactors, yearlyAmount } from "./ranking";
 
 type Tri = boolean | null;
 
-const CONFIDENCE_GATE = 0.6;
+export const CONFIDENCE_GATE = 0.6;
 export const TODAY = "2026-12-07"; // fixed for the demo so deadline badges are reproducible
 
 export function computePci(p: Pick<StudentProfile, "monthly_household_income_sgd" | "household_size">): number | null {
@@ -53,7 +53,7 @@ const FIELD_LABELS: Record<string, string> = {
   housing_type: "Housing type",
 };
 
-function describe(c: Condition): string {
+export function describe(c: Condition): string {
   const label = FIELD_LABELS[c.field] ?? c.field;
   const isMoney = c.field.endsWith("_sgd");
   const v = Array.isArray(c.value)

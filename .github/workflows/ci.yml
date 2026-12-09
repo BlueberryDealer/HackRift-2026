@@ -10,9 +10,11 @@ on:
     branches: [main, "feature/**"]
   workflow_dispatch:
 
+# A newer push cancels an older run on feature branches only. On main every push gets its own full
+# run, so main never shows "cancelled" checks.
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 permissions:
   contents: read

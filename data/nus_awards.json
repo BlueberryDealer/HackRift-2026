@@ -81,6 +81,7 @@
     "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
+      "one application covers 126 named donor bursaries listed at https://nus.edu.sg/oam/financial-aid/donors (e.g. Abhirami Sellapan Bursary, Chen Su Lan Student Bursary, Tokyo Electron Bursary, Wilmar Bursary); students are matched to them by the university, not one by one",
       "umbrella for 126 named donated bursaries (list only, no individual pages); one central NUS Financial Aid application",
       "offered from late July onwards; year not stated",
       "income caps come from the NUS financial aid overview page, not this page",
@@ -1225,6 +1226,1806 @@
       "bond_years": 0.9,
       "stacking": 0.9,
       "application_deadline": 0.85
+    }
+  },
+  {
+    "id": "nus-the-association-of-banks-in-singapore-goh-keng-swee-scholarship",
+    "name": "The Association of Banks in Singapore - Goh Keng Swee Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "for outstanding freshmen from 15 Asia Pacific economies (Brunei, Cambodia, China, Hong Kong SAR, India, Indonesia, Japan, Korea, Laos, Malaysia, Myanmar, Philippines, Taiwan, Thailand, Vietnam)"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to outstanding freshmen from 15 Asia Pacific economies"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-bds-71-scholarship",
+    "name": "BDS 71 Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Dentistry"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "based on the Third Professional BDS Examination, clinical aptitude and extra-curricular activities"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to final year dental undergraduate students"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-c-j-koh-scholarship",
+    "name": "C J Koh Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded each year to Law undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-cecil-c-smith-scholarship",
+    "name": "Cecil C Smith Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to first year undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-daisy-and-robert-pang-scholarship",
+    "name": "Daisy & Robert Pang Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "to support undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-dentons-rodyk-scholarship",
+    "name": "Dentons Rodyk Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to outstanding fourth-year Law undergraduate students each year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-information-technology-management-association-scholarship",
+    "name": "Information Technology Management Association Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Artificial Intelligence",
+      "Business Analytics",
+      "Business Artificial Intelligence Systems",
+      "Computer Science",
+      "Information Security",
+      "Information Systems"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduate students reading the Computing (Honours) programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-institute-of-banking-and-finance-scholarship",
+    "name": "Institute of Banking & Finance Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Business Administration",
+      "Business Administration (Accountancy)",
+      "Real Estate"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding third year undergraduate students reading the Business Administration programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-jardine-cycle-and-carriage-scholarship",
+    "name": "Jardine Cycle & Carriage Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "any programme except Dentistry and Medicine; tenable for four years"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singaporean undergraduate students enrolled in any programme of study at the University, except for Dentistry and Medicine"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-john-anderson-scholarship",
+    "name": "John Anderson Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to first year undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-koh-yen-bok-scholarship",
+    "name": "Koh Yen Bok Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-kwan-im-thong-hood-cho-temple-scholarship",
+    "name": "Kwan Im Thong Hood Cho Temple Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-lbkm-future-economy-scholarship",
+    "name": "LBKM Future Economy Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Artificial Intelligence",
+      "Business Analytics",
+      "Business Artificial Intelligence Systems",
+      "Computer Science",
+      "Information Security",
+      "Information Systems"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "for Singaporean Malay students (race not encoded)"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding Singaporean Malay undergraduate students from the School of Computing"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-lee-kheng-chei-and-lim-chiew-guat-scholarship",
+    "name": "Lee Kheng Chei and Lim Chiew Guat Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Artificial Intelligence",
+      "Business Analytics",
+      "Business Artificial Intelligence Systems",
+      "Computer Science",
+      "Information Security",
+      "Information Systems"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "also requires financial need (no income figure published)"
+    ],
+    "evidence_by_field": {
+      "eligibility": "School of Computing who are in Year 2 ... supports financially needy undergraduate students with outstanding academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-leslie-wong-memorial-scholarship",
+    "name": "Leslie Wong Memorial Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Business Administration",
+      "Business Administration (Accountancy)",
+      "Real Estate"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding second-year Business Administrative undergraduate students"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-lim-boon-keng-scholarship",
+    "name": "Lim Boon Keng Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "second year undergraduate students in Medicine"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-mabel-and-soon-siew-kwa-scholarship",
+    "name": "Mabel and Soon Siew Kwa Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "preference for FASS, NUS Business School and Yong Siew Toh Conservatory of Music students",
+      "also requires financial need (no income figure published)"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding financially needy undergraduate students, with preference for students from the Faculty of Arts & Social Sciences, School of Business and Yong Siew Toh Conservatory of Music"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-malaysian-community-merit-scholarship",
+    "name": "Malaysian Community Merit Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Malaysian"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "for Malaysian students; tenable for the entire course"
+    ],
+    "evidence_by_field": {
+      "eligibility": "supports Malaysian undergraduate students enrolled in any programme of study"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-max-lewis-scholarship",
+    "name": "Max Lewis Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to outstanding undergraduate students"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-milk-ian-peter-windle-scholarship",
+    "name": "MILK-Ian Peter Windle Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "also requires financial need (no income figure published)"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to financially needy undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-nus-alumni-and-friends-scholarship",
+    "name": "NUS Alumni & Friends Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "to award undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-ooi-jin-bee-scholarship",
+    "name": "Ooi Jin Bee Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Arts (all majors)"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "Geography honours students only"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduate students reading the honours programme in Geography"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-pcs-pte-ltd-scholarship",
+    "name": "PCS Pte. Ltd. Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Chemical Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduate students majoring in Chemical Engineering"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-shaw-foundation-scholarship",
+    "name": "Shaw Foundation Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "10 awards a year"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarding 10 scholarships every year to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-shook-lin-and-bok-llp-scholarship",
+    "name": "Shook Lin & Bok LLP Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Law"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "2 awards a year"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Two scholarships are awarded each year to first-year Law undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-singapore-turf-club-scholarship-bursary",
+    "name": "Singapore Turf Club Scholarship/Bursary",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "The scholarship is awarded to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-sir-ong-siang-song-trust-scholarship",
+    "name": "Sir Ong Siang Song Trust Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-sumitomo-mitsui-banking-corporation-scholarship",
+    "name": "Sumitomo Mitsui Banking Corporation Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Science (all other majors)",
+      "Computational Biology",
+      "Data Science and Analytics",
+      "Environmental Studies",
+      "Geospatial Intelligence",
+      "Arts (all majors)",
+      "Social Sciences (all majors)"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "honours programme in Science or FASS"
+    ],
+    "evidence_by_field": {
+      "eligibility": "undergraduate students reading honours programme in the Faculty of Science and Faculty of Arts and Social Sciences"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-tan-jiak-chuan-scholarship",
+    "name": "Tan Jiak Chuan Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to first-year undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-tan-lark-sye-scholarship-bursary",
+    "name": "Tan Lark Sye Scholarship/Bursary",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-tan-siak-kew-scholarship-bursary",
+    "name": "Tan Siak Kew Scholarship/Bursary",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-tan-teck-chwee-scholarship",
+    "name": "Tan Teck Chwee Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Civil Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduates enrolled in the Civil Engineering programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-tham-kai-shui-excelsior-scholarship",
+    "name": "Tham Kai Shui Excelsior Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to outstanding undergraduate students"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-toyota-scholarship",
+    "name": "Toyota Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "engineering",
+      "Architecture",
+      "Industrial Design",
+      "Landscape Architecture"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduate students from the Faculty of Engineering and the School of Design and Environment"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-vocalbeats-ai-scholarship",
+    "name": "Vocalbeats.AI Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Artificial Intelligence",
+      "Business Analytics",
+      "Business Artificial Intelligence Systems",
+      "Computer Science",
+      "Information Security",
+      "Information Systems",
+      "engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "outstanding undergraduate students from the School of Computing and the College of Design and Engineering"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-wee-kheng-chiang-memorial-scholarship",
+    "name": "Wee Kheng Chiang Memorial Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to undergraduates with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-wilmar-international-scholarship",
+    "name": "Wilmar International Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "International Student"
+    ],
+    "programmes": [
+      "Chemical Engineering",
+      "Science (all other majors)",
+      "Computer Science",
+      "Computer Engineering"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "Chemistry and Biochemistry are under 'Science (all other majors)'; tenable for the entire course"
+    ],
+    "evidence_by_field": {
+      "eligibility": "international undergraduate students enrolled in Chemical Engineering, Chemistry, Biochemistry, Computer Science and Computer Engineering"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-wilmar-scholarship",
+    "name": "Wilmar Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published",
+      "preference for food and nutrition related studies"
+    ],
+    "evidence_by_field": {
+      "eligibility": "supports undergraduates students with a preference for students pursuing food and nutrition related studies"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
+    }
+  },
+  {
+    "id": "nus-yong-fong-lim-and-wong-yok-hin-scholarship",
+    "name": "Yong Fong Lim & Wong Yok Hin Scholarship",
+    "institution": "NUS",
+    "institutions": null,
+    "provider": "NUS Office of Admissions (scholarships)",
+    "type": "scholarship",
+    "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates/list-of-named-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-current-nus-undergraduates",
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "excellent academic results"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "NUS lists this named scholarship with a short description only: amount, deadline and how to apply are not published; NUS awards it to current undergraduates (see the current-undergraduate scholarships page)",
+      "selection is on academic merit (\"excellent academic results\"); no GPA number is published"
+    ],
+    "evidence_by_field": {
+      "eligibility": "awarded to full-time undergraduate students with excellent academic results"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.8
     }
   }
 ]

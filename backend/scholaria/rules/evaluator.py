@@ -18,13 +18,14 @@ from __future__ import annotations
 
 import math
 import re
+from datetime import date, timedelta
 from dataclasses import dataclass, field
 from typing import Any, Literal, Optional
 
 from .. import config
 from ..models import MatchResult, MatchStatus, StudentProfile
 from .fields import FIELDS, OPTIONAL_FIELDS, Tri, match_citizenship, nationality_skipped, spec
-from .moe import need_based, need_bonus, student_tier
+from .moe import need_based, need_bonus, student_tier, unpublished_income_limit, with_tier_amount
 from .ranking import merge_rules, rank_factors, yearly_amount
 
 CONFIDENCE_GATE = 0.6
@@ -74,6 +75,53 @@ def _round(x: float, digits: int) -> float:
     """Math.round semantics (half up), not Python's banker's rounding."""
     f = 10**digits
     return math.floor(x * f + 0.5) / f
+
+
+# ---------- application windows ----------
+STALE_AFTER_DAYS = 365  # a window that closed over a year ago, with no newer one published, is treated as over
+
+
+def stale_window(a: Award, today: str) -> bool:
+    """The last published window closed more than a year ago (e.g. "EA University Bursary 2025")."""
+    dl = a.get("application_deadline")
+    return bool(dl) and dl < (date.fromisoformat(today) - timedelta(days=STALE_AFTER_DAYS)).isoformat()
+
+
+def closed_for_intake(a: Award, today: str) -> bool:
+    """A Year-1-only award (applied for at admission) whose window has closed: ranked last."""
+    dl = a.get("application_deadline")
+    return bool(dl) and dl < today and a.get("study_year") == [1]
+
+
+# ---------- special cases a profile can't settle ----------
+# Read from the award's name, warnings and evidence quotes. Same patterns in frontend/lib/mockMatch.ts.
+PATHWAY_RX = re.compile(r"work-study (degree|pathway)", re.I)
+EMERGENCY_RX = re.compile(
+    r"emergenc|unforeseen|sudden (financial|hardship|difficult)|relief (fund|grant)|\bcrisis\b|hardship grant", re.I
+)
+OVERSEAS_NAME_RX = re.compile(r"\b(exchange|overseas|immersion|internship|global mobility|study mission|study trip)\b", re.I)
+OVERSEAS_MISSING = "For an overseas programme (exchange, internship or immersion): apply once you have a place on one"
+PATHWAY_MISSING = "Only for the Work-Study Degree pathway: check that your programme is on it"
+EMERGENCY_MISSING = "Emergency fund for a sudden financial crisis (such as a parent losing their job): apply if that happens"
+
+
+def _award_texts(a: Award) -> list[str]:
+    return [a.get("name") or "", *(a.get("warnings") or []), *(a.get("evidence_by_field") or {}).values()]
+
+
+def pathway_only(a: Award) -> bool:
+    return any(PATHWAY_RX.search(t) for t in _award_texts(a))
+
+
+def emergency_fund(a: Award) -> bool:
+    return any(EMERGENCY_RX.search(t) for t in _award_texts(a))
+
+
+def overseas_programme(a: Award) -> bool:
+    """Funds an exchange, overseas internship or immersion trip: only useful once the student has a place."""
+    return bool(OVERSEAS_NAME_RX.search(a.get("name") or "")) or any(
+        "for an overseas programme" in w.lower() for w in a.get("warnings") or []
+    )
 
 
 # ---------- trace ----------
@@ -326,6 +374,11 @@ def evaluate(
     t = Trace()
     checks: list[Tri] = []
 
+    # 0. A window that closed over a year ago with no newer one published: the award is over.
+    if stale_window(a, config.TODAY):
+        t.reasons.append(f"✗ Applications closed on {a['application_deadline']} and no newer round is published")
+        checks.append(False)
+
     # 1. University
     inst, insts = a["institution"], a.get("institutions")
     if inst == "ANY":
@@ -402,20 +455,36 @@ def evaluate(
         else:
             checks.append(eval_node(a["eligibility"], p, pci, t))
 
-    # 5b. Need-based with no stated income number: use the MOE bursary tiers.
+    # 5b. Income limit not published. A need-based award uses the MOE bursary tiers as a guide, and any
+    #     bursary without an income rule stays needs info: we can't call it likely without the limit.
     is_need = need_based(a, moe)
     if is_need:
         if tier is None:
             t.missing.append("Need-based: household income and size (to place you in an MOE bursary tier)")
-            checks.append(None)
         elif not tier["eligible"]:
             t.missing.append(
                 "Need-based: your household income is above the MOE bursary tiers, so you're unlikely to qualify (based on MOE tiers)"
             )
-            checks.append(None)
         else:
-            t.reasons.append(f"✓ Need-based: you're in MOE bursary Tier {tier['tier']} (based on MOE tiers)")
-            checks.append(True)
+            t.missing.append(
+                f"Need-based, income limit not published: you're in MOE bursary Tier {tier['tier']}, so you may qualify (based on MOE tiers)"
+            )
+        checks.append(None)
+    elif unpublished_income_limit(a):
+        t.missing.append("Income limit not published on the official page")
+        checks.append(None)
+
+    # 5c. Restrictions the form can't check: a study pathway (Work-Study Degree), or an emergency fund
+    #     meant for a sudden crisis. Never "likely" for an ordinary profile; ranked low (ranking.py).
+    if pathway_only(a):
+        t.missing.append(PATHWAY_MISSING)
+        checks.append(None)
+    if emergency_fund(a):
+        t.missing.append(EMERGENCY_MISSING)
+        checks.append(None)
+    if overseas_programme(a):
+        t.missing.append(OVERSEAS_MISSING)
+        checks.append(None)
 
     # 6. Subjective merit: decided by the provider. The AI step judges how well the student
     #    seems to fit, but that only affects ranking and explanation, never this status.
@@ -445,12 +514,14 @@ def evaluate(
 TIER = {"likely_meets": 0, "needs_info": 1, "does_not_meet": 2}
 
 
-def rank(results: list[MatchResult], awards: dict[str, Award]) -> list[MatchResult]:
-    """Every likely_meets before every needs_info, then points, then yearly amount, then name."""
+def rank(results: list[MatchResult], awards: dict[str, Award], last_ids: tuple[str, ...] | list[str] = ()) -> list[MatchResult]:
+    """Every likely_meets before every needs_info, then points, then yearly amount, then name.
+    Go after everything else: Year-1-only awards whose window has closed (the student can't apply now)
+    and `last_ids` (baseline subsidies such as MOE Tuition Grant, which almost every student already gets)."""
 
     def key(r: MatchResult):
         a = awards[r.award_id]
-        return (TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
+        return (closed_for_intake(a, config.TODAY) or a["id"] in last_ids, TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
 
     return sorted(results, key=key)
 
@@ -468,6 +539,7 @@ def match(
     pci = compute_pci(profile)
     tier = student_tier(profile, pci, moe_tiers)
     rules = merge_rules(ranking_rules)
+    awards = [with_tier_amount(a, profile, tier, moe_tiers) for a in awards]  # HECB/HEB: the tier's amount
     evals = [evaluate(a, profile, pci, programme_clusters, moe_tiers, tier, rules) for a in awards]
     hidden = [e for e in evals if e.hidden_by]
     shown = [e.result for e in evals if not e.hidden_by]
@@ -480,7 +552,7 @@ def match(
         for f in e.hidden_by:
             hidden_by_field[f] = hidden_by_field.get(f, 0) + 1
     by_id = {a["id"]: a for a in awards}
-    results = rank([r for r in shown if r.status != "does_not_meet"], by_id)
+    results = rank([r for r in shown if r.status != "does_not_meet"], by_id, rules["baseline_subsidy"]["ids"])
     return {
         "pci_monthly_sgd": pci,
         "moe_tier": tier,

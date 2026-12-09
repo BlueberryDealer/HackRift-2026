@@ -38,8 +38,10 @@ def test_need_based_detection():
 
 
 def test_need_based_award_uses_tiers():
+    # No published income limit: never "likely", but the tier says whether it's worth a look (9 Dec blind test).
     r = status(NEED, student(monthly_household_income_sgd=6300, household_size=4))
-    assert r.status == "likely_meets" and "✓ Need-based: you're in MOE bursary Tier 3 (based on MOE tiers)" in r.reasons
+    assert r.status == "needs_info"
+    assert "Need-based, income limit not published: you're in MOE bursary Tier 3, so you may qualify (based on MOE tiers)" in r.missing
     r = status(NEED, student(monthly_household_income_sgd=20000, household_size=4))
     assert r.status == "needs_info" and any("above the MOE bursary tiers" in m for m in r.missing)
     r = status(NEED, student(monthly_household_income_sgd=None))
@@ -55,5 +57,5 @@ def test_lower_tier_ranks_higher_within_need_based():
     a = award(id="need-a", warnings=NEED["warnings"])
     t1 = status(a, student(monthly_household_income_sgd=2000, household_size=4)).score
     t3 = status(a, student(monthly_household_income_sgd=6300, household_size=4)).score
-    plain = status(award(), student(monthly_household_income_sgd=2000, household_size=4)).score
+    plain = status(award(type="bursary"), student(monthly_household_income_sgd=2000, household_size=4)).score
     assert t1 > t3 > plain

@@ -144,7 +144,7 @@ test.describe("chat popup", () => {
 
     await box.fill("I'm studying at SIT");
     await chat.getByRole("button", { name: "Send" }).click();
-    await expect(chat.getByText(/What programme are you enrolled in/)).toBeVisible();
+    await expect(chat.getByText(/What is your total monthly household income/)).toBeVisible();
 
     await page.route("**/api/chat", (route) => route.fulfill({ status: 500, body: "boom" }));
     await box.fill("Software Engineering");

@@ -12,6 +12,11 @@ const REWRITE_MISSING: [RegExp, string | ((m: RegExpMatchArray) => string)][] = 
     /^Need-based: your household income is above the MOE bursary tiers.*$/,
     "For students in financial need. Your household income is above the government bursary limits, so you're unlikely to qualify",
   ],
+  [
+    /^Need-based, income limit not published: you're in MOE bursary Tier (\d), so you may qualify \(based on MOE tiers\)$/,
+    (m) => `For students in financial need, but the official page doesn't publish an income limit. Your household income is in government bursary Tier ${m[1]}, so it's worth checking`,
+  ],
+  [/^Income limit not published on the official page$/, "The official page doesn't publish an income limit. Check with the provider"],
   [/^AI check: ([\s\S]*)$/, (m) => m[1]],
   [/ \(we don't know yours\)$/, " (you didn't say)"],
   [/ \(can't tell from your answers\)$/, " (check this applies to you)"],

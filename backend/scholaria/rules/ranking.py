@@ -22,6 +22,15 @@ DEFAULT_RULES: dict[str, Any] = {
     "merit_gpa": {"strong_min": 0.85, "strong": 8, "good_min": 0.75, "good": 4},
     "to_confirm": {"per_item": -3, "max_penalty": -15},
     "not_reviewed": -2,
+    # The government bursary (HECB/HEB) is the biggest need-based award most students qualify for:
+    # pinned near the top. MOE Tuition Grant is a baseline subsidy almost every student already has.
+    "government_bursary": {
+        "points": 30,
+        "ids": ["any-higher-education-community-bursary", "any-higher-education-bursary"],
+    },
+    "baseline_subsidy": {"points": -30, "ids": ["any-moe-tuition-grant"]},
+    # Restrictions the form can't check (evaluator.py 5c): ranked well below ordinary fits.
+    "special_case": {"pathway_only": -20, "emergency_fund": -40, "overseas_programme": -20},
 }
 
 
@@ -119,6 +128,16 @@ def rank_factors(
         add("Income-tested, and you're under the limit", tg["income_test_passed"])
     if need_points and tier and tier.get("tier"):
         add(f"Need-based, and you're in MOE bursary Tier {tier['tier']}", need_points)
+    if a["id"] in rules["government_bursary"]["ids"]:
+        add("Government bursary for your income tier", rules["government_bursary"]["points"])
+    if a["id"] in rules["baseline_subsidy"]["ids"]:
+        add("Baseline subsidy most students already get", rules["baseline_subsidy"]["points"])
+    if any(m.startswith("Only for the Work-Study Degree pathway") for m in missing):
+        add("Only for one study pathway", rules["special_case"]["pathway_only"])
+    if any(m.startswith("Emergency fund for a sudden financial crisis") for m in missing):
+        add("Emergency fund, for a sudden crisis", rules["special_case"]["emergency_fund"])
+    if any(m.startswith("For an overseas programme") for m in missing):
+        add("Only for an overseas programme", rules["special_case"]["overseas_programme"])
 
     # Costs and timing
     if a.get("bond_years"):

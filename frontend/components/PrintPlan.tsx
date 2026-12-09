@@ -15,7 +15,7 @@ export function PrintPlan({ data, profile }: { data: MatchResponse; profile: Stu
   const docs = [
     ...new Set(tabs.flatMap((t) => t.top.flatMap((r) => documentsFor(data.awards[r.award_id]).docs))),
   ];
-  const tier = data.moe_tier;
+  const tier = data.moe_tier?.government_bursaries === false ? null : data.moe_tier; // HECB/HEB: citizens only
   return (
     <div className="hidden print:block text-[11pt] leading-snug text-black">
       <header className="mb-4 border-b border-black pb-2">

@@ -7,8 +7,9 @@ Guarantees (enforced by code, not by the prompt):
 - The LLM never makes an award eligible. Statuses come from the rules engine. The only status change
   allowed is likely_meets -> needs_info, and only when Claude quotes the rule verbatim from that
   award's stored evidence and code finds the quote there (Mowli's decision, 8 Dec).
-- Every likely_meets stays above every needs_info. The order comes from the ranking rules; Claude's
-  order is ignored unless AI_REORDER=1 (then it may reorder within a tier).
+- The order comes from the ranking rules. An award the AI demotes keeps its place (flagged "to confirm"),
+  so the rules' best match is never pushed out of the top 5. Claude's order is ignored unless
+  AI_REORDER=1 (then it may reorder within a tier, likely before needs info).
 - If the API is unavailable (no key, error, refusal, bad output) the deterministic ranking is returned.
 """
 from __future__ import annotations
@@ -30,7 +31,7 @@ from .guardrail import DISCLAIMERS, GuardResult, Guardrail, get_guardrail
 
 log = logging.getLogger("scholaria.ai")
 
-PROMPT_VERSION = "rerank-v3"  # v2: adds the Application Coach plan; v3: GPA band instead of the number
+PROMPT_VERSION = "rerank-v4"  # v2: adds the Application Coach plan; v3: GPA band instead of the number
 
 SYSTEM = """You are Scholaria's Advisor and Application Coach. Scholaria helps university students in Singapore find scholarships, bursaries and grants.
 
@@ -42,7 +43,7 @@ You cannot change these statuses and must not claim an award is guaranteed. The 
 For EVERY award in the shortlist, in one ranking ordered from best to worst real fit for this student:
 1. soft_criteria: judge each item in the award's soft_criteria list against the student profile (programme, year, GPA, highlights, ...). Verdict "likely_meets" only when the profile clearly supports it, "unlikely" when it clearly does not, otherwise "unknown". Never invent facts about the student.
 2. fit: strong / good / possible / weak, weighing soft-criteria fit, how well the award's purpose matches the student's programme and situation, yearly value, bond length, and whether the application window is open.
-3. reason: 1-2 plain sentences to the student ("you"), naming the concrete facts that make it fit. No hype, no promises.
+3. reason: 1-2 plain sentences to the student ("you"), naming the concrete facts that make it fit. No hype, no promises. For money, use only the award's "amount" field: code has already worked it out for this student (e.g. their bursary tier). Never quote a figure from amount_note or evidence that differs from it.
 4. watch_out: one caveat worth knowing (bond, closed window, competitive selection, unknown amount), or null.
 5. missed_rules: read the award's evidence quotes. If they state a HARD rule (a requirement, not a preference) that is not covered by the hard_checks_passed / to_confirm lists, and the student clearly fails it or the profile can't tell, add it with the exact words from the evidence as quote (verbatim, at least a few words). Leave this empty in almost all cases. Never list soft or merit criteria here.
 6. coach: an application plan for this student. documents: what to prepare (the award's required_documents when given, otherwise the usual ones for this kind of award). essay_tips: 2-3 concrete angles drawn from the award's purpose and what the profile says; never invent experiences the student didn't mention. next_step: the single next thing to do, given the deadline ("today" is in the input; if no deadline is published, say to check the official page or the financial aid office for the window).
@@ -146,7 +147,12 @@ def award_brief(a: dict, r: MatchResult) -> dict:
         "to_confirm": r.missing,
         "soft_criteria": soft_criteria(a),
         "required_documents": a.get("required_documents") or None,
-        "evidence": {k: str(v)[:700] for k, v in (a.get("evidence_by_field") or {}).items()},
+        # A tier amount worked out by code replaces the page's amount quote, which lists every tier.
+        "evidence": {
+            k: str(v)[:700]
+            for k, v in (a.get("evidence_by_field") or {}).items()
+            if not (k == "amount" and "MOE bursary Tier" in str((a.get("amount") or {}).get("note") or ""))
+        },
     }
 
 
@@ -233,8 +239,9 @@ def apply_ai(
             )
         )
     else:
-        # Rules decide the order. A demoted award only drops into the needs-info group.
-        merged.sort(key=lambda r: (TIER[r.status], det[r.award_id]))
+        # Rules decide the order. A demoted award keeps its place, now marked "to confirm" with the
+        # AI's quote: sinking it pushed the best rules match (e.g. Mendaki TTFS) out of the shown top 5.
+        merged.sort(key=lambda r: det[r.award_id])
     return merged, demoted, dropped
 
 

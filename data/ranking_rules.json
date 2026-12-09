@@ -34,5 +34,26 @@
     "per_item": -3,
     "max_penalty": -15
   },
-  "not_reviewed": -2
+  "not_reviewed": -2,
+  "government_bursary_about": "Government bursaries (HECB/HEB, Singapore Citizens) get these points so the student's tier bursary sits at the top of the bursaries tab. Their dollar amount comes from moe_bursary_tiers.json (government_bursaries).",
+  "government_bursary": {
+    "points": 30,
+    "ids": [
+      "any-higher-education-community-bursary",
+      "any-higher-education-bursary"
+    ]
+  },
+  "baseline_subsidy_about": "MOE Tuition Grant is a baseline subsidy almost every eligible student already has. It still shows, but after every other result, so it never takes a top-5 slot.",
+  "baseline_subsidy": {
+    "points": -30,
+    "ids": [
+      "any-moe-tuition-grant"
+    ]
+  },
+  "special_case_about": "Restrictions the form can't check: Work-Study Degree pathway only, an emergency fund for a sudden crisis, or a grant for an overseas exchange/internship/immersion (only once the student has a place). These are needs info (never likely) and get these points so they sit below ordinary fits.",
+  "special_case": {
+    "pathway_only": -20,
+    "emergency_fund": -40,
+    "overseas_programme": -20
+  }
 }

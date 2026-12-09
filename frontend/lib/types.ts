@@ -136,6 +136,9 @@ export interface RankingRules {
   merit_gpa: { strong_min: number; strong: number; good_min: number; good: number };
   to_confirm: { per_item: number; max_penalty: number };
   not_reviewed: number;
+  government_bursary: { points: number; ids: string[] };
+  baseline_subsidy: { points: number; ids: string[] };
+  special_case: { pathway_only: number; emergency_fund: number; overseas_programme: number };
 }
 
 export interface MatchResult {
@@ -206,6 +209,8 @@ export interface MoeTiers {
   tiers: { tier: number; pci_max: number; ghi_max: number }[];
   need_score_by_tier: Record<string, number>;
   need_based_text: { match: string; soft: string };
+  /** HECB/HEB amount a year by study mode and tier (Singapore Citizens only). */
+  government_bursaries?: { awards: Record<string, Partial<Record<"full-time" | "part-time", Record<string, number>>>> };
 }
 
 /** The student's MOE government bursary tier. null in MatchResponse = can't tell (no income given). */
@@ -217,6 +222,8 @@ export interface MoeTier {
   ghi_monthly_sgd: number | null;
   academic_year: string | null;
   source_url: string | null;
+  /** true = Singapore Citizen (HECB/HEB apply), false = PR/international, null = citizenship not given. */
+  government_bursaries?: boolean | null;
 }
 
 /** data/programme_clusters.json (shared with the backend). */
@@ -249,6 +256,8 @@ export interface ChatScheme {
   required_documents: string[];
   source_url: string | null;
   application_url: string | null;
+  institution: string | null;
+  institutions: string[];
 }
 
 export interface ChatResponse {

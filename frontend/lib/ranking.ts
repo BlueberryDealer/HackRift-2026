@@ -13,6 +13,12 @@ export const DEFAULT_RULES: RankingRules = {
   merit_gpa: { strong_min: 0.85, strong: 8, good_min: 0.75, good: 4 },
   to_confirm: { per_item: -3, max_penalty: -15 },
   not_reviewed: -2,
+  // The government bursary (HECB/HEB) is the biggest need-based award most students qualify for:
+  // pinned near the top. MOE Tuition Grant is a baseline subsidy almost every student already has.
+  government_bursary: { points: 30, ids: ["any-higher-education-community-bursary", "any-higher-education-bursary"] },
+  baseline_subsidy: { points: -30, ids: ["any-moe-tuition-grant"] },
+  // Restrictions the form can't check (mockMatch.ts 5c): ranked well below ordinary fits.
+  special_case: { pathway_only: -20, emergency_fund: -40, overseas_programme: -20 },
 };
 
 /** DEFAULT_RULES with any keys from the JSON file on top (one level deep). */
@@ -89,6 +95,13 @@ export function rankFactors(
   if (reasons.some((r) => r.startsWith("✓ ") && r.includes("income at most")))
     add("Income-tested, and you're under the limit", tg.income_test_passed);
   if (needPoints && tier?.tier) add(`Need-based, and you're in MOE bursary Tier ${tier.tier}`, needPoints);
+  if (rules.government_bursary.ids.includes(a.id)) add("Government bursary for your income tier", rules.government_bursary.points);
+  if (rules.baseline_subsidy.ids.includes(a.id)) add("Baseline subsidy most students already get", rules.baseline_subsidy.points);
+  if (missing.some((m) => m.startsWith("Only for the Work-Study Degree pathway")))
+    add("Only for one study pathway", rules.special_case.pathway_only);
+  if (missing.some((m) => m.startsWith("Emergency fund for a sudden financial crisis")))
+    add("Emergency fund, for a sudden crisis", rules.special_case.emergency_fund);
+  if (missing.some((m) => m.startsWith("For an overseas programme"))) add("Only for an overseas programme", rules.special_case.overseas_programme);
 
   // Costs and timing
   if (a.bond_years) add(`${a.bond_years}-year bond`, rules.bond_per_year * a.bond_years);

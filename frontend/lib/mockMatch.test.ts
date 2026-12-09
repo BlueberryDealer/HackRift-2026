@@ -15,7 +15,7 @@ function award(over: Partial<AwardRecord> = {}): AwardRecord {
     institution: "SIT",
     institutions: null,
     provider: null,
-    type: "bursary",
+    type: "grant",
     source_url: "https://example.edu.sg/award",
     source_retrieved_at: "2026-12-07",
     conditions_url: null,
@@ -373,7 +373,10 @@ describe("MOE government bursary tiers (data/moe_bursary_tiers.json)", () => {
   it("need-based awards with no stated cap use the tiers", () => {
     expect(needBased(need, MOE)).toBe(true);
     expect(needBased(award({ warnings: ["financial need is a preference, not a requirement"] }), MOE)).toBe(false);
-    expect(run(need, student({ monthly_household_income_sgd: 6300 })).status).toBe("likely_meets");
+    // No published income limit: never "likely" (9 Dec blind test), but the tier says whether it's worth a look.
+    const r = run(need, student({ monthly_household_income_sgd: 6300 }));
+    expect(r.status).toBe("needs_info");
+    expect(r.missing).toContain("Need-based, income limit not published: you're in MOE bursary Tier 3, so you may qualify (based on MOE tiers)");
     expect(run(need, student({ monthly_household_income_sgd: 20000 })).status).toBe("needs_info");
     expect(run(need, student({ monthly_household_income_sgd: null })).status).toBe("needs_info");
   });

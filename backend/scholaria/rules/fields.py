@@ -7,6 +7,7 @@ field needs one FieldSpec row here, plus the form question.
 """
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass
 from typing import Any, Callable, Literal, Optional
@@ -148,6 +149,16 @@ def match_housing(allowed: list[str], mine: str) -> Tri:
 Matcher = Callable[[list[str], Any, StudentProfile], Tri]
 
 
+NETT_FACTOR = 0.8  # nett income ~= gross minus about 20% employee CPF
+
+
+def nett_pci(pci: Optional[float]) -> Optional[float]:
+    """Math.round(pci * 0.8 * 100) / 100, like the TS side."""
+    if pci is None:
+        return None
+    return math.floor(pci * NETT_FACTOR * 100 + 0.5) / 100
+
+
 @dataclass(frozen=True)
 class FieldSpec:
     label: str
@@ -158,6 +169,9 @@ class FieldSpec:
 
 FIELDS: dict[str, FieldSpec] = {
     "pci_monthly_sgd": FieldSpec("Per capita household income", lambda p, pci: pci),
+    # Some community bursaries (SINDA) cap income after employee CPF. We don't ask for it, so it is
+    # estimated as 80% of gross (NETT_FACTOR); same in frontend/lib/mockMatch.ts.
+    "nett_pci_monthly_sgd": FieldSpec("Nett per capita household income", lambda p, pci: nett_pci(pci)),
     "ghi_monthly_sgd": FieldSpec("Gross household income", lambda p, pci: p.monthly_household_income_sgd),
     "citizenship": FieldSpec(
         "Citizenship", lambda p, pci: p.citizenship, matcher=lambda vals, actual, p: match_citizenship(vals, p)

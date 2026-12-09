@@ -5189,83 +5189,6 @@
     }
   },
   {
-    "id": "sutd-government-bursaries",
-    "name": "Government Bursaries",
-    "institution": "SUTD",
-    "institutions": null,
-    "provider": "SUTD (Higher Education Bursary and Higher Education Community Bursary schemes)",
-    "type": "bursary",
-    "source_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/government-bursaries/",
-    "source_retrieved_at": "2026-12-07",
-    "conditions_url": "https://www.sutd.edu.sg/admissions/undergraduate/financing-options-and-aid/financial-aid/government-bursaries/",
-    "academic_year": "From Academic Year 2026 onwards",
-    "application_open": null,
-    "application_deadline": null,
-    "application_url": null,
-    "amount": null,
-    "duration_years": null,
-    "citizenship": [
-      "Singapore Citizen"
-    ],
-    "programmes": [
-      "ANY"
-    ],
-    "course_clusters": null,
-    "study_year": null,
-    "enrolment_status": "full-time",
-    "race": null,
-    "eligibility": null,
-    "merit_requirements": null,
-    "bond_years": null,
-    "stacking": null,
-    "required_documents": null,
-    "review_status": "needs_review",
-    "warnings": [
-      "Page describes two separate schemes (Higher Education Bursary and Higher Education Community Bursary) with different amounts; amount_value left unset and eligibility_json is the union of both schemes' income limits.",
-      "No application dates given; existing students are informed of the application period via SUTD Campus email.",
-      "Programme eligibility is only described as 'MOE-subsidised programmes'; no specific programme names listed.",
-      "Refund is required if the student withdraws or is terminated from studies; this is not a bond.",
-      "needs info: eligibility below confidence gate or missing evidence",
-      "needs info: amount below confidence gate or missing evidence",
-      "needs info: stacking below confidence gate or missing evidence",
-      "programmes still unknown: source restricts programmes without naming them ('specific programme')",
-      "programme rule is 'MOE-subsidised programmes', which covers SUTD's full-time undergraduate degrees; set to ANY (confidence 0.6)"
-    ],
-    "evidence_by_field": {
-      "name": "There are two government bursary schemes available:",
-      "provider": "Higher Education Community Bursary ... co-funded by the Government, Community Development Council (CDC) and Citizens’ Consultative Committee (CCC).",
-      "type": "Government bursaries",
-      "academic_year": "From Academic Year 2026 onwards",
-      "amount_value": "Quantum (per annum) | S$3,250 | S$1,350",
-      "amount_basis": "Quantum (per annum)",
-      "amount_note": "Quantum (per annum) | S$6,300 | S$5,100",
-      "duration_years": "Tenure On yearly basis",
-      "citizenship": "All full-time undergraduate students who are Singapore Citizens enrolled in MOE-subsidised programmes",
-      "enrolment_status": "All full-time undergraduate students who are Singapore Citizens",
-      "eligibility_json": "Gross Monthly Household Per Capita Income (PCI)* | S$2,251 to S$3,000",
-      "stacking_allowed": "Students must not concurrently hold other scholarship, study award/grant or bursary in the same year of award as the Higher Education Bursary.",
-      "stacking_note": "Students must not concurrently hold the Higher Education Community Bursary and the Higher Education Bursary.",
-      "programmes": "Programme eligibility is only described as 'MOE-subsidised programmes'"
-    },
-    "confidence_by_field": {
-      "name": 0.7,
-      "provider": 0.5,
-      "type": 0.8,
-      "academic_year": 0.9,
-      "amount_value": 0.6,
-      "amount_basis": 0.9,
-      "amount_note": 0.8,
-      "duration_years": 0.5,
-      "citizenship": 0.9,
-      "enrolment_status": 0.9,
-      "eligibility_json": 0.7,
-      "stacking_allowed": 0.8,
-      "stacking_note": 0.9,
-      "stacking": 0.4,
-      "programmes": 0.6
-    }
-  },
-  {
     "id": "sutd-singapore-international-chamber-of-commerce-sicc-asean-internship-programme",
     "name": "Singapore International Chamber of Commerce (SICC) ASEAN Internship Programme",
     "institution": "SUTD",
@@ -9977,19 +9900,34 @@
     "enrolment_status": "full-time",
     "race": null,
     "eligibility": {
-      "all": null,
-      "any": [
+      "all": [
         {
-          "field": "pci_monthly_sgd",
-          "op": "<=",
-          "value": 3000
+          "all": null,
+          "any": [
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 3000
+            },
+            {
+              "field": "ghi_monthly_sgd",
+              "op": "<=",
+              "value": 12000
+            }
+          ]
         },
         {
-          "field": "ghi_monthly_sgd",
-          "op": "<=",
-          "value": 12000
+          "field": "housing_type",
+          "op": "in",
+          "value": [
+            "HDB 1-room",
+            "HDB 2-room",
+            "HDB 3-room",
+            "HDB 4-room"
+          ]
         }
-      ]
+      ],
+      "any": null
     },
     "merit_requirements": null,
     "bond_years": 0.0,
@@ -10005,7 +9943,8 @@
       "quantum table is labelled AY2025",
       "applied for through the SUTD Financial Aid application; dates not stated",
       "verified verbatim against the live official page in a browser on 2026-12-07",
-      "source states only the level of study (full-time undergraduate), with no programme limit"
+      "source states only the level of study (full-time undergraduate), with no programme limit",
+      "housing rule added 2026-12-09 from the live page: 4-room HDB or smaller, family owns no private property"
     ],
     "evidence_by_field": {
       "citizenship": "Are Singapore Citizens (SC);",
@@ -10016,7 +9955,8 @@
       "bond_years": "There is also no bond attached to the award.",
       "stacking": "Must not concurrently hold a scholarship, unless approved by SUTD;",
       "required_documents": "Recipients will be required to provide supporting income documents",
-      "programmes": "open to full-time undergraduates"
+      "programmes": "open to full-time undergraduates",
+      "housing_type": "Residing in a 4-room HDB flat or smaller, and family does not own any private property."
     },
     "confidence_by_field": {
       "citizenship": 0.85,
@@ -10027,7 +9967,8 @@
       "bond_years": 0.85,
       "stacking": 0.85,
       "required_documents": 0.85,
-      "programmes": 0.7
+      "programmes": 0.7,
+      "housing_type": 0.95
     }
   },
   {

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { ChatWidget } from "@/components/ChatWidget";
+import { HideOnEmbed } from "@/components/HideOnEmbed";
 import { SiteNav } from "@/components/SiteNav";
+import { CHAT_ENABLED } from "@/lib/features";
 import "./globals.css";
 
 // Manrope / JetBrains Mono, the landing page's type (public/home.html). Self-hosted (latin, variable weight,
@@ -30,18 +33,23 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${text.variable} ${mono.variable} font-sans antialiased min-h-screen flex flex-col`}>
-        <SiteNav />
+        <HideOnEmbed>
+          <SiteNav />
+        </HideOnEmbed>
         <main className="flex-1">{children}</main>
-        <footer className="bg-[#232323] text-[#a4a4a4] text-xs print:hidden">
-          <div className="site-wrap py-8 space-y-1">
-            <p>
-              Scholaria checks your answers against each award&apos;s published criteria. The award provider makes the
-              final decision, so always check the official page before you apply.
-            </p>
-            <p>Award information from official university and government pages, updated December 2026.</p>
-            <p>Scholaria is a student project, not affiliated with any university or MOE.</p>
-          </div>
-        </footer>
+        <HideOnEmbed>
+          <footer className="bg-[#232323] text-[#a4a4a4] text-xs print:hidden">
+            <div className="site-wrap py-8 space-y-1">
+              <p>
+                Scholaria checks your answers against each award&apos;s published criteria. The award provider makes the
+                final decision, so always check the official page before you apply.
+              </p>
+              <p>Award information from official university and government pages, updated December 2026.</p>
+              <p>Scholaria is a student project, not affiliated with any university or MOE.</p>
+            </div>
+          </footer>
+          {CHAT_ENABLED && <ChatWidget />}
+        </HideOnEmbed>
       </body>
     </html>
   );

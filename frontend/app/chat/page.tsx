@@ -1,9 +1,9 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { CHAT_ENABLED } from "@/lib/features";
-import { ChatClient } from "./ChatClient";
 
-// Hidden for now (lib/features.ts): /chat answers 404 until CHAT_ENABLED is true.
+// The chat is a popup now (components/ChatWidget.tsx). An old /chat link opens it over the checker;
+// while the chat is off (lib/features.ts) /chat is a 404.
 export default function ChatPage() {
   if (!CHAT_ENABLED) notFound();
-  return <ChatClient />;
+  redirect("/check#ask");
 }

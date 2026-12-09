@@ -114,40 +114,80 @@ test.describe("API failures", () => {
   });
 });
 
-// The chat is hidden for now (lib/features.ts): /chat is a 404 and nothing links to it.
-test("the hidden chat page answers 404 and no page links to it", async ({ page }) => {
+// The chat is a popup on every app page, shown only while it is switched on (lib/features.ts).
+test("while the chat is off there is no launcher and /chat is a 404", async ({ page }) => {
   test.skip(CHAT_ENABLED, "the chat is switched on");
   expect((await page.goto("/chat"))?.status()).toBe(404);
+  expect((await page.goto("/chat/embed"))?.status()).toBe(404);
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  await expect(page.locator(".chat-launch")).toBeHidden();
   for (const path of ["/check", "/awards", "/results"]) {
     await page.goto(path);
     await expect(page.locator('a[href="/chat"]')).toHaveCount(0);
+    await expect(page.getByRole("button", { name: "Ask Scholaria" })).toHaveCount(0);
   }
 });
 
-test.describe("chat", () => {
+test.describe("chat popup", () => {
   test.skip(!CHAT_ENABLED, "the chat is hidden (lib/features.ts)");
+
   test("answers, ignores blank messages and shows a friendly error when the API fails", async ({ page }) => {
     const noErrors = failOnPageErrors(page);
-    await page.goto("/chat");
-    const box = page.getByLabel("Your message");
+    await page.goto("/awards");
+    await page.getByRole("button", { name: "Ask Scholaria" }).click();
+    const chat = page.getByRole("dialog", { name: "Ask Scholaria" });
+    const box = chat.getByLabel("Your message");
+    await expect(box).toBeFocused();
     await box.fill("   ");
-    await expect(page.getByRole("button", { name: "Send" })).toBeDisabled();
+    await expect(chat.getByRole("button", { name: "Send" })).toBeDisabled();
 
     await box.fill("I'm studying at SIT");
-    await page.getByRole("button", { name: "Send" }).click();
-    await expect(page.getByText(/What programme are you enrolled in/)).toBeVisible();
+    await chat.getByRole("button", { name: "Send" }).click();
+    await expect(chat.getByText(/What programme are you enrolled in/)).toBeVisible();
 
     await page.route("**/api/chat", (route) => route.fulfill({ status: 500, body: "boom" }));
     await box.fill("Software Engineering");
-    await page.getByRole("button", { name: "Send" }).click();
-    await expect(page.getByText(/Something went wrong on our side/)).toBeVisible();
+    await box.press("Enter");
+    await expect(chat.getByText(/Something went wrong on our side/)).toBeVisible();
     noErrors();
   });
 
-  test("starts from the form's answers when there are some", async ({ page }) => {
+  test("starts from the form's answers, keeps the conversation across pages and closes with Escape", async ({ page }) => {
     await seedStorage(page, { "scholaria.profile": JSON.stringify(DEMO_PROFILE) });
+    await page.goto("/check");
+    await page.getByRole("button", { name: "Ask Scholaria" }).click();
+    const chat = page.getByRole("dialog", { name: "Ask Scholaria" });
+    await expect(chat.getByText(/Using your form answers · SIT/)).toBeVisible();
+    await chat.getByRole("button", { name: "Show me bursaries at SIT" }).click();
+    // A reply arrives after the question (the greeting, the question, then the answer).
+    await expect(chat.getByRole("log").locator("p").nth(2)).toBeVisible();
+
+    await page.keyboard.press("Escape");
+    await expect(chat).toHaveCount(0);
+    await expect(page.getByRole("button", { name: "Ask Scholaria" })).toBeFocused();
+
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Browse awards" }).click();
+    await page.getByRole("button", { name: "Ask Scholaria" }).click();
+    await expect(chat.getByText("Show me bursaries at SIT")).toBeVisible();
+  });
+
+  test("the landing page opens the same panel in a frame, and closes it", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("button", { name: "Ask Scholaria" }).click();
+    const frame = page.frameLocator("iframe.chat-frame");
+    await expect(frame.getByRole("dialog", { name: "Ask Scholaria" })).toBeVisible();
+    await expect(frame.getByLabel("Your message")).toBeFocused();
+    await expect(frame.getByRole("navigation")).toHaveCount(0);
+    await frame.getByRole("button", { name: "Close chat" }).click();
+    await expect(page.locator("iframe.chat-frame")).toBeHidden();
+    await expect(page.getByRole("button", { name: "Ask Scholaria" })).toBeFocused();
+  });
+
+  test("an old /chat link opens the popup over the checker", async ({ page }) => {
     await page.goto("/chat");
-    await expect(page.getByText(/Using your answers from the form \(SIT\)/)).toBeVisible();
+    await expect(page).toHaveURL(/\/check#ask$/);
+    await expect(page.getByRole("dialog", { name: "Ask Scholaria" })).toBeVisible();
   });
 });
 

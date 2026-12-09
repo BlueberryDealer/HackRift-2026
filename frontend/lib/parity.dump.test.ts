@@ -61,4 +61,5 @@ it.runIf(process.env.PARITY === "1")("dump parity fixture", () => {
     }),
   };
   writeFileSync(process.env.PARITY_OUT ?? path.join(ROOT, "backend", "tests", "fixtures", "parity_expected.json"), JSON.stringify(out));
-});
+  // 916 awards x 166 profiles takes ~5 s on a CI runner, over Vitest's 5 s default.
+}, 120_000);

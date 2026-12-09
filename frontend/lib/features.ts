@@ -1,9 +1,9 @@
-// Switches for features that are built but not shown yet.
+// Switches for features that can be turned off without removing their code.
 
 /**
- * The "Ask Scholaria" chat popup (components/ChatWidget.tsx). Off until the team decides to show
- * it: no launcher appears and /chat is a 404. Turn it on by setting NEXT_PUBLIC_CHAT_ENABLED=1
- * (frontend/.env.local for your own machine, or the Vercel project's environment variables for
- * the live site), then rebuild. The /api/chat route keeps working either way.
+ * The "Ask Scholaria" chat popup (components/ChatWidget.tsx). On by default. To hide it again
+ * (no button anywhere, /chat and /chat/embed answer 404), either change this line to `false`
+ * or set NEXT_PUBLIC_CHAT_ENABLED=0 in the environment, then rebuild. The /api/chat route keeps
+ * working either way.
  */
-export const CHAT_ENABLED = process.env.NEXT_PUBLIC_CHAT_ENABLED === "1";
+export const CHAT_ENABLED = process.env.NEXT_PUBLIC_CHAT_ENABLED !== "0";

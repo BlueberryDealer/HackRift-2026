@@ -4,7 +4,7 @@
 // A round launcher sits bottom right; it opens a 400px panel above it (a full-screen sheet on a
 // phone). The conversation lives in memory only, so it carries across pages and is gone on reload:
 // nothing the student types is saved. It reads the form's answers but never changes them.
-// Shown only while CHAT_ENABLED (lib/features.ts) is on.
+// Shown while CHAT_ENABLED (lib/features.ts) is on, which it is unless switched off.
 // The landing page is static HTML (public/home.html), so it shows this same panel in a frame:
 // /chat/embed renders it with `embedded`, always open and filling the frame. There, closing it tells
 // the landing page to hide the frame, and award links open in the main window.

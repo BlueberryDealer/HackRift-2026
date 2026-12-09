@@ -8,7 +8,7 @@ import { UNIVERSITIES, type AwardRecord, type FormOptions, type MoeTiers, type P
 // Server-side data access: reads the JSON files in /data, with the same files, order and repairs as
 // backend/scholaria/data.py (AwardRepository). Every record goes through normaliseAward
 // (lib/awardData.ts). A missing or unreadable file is logged and skipped, so one bad file can't take
-// the site down. sit_sample.json is skipped on purpose: sit_awards.json holds newer copies of the same ids.
+// the site down.
 const DATA_DIR = path.resolve(process.cwd(), "..", "data");
 export const AWARD_FILES = [
   "cross_uni_awards.json",

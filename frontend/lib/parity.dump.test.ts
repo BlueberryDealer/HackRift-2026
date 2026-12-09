@@ -40,7 +40,9 @@ it.runIf(process.env.PARITY === "1")("dump parity fixture", () => {
   const oddAwards = normaliseAwards(fx("odd_awards.json"));
   const oddPool = [...new Map(oddAwards.awards.map((a) => [a.id, a])).values()]; // later copies win, like the loaders
   const chats = fx("parity_chat.json") as { message: string; profile: StudentProfile | null }[];
-  const data = { awards, clusters: table, tiers: moe, rules };
+  const groups = (read("data", "programmes.json") as { universities: Record<string, { programmes: string[] }[]> }).universities;
+  const programmes = Object.fromEntries(Object.entries(groups).map(([u, gs]) => [u, gs.flatMap((g) => g.programmes)]));
+  const data = { awards, clusters: table, tiers: moe, rules, programmes };
 
   const out = {
     main: profiles.map((p) => run(p, awards)),

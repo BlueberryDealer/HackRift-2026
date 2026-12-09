@@ -61,5 +61,186 @@
  {
   "message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
   "profile": null
+ },
+ {
+  "message": "$4,500",
+  "profile": {
+   "university": "SIT"
+  }
+ },
+ {
+  "message": "4000 SGD",
+  "profile": {
+   "university": "NUS"
+  }
+ },
+ {
+  "message": ",,,",
+  "profile": {
+   "university": "SIT"
+  }
+ },
+ {
+  "message": "4",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500
+  }
+ },
+ {
+  "message": "0",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500
+  }
+ },
+ {
+  "message": "Applied Computing",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Basket weaving",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "ab",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Economics",
+  "profile": {
+   "university": "SMU",
+   "monthly_household_income_sgd": 3000,
+   "household_size": 3
+  }
+ },
+ {
+  "message": "hi there",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500
+  }
+ },
+ {
+  "message": "Explain why I qualify",
+  "profile": {
+   "university": "SIT",
+   "programme": "Applied Computing (Fintech)",
+   "monthly_household_income_sgd": 4800,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "What documents do I need?",
+  "profile": {
+   "university": "SMU",
+   "programme": "Economics",
+   "monthly_household_income_sgd": 3000,
+   "household_size": 3
+  }
+ },
+ {
+  "message": "What documents do I need?",
+  "profile": {
+   "university": "NTU"
+  }
+ },
+ {
+  "message": "Software Engineering",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "software engineering!",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "I'm taking software engineering",
+  "profile": {
+   "university": "SIT"
+  }
+ },
+ {
+  "message": "I'm taking Information and Communications Technology (Software Engineering)",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Engineering",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Fintech",
+  "profile": {
+   "university": "SIT",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "computer science",
+  "profile": {
+   "university": "NUS",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Software Engineering",
+  "profile": {
+   "university": "SMU",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Business",
+  "profile": {
+   "university": "NTU",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Basket weaving",
+  "profile": {
+   "university": "NUS",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
+ },
+ {
+  "message": "Accountancy & Business",
+  "profile": {
+   "university": "NTU",
+   "monthly_household_income_sgd": 4500,
+   "household_size": 4
+  }
  }
 ]

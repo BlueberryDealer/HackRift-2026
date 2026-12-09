@@ -11,7 +11,7 @@ The repo holds the spec (`docs/spec.md`), submission docs (`docs/DOCS.md`), a 4-
 - **Scope:** all Singapore autonomous unis (NUS, NTU, SMU, SUTD, SIT, SUSS), not SIT-only. This makes the extraction pipeline essential.
 - **UX:** one page, no sign-up. Form: uni, course/cluster, year, citizenship, race (optional, community bursaries only), household income and size. The app computes PCI.
 - **Ranking:** deterministic rules + weighted scoring formula → top 5. No LLM in eligibility or ranking.
-- **Agents:** Claude Sonnet 5.5 (`claude-sonnet-5-5`) Advisor and Application Coach (core); Stacking advisor + NetworkX knowledge graph (stretch). Pydantic structured outputs; "AI picks, code validates IDs". No LangGraph needed.
+- **Agents:** Claude Sonnet 5.5 (`claude-sonnet-5-5`) Advisor and Application Coach (core); Stacking advisor + NetworkX knowledge graph (stretch). Pydantic structured outputs; "AI picks, code validates IDs".
 - **Extraction:** Claude for messy-page extraction; TypeSafe AI's Jev model for typed field classification with confidence, behind one `FieldClassifier` interface with a Claude fallback. Low confidence → field unknown, award flagged "needs info".
 - **Data:** SQLite (`data/awards.db`), not Postgres. Seed DB committed so judges can run without scraping.
 - **Testing:** hand-written cases in `tests/cases/`, added progressively, expected answers written before running.

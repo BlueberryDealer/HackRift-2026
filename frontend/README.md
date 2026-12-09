@@ -1,6 +1,6 @@
-# Scholaria frontend (draft)
+# Scholaria frontend
 
-Next.js 15 (App Router, TypeScript, Tailwind v4). It runs on its own: it reads the award JSON files in `../data/` and uses a **mock matcher** until the FastAPI backend and database are ready.
+Next.js 15 (App Router, TypeScript, Tailwind v4). It forwards matching to the FastAPI backend when `BACKEND_URL` is set, and otherwise runs on its own: it reads the award JSON files in `../data/` and uses its built-in matcher (`lib/mockMatch.ts`, the same rules as the backend).
 
 ```bash
 cd frontend
@@ -16,26 +16,18 @@ Open `/check?demo=1` and click **Fill demo student** to load the synthetic SIT d
 |---|---|
 | `/` | Landing page: static HTML in `public/home.html`, built with taste-skill (kit files in `public/assets`), served through a rewrite in `next.config.ts`. Edit it as plain HTML. |
 | `/check` | One-page form (uni, programme, year, citizenship, nationality for international students, mode, income, household size, optional first degree / housing / race / course cluster / GPA). Live PCI. |
-| `/results` | Top 5 (likely meets ranked above needs info), "more that might fit", and how many don't meet. Advisor preview per card. |
-| `/awards/[id]` | Full record: criteria with source quotes and confidence bars, warnings, official links, Application Coach preview. |
+| `/results` | Top 5 (likely meets ranked above needs info), "more that might fit", and how many don't meet. Scholaria Advisor reason per card (Claude when the backend has a key, rule-based otherwise). |
+| `/awards/[id]` | Full record: criteria with source quotes and confidence bars, warnings, official links, Application Coach plan (Claude for top picks, else a checklist from the record). |
 
 The app pages use the landing page's palette and type (white, mint `#a1ffcb`, ink `#232323`; Manrope) via `app/globals.css` and `app/layout.tsx`.
 
-The landing page's award counts (total and per university) are filled in from `GET /api/stats`, so they follow the data; the numbers written in `home.html` are only a fallback. The demo student's split shown in the hero and diagram (6 likely, 203 needs info, 306 don't meet, of 515) is a snapshot from the mock matcher on 7 Dec: re-check it with **Fill demo student** if the data or rules change.
+The landing page's award counts (total and per university) are filled in from `GET /api/stats`, so they follow the data; the numbers written in `home.html` are only a fallback.
 
 The profile is kept in `sessionStorage` (this tab only) and is never put in a URL.
 
-## How it connects to the backend later
+## How it connects to the backend
 
-| Today (mock) | Later (backend) |
-|---|---|
-| `app/api/match` → `lib/mockMatch.ts` | FastAPI `POST /api/match` |
-| `app/api/awards/[id]`, `app/api/options` → `lib/awards.ts` (reads `../data/*_awards.json`) | FastAPI reading the database |
-| `app/awards/[id]/page.tsx` calls `getAward()` directly | `fetch` from `GET /api/awards/{id}` |
-
-The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfile`, `MatchResponse`).
-
-**The backend exists now** (`backend/`). Set `BACKEND_URL=http://localhost:8000` (shell or `frontend/.env.local`) and `app/api/match` forwards to FastAPI; without it, or if the backend is unreachable, it falls back to `lib/mockMatch.ts`. The results page asks for the rules-only ranking first (`?ai=0`), then the Claude-reranked one (`?ai=1`), and shows Claude's reason on each card. Use `BACKEND_URL`, not `NEXT_PUBLIC_API_URL`: the backend doesn't serve `/api/options`.
+Set `BACKEND_URL=http://localhost:8000` (shell or `frontend/.env.local`) and `app/api/match` forwards to FastAPI; without it, or if the backend is unreachable, it falls back to `lib/mockMatch.ts`. The results page asks for the rules-only ranking first (`?ai=0`), then the Claude-reranked one (`?ai=1`), and shows Claude's reason on each card. Use `BACKEND_URL`, not `NEXT_PUBLIC_API_URL`: the backend doesn't serve `/api/options`.
 
 `lib/mockMatch.ts` and `backend/scholaria/rules/` must give identical results. `lib/parity.dump.test.ts` writes the fixture the backend's parity test checks (`PARITY=1 npx vitest run lib/parity.dump.test.ts`).
 
@@ -55,8 +47,3 @@ The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfil
 - Ranking: every likely meets comes before every needs info (whatever the bond or amount). Within each group: yearly amount, minus bond years, plus/minus for open/closed deadlines.
 - `/api/match` returns only the awards that aren't "does not meet", plus `counts` for all of them.
 - `TODAY` is fixed to 2026-12-07 so deadline badges are the same in every demo.
-
-## Not built yet
-
-- Advisor and Coach panels (`components/AgentPanels.tsx`) show template text marked "Preview". Replace the body with Claude responses from the backend.
-- The real rules engine and its tests (`backend/tests/`) belong to the backend. The mock matcher has Vitest tests in `lib/mockMatch.test.ts` (`npm test`).

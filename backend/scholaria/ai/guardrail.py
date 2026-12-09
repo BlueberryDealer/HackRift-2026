@@ -4,7 +4,7 @@ Jev is a typed-decision model: it answers a multiple-choice question about a pie
 calibrated confidence. Scholaria uses it to
 - screen the student's free text (the "Anything else about you" box) before it reaches Claude, and
 - check the Advisor's text (reasons, caveats, soft-criteria notes) before it reaches the student.
-The Application Coach will call the same two functions once it has AI text of its own.
+The Application Coach's plans come from the same Claude call and are checked with the Advisor's text.
 
 API (TypeSafe docs, introduction/quickstart): POST {TYPESAFE_BASE_URL}/v1/systemone with
 "Authorization: Bearer <TYPESAFE_API_KEY>" and {"model", "state", "questions": {id: {"type": "choice",

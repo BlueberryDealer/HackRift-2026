@@ -14,7 +14,7 @@ CLUSTERS = programme_clusters()
 def award(**over):
     a = {
         "id": "test-award", "name": "Test Award", "institution": "SIT", "institutions": None, "provider": None,
-        "type": "bursary", "source_url": "https://example.edu.sg/award", "source_retrieved_at": "2026-12-07",
+        "type": "grant", "source_url": "https://example.edu.sg/award", "source_retrieved_at": "2026-12-07",
         "conditions_url": None, "academic_year": None, "application_open": None, "application_deadline": None,
         "application_url": None, "amount": {"value": 2000, "currency": "SGD", "basis": "per_year", "note": None},
         "duration_years": None, "citizenship": ["Singapore Citizen"], "programmes": ["ANY"], "course_clusters": None,

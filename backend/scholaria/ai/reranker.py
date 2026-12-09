@@ -7,8 +7,9 @@ Guarantees (enforced by code, not by the prompt):
 - The LLM never makes an award eligible. Statuses come from the rules engine. The only status change
   allowed is likely_meets -> needs_info, and only when Claude quotes the rule verbatim from that
   award's stored evidence and code finds the quote there (Mowli's decision, 8 Dec).
-- Every likely_meets stays above every needs_info. The order comes from the ranking rules; Claude's
-  order is ignored unless AI_REORDER=1 (then it may reorder within a tier).
+- The order comes from the ranking rules. An award the AI demotes keeps its place (flagged "to confirm"),
+  so the rules' best match is never pushed out of the top 5. Claude's order is ignored unless
+  AI_REORDER=1 (then it may reorder within a tier, likely before needs info).
 - If the API is unavailable (no key, error, refusal, bad output) the deterministic ranking is returned.
 """
 from __future__ import annotations
@@ -233,8 +234,9 @@ def apply_ai(
             )
         )
     else:
-        # Rules decide the order. A demoted award only drops into the needs-info group.
-        merged.sort(key=lambda r: (TIER[r.status], det[r.award_id]))
+        # Rules decide the order. A demoted award keeps its place, now marked "to confirm" with the
+        # AI's quote: sinking it pushed the best rules match (e.g. Mendaki TTFS) out of the shown top 5.
+        merged.sort(key=lambda r: det[r.award_id])
     return merged, demoted, dropped
 
 

@@ -29,6 +29,11 @@ type Tri = boolean | null;
 export const CONFIDENCE_GATE = 0.6;
 export const TODAY = "2026-12-07"; // fixed for the demo so deadline badges are reproducible
 
+/** Some community bursaries (SINDA) cap income after employee CPF. We don't ask for it, so it is
+ *  estimated as 80% of gross; same as nett_pci in backend/scholaria/rules/fields.py. */
+export const NETT_FACTOR = 0.8;
+export const nettPci = (pci: number | null): number | null => (pci == null ? null : Math.round(pci * NETT_FACTOR * 100) / 100);
+
 export function computePci(p: Pick<StudentProfile, "monthly_household_income_sgd" | "household_size">): number | null {
   const income = p.monthly_household_income_sgd;
   const size = p.household_size;
@@ -40,6 +45,7 @@ const money = (n: number) => `S$${n.toLocaleString("en-SG", { maximumFractionDig
 
 const FIELD_LABELS: Record<string, string> = {
   pci_monthly_sgd: "Per capita household income",
+  nett_pci_monthly_sgd: "Nett per capita household income",
   ghi_monthly_sgd: "Gross household income",
   citizenship: "Citizenship",
   programme: "Programme",
@@ -175,6 +181,8 @@ function profileValue(field: string, p: StudentProfile, pci: number | null): unk
   switch (field) {
     case "pci_monthly_sgd":
       return pci;
+    case "nett_pci_monthly_sgd":
+      return nettPci(pci);
     case "ghi_monthly_sgd":
       return p.monthly_household_income_sgd;
     case "citizenship":
@@ -398,12 +406,17 @@ export function studentTier(p: StudentProfile, pci: number | null, moe?: MoeTier
     ghi_monthly_sgd: ghi,
     academic_year: moe.academic_year ?? null,
     source_url: moe.source_url ?? null,
+    // HECB/HEB are for Singapore Citizens only: the page doesn't show a PR or international student a
+    // "MOE bursary tier" (the band is still used for need-based donor awards).
+    government_bursaries: p.citizenship == null ? null : p.citizenship === "Singapore Citizen",
   };
 }
 
+const INCOME_FIELDS = ["pci_monthly_sgd", "nett_pci_monthly_sgd", "ghi_monthly_sgd"];
+
 function hasIncomeRule(n: RuleNode | null | undefined): boolean {
   if (!n) return false;
-  if ("field" in n) return n.field === "pci_monthly_sgd" || n.field === "ghi_monthly_sgd";
+  if ("field" in n) return INCOME_FIELDS.includes(n.field);
   return (n.all ?? n.any ?? []).some(hasIncomeRule);
 }
 
@@ -414,6 +427,37 @@ export function needBased(a: AwardRecord, moe?: MoeTiers | null): boolean {
   const soft = new RegExp(moe.need_based_text.soft, "i");
   return [...(a.warnings ?? []), ...(a.merit_requirements ?? [])].some((t) => match.test(t) && !soft.test(t));
 }
+
+/** A bursary whose page gives no income limit: we can't say "likely" (needs info instead). */
+export const unpublishedIncomeLimit = (a: AwardRecord): boolean => a.type === "bursary" && !hasIncomeRule(a.eligibility);
+
+/** A government bursary with the dollar amount for the student's tier and study mode filled in (a copy);
+ *  any other award unchanged. Same as with_tier_amount in backend/scholaria/rules/moe.py. */
+export function withTierAmount(a: AwardRecord, p: StudentProfile, tier: MoeTier | null, moe?: MoeTiers | null): AwardRecord {
+  const byMode = moe?.government_bursaries?.awards?.[a.id];
+  if (!byMode || !tier?.tier || tier.government_bursaries !== true) return a;
+  const mode = p.enrolment_status ?? "full-time";
+  const value = byMode[mode]?.[String(tier.tier)];
+  if (value == null) return a;
+  const note = `${moe?.academic_year ?? "AY2026"} amount for MOE bursary Tier ${tier.tier} (${mode})`;
+  return { ...a, amount: { ...(a.amount ?? {}), value, currency: "SGD", basis: "per_year", note } } as AwardRecord;
+}
+
+// ---------- application windows ----------
+const STALE_AFTER_DAYS = 365; // a window that closed over a year ago, with no newer one published, is over
+
+/** The last published window closed more than a year ago (e.g. "EA University Bursary 2025"). */
+export function staleWindow(a: AwardRecord, today: string): boolean {
+  const dl = a.application_deadline;
+  if (!dl) return false;
+  const cutoff = new Date(`${today}T00:00:00Z`);
+  cutoff.setUTCDate(cutoff.getUTCDate() - STALE_AFTER_DAYS);
+  return dl < cutoff.toISOString().slice(0, 10);
+}
+
+/** A Year-1-only award (applied for at admission) whose window has closed: ranked last. */
+export const closedForIntake = (a: AwardRecord, today: string): boolean =>
+  !!a.application_deadline && a.application_deadline < today && a.study_year?.length === 1 && a.study_year[0] === 1;
 
 const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
   tier?.tier && moe ? (moe.need_score_by_tier[String(tier.tier)] ?? 0) : 0;
@@ -429,6 +473,12 @@ export function evaluate(
 ): Evaluation {
   const t: Trace = { reasons: [], missing: [], skipped: [] };
   const checks: Tri[] = [];
+
+  // 0. A window that closed over a year ago with no newer one published: the award is over.
+  if (staleWindow(a, TODAY)) {
+    t.reasons.push(`✗ Applications closed on ${a.application_deadline} and no newer round is published`);
+    checks.push(false);
+  }
 
   // 1. University
   if (a.institution === "ANY") {
@@ -537,21 +587,23 @@ export function evaluate(
     } else checks.push(evalNode(a.eligibility, p, pci, t));
   }
 
-  // 5b. Need-based with no stated income number: use the MOE bursary tiers.
+  // 5b. Income limit not published. A need-based award uses the MOE bursary tiers as a guide, and any
+  //     bursary without an income rule stays needs info: we can't call it likely without the limit.
   const isNeed = needBased(a, moe);
   if (isNeed) {
-    if (tier == null) {
-      t.missing.push("Need-based: household income and size (to place you in an MOE bursary tier)");
-      checks.push(null);
-    } else if (!tier.eligible) {
+    if (tier == null) t.missing.push("Need-based: household income and size (to place you in an MOE bursary tier)");
+    else if (!tier.eligible)
       t.missing.push(
         "Need-based: your household income is above the MOE bursary tiers, so you're unlikely to qualify (based on MOE tiers)",
       );
-      checks.push(null);
-    } else {
-      t.reasons.push(`✓ Need-based: you're in MOE bursary Tier ${tier.tier} (based on MOE tiers)`);
-      checks.push(true);
-    }
+    else
+      t.missing.push(
+        `Need-based, income limit not published: you're in MOE bursary Tier ${tier.tier}, so you may qualify (based on MOE tiers)`,
+      );
+    checks.push(null);
+  } else if (unpublishedIncomeLimit(a)) {
+    t.missing.push("Income limit not published on the official page");
+    checks.push(null);
   }
 
   // 6. Subjective merit: always decided by the provider.
@@ -580,12 +632,14 @@ export function evaluate(
 const TIER: Record<MatchStatus, number> = { likely_meets: 0, needs_info: 1, does_not_meet: 2 };
 const cmp = (x: string, y: string) => (x < y ? -1 : x > y ? 1 : 0);
 
-/** Every likely_meets before every needs_info, then points (data/ranking_rules.json), then yearly amount, then name. */
+/** Every likely_meets before every needs_info, then points (data/ranking_rules.json), then yearly amount, then name.
+ *  Year-1-only awards whose window has closed go after everything else (the student can't apply now). */
 export function rank(results: MatchResult[], awards: Map<string, AwardRecord>): MatchResult[] {
   return [...results].sort((x, y) => {
     const a = awards.get(x.award_id)!;
     const b = awards.get(y.award_id)!;
     return (
+      Number(closedForIntake(a, TODAY)) - Number(closedForIntake(b, TODAY)) ||
       TIER[x.status] - TIER[y.status] ||
       y.score - x.score ||
       (yearlyAmount(b) ?? 0) - (yearlyAmount(a) ?? 0) ||
@@ -607,6 +661,7 @@ export function mockMatch(
   const pci = computePci(profile);
   const tier = studentTier(profile, pci, moeTiers);
   const rules = mergeRules(rankingRules);
+  awards = awards.map((a) => withTierAmount(a, profile, tier, moeTiers)); // HECB/HEB: the tier's amount
   const evals = awards.map((a) => evaluate(a, profile, pci, programmeClusters, moeTiers, tier, rules));
   const hidden = evals.filter((e) => e.hiddenBy.length);
   const shown = evals.filter((e) => !e.hiddenBy.length).map((e) => e.result);

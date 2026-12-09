@@ -34,5 +34,20 @@
     "per_item": -3,
     "max_penalty": -15
   },
-  "not_reviewed": -2
+  "not_reviewed": -2,
+  "government_bursary_about": "Government bursaries (HECB/HEB, Singapore Citizens) get these points so the student's tier bursary sits at the top of the bursaries tab. Their dollar amount comes from moe_bursary_tiers.json (government_bursaries).",
+  "government_bursary": {
+    "points": 30,
+    "ids": [
+      "any-higher-education-community-bursary",
+      "any-higher-education-bursary"
+    ]
+  },
+  "baseline_subsidy_about": "MOE Tuition Grant is a baseline subsidy almost every eligible student already has, so it shouldn't take a top-5 slot from aid they need to apply for. It still shows, lower down.",
+  "baseline_subsidy": {
+    "points": -30,
+    "ids": [
+      "any-moe-tuition-grant"
+    ]
+  }
 }

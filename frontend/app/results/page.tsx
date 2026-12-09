@@ -214,7 +214,8 @@ function SummaryStrip({
   bestYearly: number;
   when: ApplyWindow;
 }) {
-  const tier = data.moe_tier ?? null;
+  // HECB/HEB are for Singapore Citizens only, so a PR or international student isn't shown a bursary tier.
+  const tier = data.moe_tier && data.moe_tier.government_bursaries !== false ? data.moe_tier : null;
   const tierText = tier ? (tier.eligible ? `MOE bursary Tier ${tier.tier}` : "Above MOE bursary tiers") : null;
   return (
     <section className="rounded-2xl border border-line bg-surface p-4 sm:p-5 flex flex-col gap-4">

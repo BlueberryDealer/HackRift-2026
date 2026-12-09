@@ -147,6 +147,31 @@
               "value": 12000
             }
           ]
+        },
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "enrolment_status",
+              "op": "==",
+              "value": "part-time"
+            },
+            {
+              "all": [
+                {
+                  "field": "pci_monthly_sgd",
+                  "op": ">",
+                  "value": 1375
+                },
+                {
+                  "field": "ghi_monthly_sgd",
+                  "op": ">",
+                  "value": 5500
+                }
+              ],
+              "any": null
+            }
+          ]
         }
       ],
       "any": null
@@ -165,7 +190,8 @@
       "SMU page frames these as Tier 1/2 while MOE calls them Tier 3/4; numbers agree",
       "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "source states only the level of study (full-time undergraduate), with no programme limit"
+      "source states only the level of study (full-time undergraduate), with no programme limit",
+      "lower bound added 2026-12-09: full-time students with PCI <= S$1,375 or GHI <= S$5,500 get HECB instead (MOE tiers)"
     ],
     "evidence_by_field": {
       "eligibility": "monthly household per capita income* (PCI) is S$3,000 and below",
@@ -311,7 +337,8 @@
       "SUSS page shows older cap (PCI <= S$2,000, 3 tiers); NUS page shows AY2026/27 cap S$2,400",
       "must be receiving MOE Tuition Grant",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "AY2026-27 windows: Semester 1 13 May-15 Jul 2026, Semester 2 14 Oct-18 Nov 2026 (NTU/SIT pages)"
     ],
     "evidence_by_field": {
       "race": "Race or the first component of the double-barrelled race stated in the student's NRIC is MALAY",
@@ -368,14 +395,11 @@
       "Other South Asian"
     ],
     "eligibility": {
-      "field": "pci_monthly_sgd",
+      "field": "nett_pci_monthly_sgd",
       "op": "<=",
       "value": 1600
     },
-    "merit_requirements": [
-      "attend at least 1 SINDA programme a year",
-      "online interview"
-    ],
+    "merit_requirements": null,
     "bond_years": null,
     "stacking": null,
     "required_documents": null,
@@ -387,7 +411,9 @@
       "university closing date not stated",
       "application portal srm.siet.sg (not verified)",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "SINDA caps NETT per capita income (after CPF); we estimate nett as 80% of gross (2026-12-09)",
+      "not merit-selected: recipients attend at least 1 SINDA programme a year, and there may be an online interview (moved out of merit requirements 2026-12-09)"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen or Permanent Resident of Indian/other South Asian origins",

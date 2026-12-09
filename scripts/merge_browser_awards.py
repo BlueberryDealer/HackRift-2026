@@ -34,6 +34,12 @@ REMOVED_IDS = {
     "sit-tak-health-sciences-study-grant",
     "sit-tang-chong-eng-health-sciences-study-grant",
     "sit-wong-mah-jia-lan-health-sciences-study-grant",
+    # 9 Dec 2026 (blind test): uni copies of national schemes, merged into the any-* records so a
+    # student doesn't see the same bursary twice. The uni's application window is kept as a warning there.
+    "ntu-government-bursaries-higher-education-community-bursary-higher-education-bursary",
+    "sutd-government-bursaries",
+    "ntu-mendaki-tertiary-tuition-fee-subsidy",
+    "sit-mendaki-tertiary-tuition-fee-subsidy-ttfs",
 }
 
 

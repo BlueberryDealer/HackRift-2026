@@ -15,5 +15,17 @@
     "about": "An award with no income rule in its eligibility tree is need-based when one of its warnings or merit requirements matches `match` and doesn't match `soft` (preferences stay soft criteria for the AI).",
     "match": "need-based|financially disadvantaged|depends on (the level of )?financial need|demonstrated financial need",
     "soft": "prefer|priority|special consideration|equal merit"
+  },
+  "government_bursaries": {
+    "about": "Singapore Citizens only. Amount a year by study mode and MOE tier (tiers above). Full-time: HECB for Tiers 1-2, HEB for Tiers 3-4. Part-time (first subsidised degree): HEB for every tier, at the part-time rates. Fills in the amount once the student's tier is known.",
+    "source_urls": [
+      "https://www.moe.gov.sg/news/press-releases/20251016-moe-financial-assistance-schemes-to-benefit-an-additional-31000-students",
+      "https://www.singaporetech.edu.sg/admissions/financial-aid/bursaries-and-study-grants/public-bursaries"
+    ],
+    "checked": "2026-12-09",
+    "awards": {
+      "any-higher-education-community-bursary": { "full-time": { "1": 6300, "2": 5100 } },
+      "any-higher-education-bursary": { "full-time": { "3": 3250, "4": 1350 }, "part-time": { "1": 2800, "2": 2800, "3": 1800, "4": 750 } }
+    }
   }
 }

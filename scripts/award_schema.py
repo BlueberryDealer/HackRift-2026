@@ -33,7 +33,7 @@ ID_PREFIX = re.compile(r"^(nus|ntu|smu|sutd|sit|suss|any)-[a-z0-9-]+$")
 
 # Fields a rule condition may test. Keep in sync with the form (spec section 7).
 RULE_FIELDS = {
-    "pci_monthly_sgd", "ghi_monthly_sgd", "citizenship", "programme", "course_cluster",
+    "pci_monthly_sgd", "nett_pci_monthly_sgd", "ghi_monthly_sgd", "citizenship", "programme", "course_cluster",
     "study_year", "enrolment_status", "race", "first_degree", "holds_award",
     "gpa", "housing_type",
 }

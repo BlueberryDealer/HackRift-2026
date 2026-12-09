@@ -147,6 +147,31 @@
               "value": 12000
             }
           ]
+        },
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "enrolment_status",
+              "op": "==",
+              "value": "part-time"
+            },
+            {
+              "all": [
+                {
+                  "field": "pci_monthly_sgd",
+                  "op": ">",
+                  "value": 1375
+                },
+                {
+                  "field": "ghi_monthly_sgd",
+                  "op": ">",
+                  "value": 5500
+                }
+              ],
+              "any": null
+            }
+          ]
         }
       ],
       "any": null
@@ -165,7 +190,8 @@
       "SMU page frames these as Tier 1/2 while MOE calls them Tier 3/4; numbers agree",
       "SIT allows SIT-administered bursaries alongside HECB/HEB, and has a separate CSM-pathway HEB ($2,800/$1,800/$750)",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "source states only the level of study (full-time undergraduate), with no programme limit"
+      "source states only the level of study (full-time undergraduate), with no programme limit",
+      "lower bound added 2026-12-09: full-time students with PCI <= S$1,375 or GHI <= S$5,500 get HECB instead (MOE tiers)"
     ],
     "evidence_by_field": {
       "eligibility": "monthly household per capita income* (PCI) is S$3,000 and below",
@@ -311,7 +337,8 @@
       "SUSS page shows older cap (PCI <= S$2,000, 3 tiers); NUS page shows AY2026/27 cap S$2,400",
       "must be receiving MOE Tuition Grant",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "AY2026-27 windows: Semester 1 13 May-15 Jul 2026, Semester 2 14 Oct-18 Nov 2026 (NTU/SIT pages)"
     ],
     "evidence_by_field": {
       "race": "Race or the first component of the double-barrelled race stated in the student's NRIC is MALAY",
@@ -368,26 +395,24 @@
       "Other South Asian"
     ],
     "eligibility": {
-      "field": "pci_monthly_sgd",
+      "field": "nett_pci_monthly_sgd",
       "op": "<=",
       "value": 1600
     },
-    "merit_requirements": [
-      "attend at least 1 SINDA programme a year",
-      "online interview"
-    ],
+    "merit_requirements": null,
     "bond_years": null,
     "stacking": null,
     "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
-      "PCI is net, not gross; the form collects gross income",
       "eligible institutions are in Annexe A (PDF), not checked",
       "must have applied for MOE/HECB-type assistance first",
       "university closing date not stated",
       "application portal srm.siet.sg (not verified)",
       "hand-extracted via a summarising web fetch on 2026-12-07; quotes should be spot-checked against the live page",
-      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)"
+      "assumed unrestricted: no programme rule found on source or online search (checked 2026-12-07)",
+      "SINDA caps NETT per capita income (after CPF); we estimate nett as 80% of gross (2026-12-09)",
+      "not merit-selected: recipients attend at least 1 SINDA programme a year, and there may be an online interview (moved out of merit requirements 2026-12-09)"
     ],
     "evidence_by_field": {
       "citizenship": "Singapore Citizen or Permanent Resident of Indian/other South Asian origins",
@@ -677,5 +702,350 @@
       "stacking": 0.9,
       "application_deadline": 0.9
     }
+  },
+  {
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Cheng Hong Siang Tng",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": null,
+    "application_deadline": "2026-12-14",
+    "application_url": "https://docs.google.com/forms/d/e/1FAIpQLSca0oaxM25QXBJup0Hyc6fLUn0X222MWvzQnmW13pHQMFQ-QA/viewform",
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "S$3,000 per successful applicant"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1000
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 4000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "priority to students with demonstrated financial need",
+      "open to full-time undergraduates at any Singapore university (external bursary, apply to Cheng Hong Siang Tng directly)",
+      "application form (PDF): https://chenghongwelfare.org/wp-content/uploads/2025/11/CHST-Bursary-Award-Form-2026.pdf",
+      "read from the live NTU external bursaries page on 2026-12-09 (blind-test gap)"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Applicant must be a Singapore Citizen or Permanent Resident (priority to students with demonstrated financial need)",
+      "eligibility": "must not exceed $4,000, OR Per Capita Income (before CPF contribution) must not exceed $1,000",
+      "amount": "Award quantum: S$3,000 per successful applicant",
+      "application_deadline": "Application closing date: 14th December 2026"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.9,
+      "eligibility": 0.9,
+      "amount": 0.9,
+      "application_deadline": 0.9,
+      "programmes": 0.8,
+      "enrolment_status": 0.8
+    },
+    "id": "any-cheng-hong-siang-tng-bursary",
+    "name": "Cheng Hong Siang Tng Bursary"
+  },
+  {
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Toa Payoh Seu Teck Sean Tong",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": null,
+    "application_deadline": "2026-06-30",
+    "application_url": "https://tpstst.org.sg/bursary-application-form/",
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "S$1,000 to each successful undergraduate applicant"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1000
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 4000
+        }
+      ]
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "needs satisfactory academic results",
+      "one applicant per household",
+      "recipients do at least 6 hours of volunteering within 9 months of receiving the bursary",
+      "2026 window closed 30 Jun 2026; it runs every year",
+      "read from the live NTU external bursaries page on 2026-12-09 (blind-test gap)"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Open to Singaporeans or PRs only",
+      "eligibility": "Gross monthly household income must not exceed S$4,000 or per capita income must not exceed S$1,000",
+      "amount": "The bursary quantum is S$1,000 to each successful undergraduate applicant.",
+      "application_deadline": "Application deadline is 30 June 2026"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.9,
+      "eligibility": 0.9,
+      "amount": 0.9,
+      "application_deadline": 0.9,
+      "programmes": 0.8,
+      "enrolment_status": 0.7
+    },
+    "id": "any-toa-payoh-seu-teck-sean-tong-bursary",
+    "name": "Toa Payoh Seu Teck Sean Tong Bursary"
+  },
+  {
+    "institution": "ANY",
+    "institutions": [
+      "NUS",
+      "NTU"
+    ],
+    "provider": "Every Nation Church Singapore",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": null,
+    "application_deadline": "2026-08-31",
+    "application_url": "https://everynation.org.sg/serveourcity/education-bursary/university-students/",
+    "amount": {
+      "value": 3600.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "SGD 3,600 per annum towards university fees"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "all": null,
+      "any": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1875
+        },
+        {
+          "field": "ghi_monthly_sgd",
+          "op": "<=",
+          "value": 7500
+        }
+      ]
+    },
+    "merit_requirements": [
+      "demonstrated community service over at least the last year"
+    ],
+    "bond_years": null,
+    "stacking": {
+      "allowed_with_other_awards": null,
+      "note": "Can't be held with the Higher Education Bursary or Higher Education Community Bursary without the university's permission"
+    },
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "applicants must be aged 16-25",
+      "may require an interview",
+      "exceptions to the income limit may be considered",
+      "apply by 31 August of the academic year (2026 round closed)",
+      "read from the live NTU external bursaries page on 2026-12-09 (blind-test gap)"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Applicants must be Singapore Citizens and Singapore Permanent Residents aged 16-25 years old",
+      "eligibility": "household per capita income of SGD 1,875 and below",
+      "amount": "The Bursary provides SGD 3,600 per annum to help cover university school fees",
+      "application_deadline": "Application with supporting documents must be submitted by 31 August of the Academic Year."
+    },
+    "confidence_by_field": {
+      "citizenship": 0.9,
+      "eligibility": 0.9,
+      "amount": 0.9,
+      "application_deadline": 0.75,
+      "programmes": 0.8,
+      "enrolment_status": 0.8,
+      "institutions": 0.85
+    },
+    "id": "any-serve-our-city-education-bursary",
+    "name": "Serve Our City Education Bursary"
+  },
+  {
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "Yayasan Mendaki",
+    "type": "bursary",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": "https://www.mendaki.org.sg/",
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "ANY",
+    "race": [
+      "Malay"
+    ],
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "for students commencing their first year of studies",
+      "must have lived in Singapore for at least 5 years",
+      "amount, income limit and dates are not published on the NTU page; check with Yayasan Mendaki",
+      "read from the live NTU external bursaries page on 2026-12-09 (blind-test gap)"
+    ],
+    "evidence_by_field": {
+      "citizenship": "Applicants must be Malay Singapore Citizens or Malay Permanent Residents",
+      "race": "Applicants must be Malay Singapore Citizens or Malay Permanent Residents",
+      "study_year": "have been residing in Singapore for at least 5 years, and are commencing your 1st year of studies"
+    },
+    "confidence_by_field": {
+      "citizenship": 0.9,
+      "race": 0.9,
+      "study_year": 0.85,
+      "programmes": 0.7
+    },
+    "id": "any-special-malay-bursary",
+    "name": "Special Malay Bursary (Yayasan Mendaki)"
+  },
+  {
+    "institution": "ANY",
+    "institutions": null,
+    "provider": "PSA / Trailblazer Foundation",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-external-bursaries",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": "2026",
+    "application_open": "2025-12-01",
+    "application_deadline": "2026-03-14",
+    "application_url": "https://www.trailblazerfoundation.org.sg/funds/howe-yoon-chong-psa-endowment-fund",
+    "amount": null,
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "eligibility": {
+      "field": "pci_monthly_sgd",
+      "op": "<=",
+      "value": 1000
+    },
+    "merit_requirements": [
+      "at least a B average",
+      "good co-curricular record",
+      "contributions to community work and leadership"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "bond-free",
+      "amount not published",
+      "2026 window was 1 Dec 2025 - 14 Mar 2026; it runs every year",
+      "read from the live NTU external bursaries page on 2026-12-09 (blind-test gap)"
+    ],
+    "evidence_by_field": {
+      "citizenship": "bond-free scholarships to Singapore citizens",
+      "eligibility": "Applicant's household per capita income must not exceed S$1000 per month",
+      "merit_requirements": "At least B average",
+      "application_deadline": "from 1 Dec 2025 to 14 Mar 2026."
+    },
+    "confidence_by_field": {
+      "citizenship": 0.85,
+      "eligibility": 0.9,
+      "application_deadline": 0.9,
+      "programmes": 0.7,
+      "enrolment_status": 0.6
+    },
+    "id": "any-howe-yoon-chong-psa-scholarship",
+    "name": "Howe Yoon Chong PSA Scholarship"
   }
 ]

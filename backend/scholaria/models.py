@@ -146,6 +146,8 @@ class MoeTier(BaseModel):
     ghi_monthly_sgd: Optional[float]
     academic_year: Optional[str]
     source_url: Optional[str]
+    # True = Singapore Citizen (HECB/HEB apply), False = PR/international, None = citizenship not given
+    government_bursaries: Optional[bool] = None
 
 
 class MatchResponse(BaseModel):

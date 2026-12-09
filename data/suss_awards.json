@@ -601,5 +601,1579 @@
       "programmes": 0.6,
       "enrolment_status": 0.6
     }
+  },
+  {
+    "id": "suss-ang-yew-shen-study-award",
+    "name": "Ang Yew Shen Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Accountancy",
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Supply Chain Management"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.5
+        },
+        {
+          "field": "gpa",
+          "op": "<=",
+          "value": 3.7
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "for Year 3 Business students going into Year 4; the most-improved CGPA in Year 4 wins S$3,000 at the end of Year 4",
+      "interview and donor briefing for shortlisted students",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Monthly household per capita income (PCI) of less than $3,000; Year 3 students who are going on to Year 4; CGPA of between 2.5 to 3.7"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-binjaitree-study-grant",
+    "name": "BinjaiTree Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; PCI of less than S$3,000; CGPA of 2.0; valued at S$1,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-dr-lillyn-teh-endeavour-award",
+    "name": "Dr Lillyn Teh Endeavour Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 1375
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        },
+        {
+          "field": "housing_type",
+          "op": "in",
+          "value": [
+            "HDB 1-room",
+            "HDB 2-room",
+            "HDB 3-room",
+            "HDB 4-room",
+            "HDB 5-room"
+          ]
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "covers tuition left after the HECB (Tier 1/2) plus a fixed annual sum: HECB Tier 1 $2,200 (Accountancy) / $1,200 (others); Tier 2 $3,400 / $2,400",
+      "Singapore Citizens; schools: NSHD, Business, Humanities & Behavioural Sciences, Science & Technology, Social Work (not Law)",
+      "assessed through the HECB/HEB application (1-30 June)",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "PCI of less than $1,375; Residing in a 5-room or smaller HDB flat; CGPA of at least 2.0"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-dr-lillyn-teh-endeavour-plus-award",
+    "name": "Dr Lillyn Teh Endeavour Plus Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 1000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "schools: NSHD, Business, Humanities & Behavioural Sciences, Science & Technology, Social Work (not Law)",
+      "assessed through the HECB/HEB application (1-30 June)",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "PCI of less than $1,000; CGPA of at least 3.0; valued at S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-elizabeth-and-anthony-prakasam-trust-study-award",
+    "name": "Elizabeth and Anthony Prakasam Trust Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.5
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "priority given to Indian students",
+      "must keep CGPA 2.5 each semester for continued disbursement",
+      "interview for shortlisted candidates",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens or Permanent Resident; Priority given to Indian students; PCI of less than $3,000; CGPA of at least 2.5"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-glocom-engineering-study-award",
+    "name": "Glocom Engineering Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "Malaysian"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 1375
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "continues through the course while CGPA stays at 2.0 (per-year basis assumed)",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens, Permanent Residents and Malaysian Citizens; PCI of less than $1,375; CGPA of at least 2.0; S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-kew-study-award",
+    "name": "Kew Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 2000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; PCI of less than S$3,000; CGPA of 2.0; S$2,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-kewalram-chanrai-group-study-grant",
+    "name": "Kewalram Chanrai Group Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Early Childhood Education",
+      "Human Resource Management",
+      "Social Work"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "female undergraduates only (NSHD and Bachelor of Social Work)",
+      "no income criterion stated",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "All nationalities; Female undergraduates at the S R Nathan School of Human Development (NSHD) and the Bachelor of Social Work"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-kok-poh-lai-study-award",
+    "name": "Kok Poh Lai Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "scholarship",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Accountancy",
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Supply Chain Management"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; undergraduates from School of Business; CGPA of 3.0; S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-lhc-study-award",
+    "name": "LHC Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "All nationalities; PCI of less than S$3,000; S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-lim-pu-leh-study-award",
+    "name": "Lim Pu Leh Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "preference for Malaysian students; all applicants must be on the MOE Tuition Fee Loan",
+      "no income figure stated",
+      "interview for shortlisted candidates",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities; preference given to Malaysian students; cGPA of at least 2.0; all applicants have to be on the MOE Tuition Fee Loan"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-malaysian-community-study-award",
+    "name": "Malaysian Community Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "preference for Malaysian students; non-Malaysians must be on the MOE Tuition Fee Loan",
+      "interview for shortlisted candidates",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities; preference given to Malaysian students; PCI of less than S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-mocean-navigator-study-grant",
+    "name": "MOcean Navigator Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Accountancy",
+      "Business Analytics",
+      "Finance",
+      "Marketing",
+      "Supply Chain Management"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; School of Business; PCI of less than S$3,000; S$1,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-sim-foundation-chinese-studies-study-award",
+    "name": "Sim Foundation Chinese Studies Study Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 3000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Chinese Studies"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "Bachelor of Arts in Chinese Studies (not in the form's SUSS programme list)",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Pursuing Bachelor of Arts in Chinese Studies; PCI of less than S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-s-r-nathan-study-grant",
+    "name": "S R Nathan Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Social Work"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "All nationalities; Pursuing Bachelor of Social Work; PCI of not exceeding S$3,000; S$1,500"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-wong-lan-eng-study-grant",
+    "name": "Wong Lan Eng Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "continues each year while criteria are met, capped at S$4,000 in total",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "All nationalities; PCI of not exceeding S$3,000; cGPA of at least 2.0; S$1,000 (capped at total S$4,000)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-yu-lay-choo-study-grant",
+    "name": "Yu Lay Choo Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 2000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Social Work"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; Pursuing Bachelor of Social Work; PCI of less than S$3,000; S$2,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-lee-foundation-education-access-study-grant",
+    "name": "Lee Foundation Education Access Study Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": null,
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1375
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "income cap = prevailing HECB Tier 2 (encoded as PCI <= $1,375); amount not stated",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09",
+      "apply 1-30 June through the SUSS financial aid e-application"
+    ],
+    "evidence_by_field": {
+      "eligibility": "monthly household Per Capita Income (PCI) of not more than the prevailing Higher Education Community Bursary Tier 2 income eligibility criteria"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-suss-education-access-initiative",
+    "name": "SUSS Education Access Initiative",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "bursary",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1375
+        },
+        {
+          "field": "housing_type",
+          "op": "in",
+          "value": [
+            "HDB 1-room",
+            "HDB 2-room",
+            "HDB 3-room",
+            "HDB 4-room",
+            "HDB 5-room"
+          ]
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "full tuition coverage up to the subsidised SC fee, funded by HECB plus SUSS funds",
+      "assessed through the HECB/HEB application (1-30 June); continuation depends on HECB eligibility",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "gross monthly household Per Capita Income (PCI) of $1,375 or below and reside in a 5-room or smaller HDB flat"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-pay-it-forward-award-overseas-learning-trip",
+    "name": "Pay It Forward Award - Overseas Learning Trip",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "up to S$1,500 by destination (ASEAN $500, Asia $1,000, worldwide $1,500) for an overseas learning trip",
+      "apply 1-28 Feb or 1-31 Aug",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens; PCI of less than S$3,000; CGPA of 3.0; up to S$1,500"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-pay-it-forward-award-laptop-assistance-scheme",
+    "name": "Pay It Forward Award - Laptop Assistance Scheme",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "up to S$1,000 towards a laptop; receipt required",
+      "apply 1-28 Feb or 1-31 Aug",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens; PCI of less than S$3,000; CGPA of 3.0; up to S$1,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-pay-it-forward-award-competitive-sports-award",
+    "name": "Pay It Forward Award - Competitive Sports Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "for competitive sports endorsed by SUSS; shortlisted students are invited to apply",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens; PCI of less than S$3,000; CGPA of 3.0; up to S$1,500"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-suss-overseas-experience-grant",
+    "name": "SUSS Overseas Experience Grant",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "all": null,
+          "any": [
+            {
+              "field": "pci_monthly_sgd",
+              "op": "<=",
+              "value": 3000
+            },
+            {
+              "field": "ghi_monthly_sgd",
+              "op": "<=",
+              "value": 12000
+            }
+          ]
+        },
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 2.0
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "for an overseas programme; considered automatically when not selected for the Pay It Forward overseas award",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizen or Permanent Resident; CGPA of 2.0; PCI not exceeding S$3,000, or GHI not exceeding S$12,000; S$500"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-learning-exploration-award",
+    "name": "Learning Exploration Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 1500.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<",
+          "value": 3000
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "School of Humanities and Behavioural Sciences students only (programmes not in the form list)",
+      "for overseas conferences or learning journeys; shortlisted students are invited to apply",
+      "ASEAN $500, Asia $1,000, worldwide $1,500",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens and Permanent Residents; School of Humanities and Behavioural Sciences (SHBS); PCI of less than S$3,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "suss-sohmen-pao-global-learning-award",
+    "name": "Sohmen-Pao Global Learning Award",
+    "institution": "SUSS",
+    "institutions": null,
+    "provider": "SUSS Financial Aid",
+    "type": "grant",
+    "source_url": "https://www.suss.edu.sg/admissions/financial-matters/financial-aid/full-time-undergraduate",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident",
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2,
+      3
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "gpa",
+          "op": ">=",
+          "value": 3.5
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": null,
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "for a semester exchange at a SUSS partner university: S$5,000 in Asia, S$10,000 beyond Asia",
+      "CGPA is on a 5.0 scale (3.5/5.0)",
+      "priority for HECB/HEB-level income",
+      "read from the official SUSS full-time undergraduate financial aid page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "CGPA 3.5/5.0 and above; Years 2 and 3; Nominated as an exchange student; S$5,000 Asia / S$10,000 beyond Asia"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
   }
 ]

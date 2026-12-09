@@ -18,13 +18,14 @@ from __future__ import annotations
 
 import math
 import re
+from datetime import date, timedelta
 from dataclasses import dataclass, field
 from typing import Any, Literal, Optional
 
 from .. import config
 from ..models import MatchResult, MatchStatus, StudentProfile
 from .fields import FIELDS, OPTIONAL_FIELDS, Tri, match_citizenship, nationality_skipped, spec
-from .moe import need_based, need_bonus, student_tier
+from .moe import need_based, need_bonus, student_tier, unpublished_income_limit, with_tier_amount
 from .ranking import merge_rules, rank_factors, yearly_amount
 
 CONFIDENCE_GATE = 0.6
@@ -74,6 +75,22 @@ def _round(x: float, digits: int) -> float:
     """Math.round semantics (half up), not Python's banker's rounding."""
     f = 10**digits
     return math.floor(x * f + 0.5) / f
+
+
+# ---------- application windows ----------
+STALE_AFTER_DAYS = 365  # a window that closed over a year ago, with no newer one published, is treated as over
+
+
+def stale_window(a: Award, today: str) -> bool:
+    """The last published window closed more than a year ago (e.g. "EA University Bursary 2025")."""
+    dl = a.get("application_deadline")
+    return bool(dl) and dl < (date.fromisoformat(today) - timedelta(days=STALE_AFTER_DAYS)).isoformat()
+
+
+def closed_for_intake(a: Award, today: str) -> bool:
+    """A Year-1-only award (applied for at admission) whose window has closed: ranked last."""
+    dl = a.get("application_deadline")
+    return bool(dl) and dl < today and a.get("study_year") == [1]
 
 
 # ---------- trace ----------
@@ -326,6 +343,11 @@ def evaluate(
     t = Trace()
     checks: list[Tri] = []
 
+    # 0. A window that closed over a year ago with no newer one published: the award is over.
+    if stale_window(a, config.TODAY):
+        t.reasons.append(f"✗ Applications closed on {a['application_deadline']} and no newer round is published")
+        checks.append(False)
+
     # 1. University
     inst, insts = a["institution"], a.get("institutions")
     if inst == "ANY":
@@ -402,20 +424,24 @@ def evaluate(
         else:
             checks.append(eval_node(a["eligibility"], p, pci, t))
 
-    # 5b. Need-based with no stated income number: use the MOE bursary tiers.
+    # 5b. Income limit not published. A need-based award uses the MOE bursary tiers as a guide, and any
+    #     bursary without an income rule stays needs info: we can't call it likely without the limit.
     is_need = need_based(a, moe)
     if is_need:
         if tier is None:
             t.missing.append("Need-based: household income and size (to place you in an MOE bursary tier)")
-            checks.append(None)
         elif not tier["eligible"]:
             t.missing.append(
                 "Need-based: your household income is above the MOE bursary tiers, so you're unlikely to qualify (based on MOE tiers)"
             )
-            checks.append(None)
         else:
-            t.reasons.append(f"✓ Need-based: you're in MOE bursary Tier {tier['tier']} (based on MOE tiers)")
-            checks.append(True)
+            t.missing.append(
+                f"Need-based, income limit not published: you're in MOE bursary Tier {tier['tier']}, so you may qualify (based on MOE tiers)"
+            )
+        checks.append(None)
+    elif unpublished_income_limit(a):
+        t.missing.append("Income limit not published on the official page")
+        checks.append(None)
 
     # 6. Subjective merit: decided by the provider. The AI step judges how well the student
     #    seems to fit, but that only affects ranking and explanation, never this status.
@@ -446,11 +472,12 @@ TIER = {"likely_meets": 0, "needs_info": 1, "does_not_meet": 2}
 
 
 def rank(results: list[MatchResult], awards: dict[str, Award]) -> list[MatchResult]:
-    """Every likely_meets before every needs_info, then points, then yearly amount, then name."""
+    """Every likely_meets before every needs_info, then points, then yearly amount, then name.
+    Year-1-only awards whose window has closed go after everything else (the student can't apply now)."""
 
     def key(r: MatchResult):
         a = awards[r.award_id]
-        return (TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
+        return (closed_for_intake(a, config.TODAY), TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
 
     return sorted(results, key=key)
 
@@ -468,6 +495,7 @@ def match(
     pci = compute_pci(profile)
     tier = student_tier(profile, pci, moe_tiers)
     rules = merge_rules(ranking_rules)
+    awards = [with_tier_amount(a, profile, tier, moe_tiers) for a in awards]  # HECB/HEB: the tier's amount
     evals = [evaluate(a, profile, pci, programme_clusters, moe_tiers, tier, rules) for a in awards]
     hidden = [e for e in evals if e.hidden_by]
     shown = [e.result for e in evals if not e.hidden_by]

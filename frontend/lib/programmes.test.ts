@@ -15,7 +15,7 @@ const FORM = JSON.parse(readFileSync(path.join(DATA_DIR, "programmes.json"), "ut
 
 const award = (over: Partial<AwardRecord>): AwardRecord =>
   ({
-    id: "t", name: "T", institution: "SIT", institutions: null, provider: null, type: "bursary",
+    id: "t", name: "T", institution: "SIT", institutions: null, provider: null, type: "grant",
     source_url: "https://example.edu.sg", source_retrieved_at: "2026-12-08", conditions_url: null, academic_year: null,
     application_open: null, application_deadline: null, application_url: null,
     amount: { value: 2000, currency: "SGD", basis: "per_year", note: null }, duration_years: null,

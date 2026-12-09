@@ -156,12 +156,15 @@ def test_guardrail_hook():
     assert all(r.ai is None for r in results)
 
 
+INCOME_OK = {"field": "pci_monthly_sgd", "op": "<=", "value": 5000}  # a bursary needs a published income limit to be likely
+
+
 def test_shortlist_takes_the_top_of_each_tab(monkeypatch):
     monkeypatch.setattr(config, "AI_REORDER", True)
     # 3 bursaries rank above 2 scholarships and a grant; with 2 per tab, both tabs still get reviewed
     awards = [
-        award(id="sit-b1", type="bursary", amount={"value": 9000, "currency": "SGD", "basis": "per_year", "note": None}),
-        award(id="sit-b2", type="bursary", amount={"value": 8000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-b1", type="bursary", eligibility=INCOME_OK, amount={"value": 9000, "currency": "SGD", "basis": "per_year", "note": None}),
+        award(id="sit-b2", type="bursary", eligibility=INCOME_OK, amount={"value": 8000, "currency": "SGD", "basis": "per_year", "note": None}),
         award(id="sit-g1", type="grant", amount={"value": 7000, "currency": "SGD", "basis": "per_year", "note": None}),
         award(id="sit-s1", type="scholarship", amount={"value": 2000, "currency": "SGD", "basis": "per_year", "note": None}),
         award(id="sit-s2", type="scholarship", amount={"value": 1000, "currency": "SGD", "basis": "per_year", "note": None}),

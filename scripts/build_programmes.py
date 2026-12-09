@@ -59,11 +59,12 @@ PROGRAMMES: dict[str, list[tuple[str, list[str]]]] = {
             "Aerospace Engineering", "Bioengineering", "Chemical and Biomolecular Engineering", "Civil Engineering",
             "Electrical and Electronic Engineering", "Engineering and Economics (Double Degree)",
             "Environmental Engineering", "Information Engineering and Media", "Maritime Studies",
-            "Materials Engineering", "Mechanical Engineering",
+            "Materials Engineering", "Mechanical Engineering", "Renaissance Engineering Programme",
         ]),
         ("Humanities, Arts and Social Sciences", [
             "Art, Design and Media", "Chinese", "Communication Studies", "Economics", "English", "History",
-            "Interdisciplinary Double Major", "Linguistics and Multilingual Studies", "Philosophy", "Psychology",
+            "Interdisciplinary Double Major", "Linguistics and Multilingual Studies", "Philosophy",
+            "Philosophy, Politics and Economics", "Psychology",
             "Public Policy and Global Affairs", "Sociology",
         ]),
         ("Science", [
@@ -81,6 +82,7 @@ PROGRAMMES: dict[str, list[tuple[str, list[str]]]] = {
         ("Economics", ["Economics"]),
         ("Law", ["Law"]),
         ("Social Sciences", ["Social Sciences"]),
+        ("Integrative Studies", ["Integrative Studies"]),
     ],
     "SUTD": [
         ("Pillars", [
@@ -124,6 +126,7 @@ PROGRAMMES: dict[str, list[tuple[str, list[str]]]] = {
     "SUSS": [
         ("Business", ["Accountancy", "Business Analytics", "Finance", "Marketing", "Supply Chain Management"]),
         ("Human Development", ["Early Childhood Education", "Human Resource Management", "Social Work"]),
+        ("Humanities and Behavioural Sciences", ["Chinese Studies"]),
         ("Law", ["Law"]),
     ],
 }
@@ -142,7 +145,9 @@ ADDED = {
             "Infrastructure and Project Management", "Environmental and Sustainability Engineering", "Geospatial Intelligence",
         ],
     },
-    "SMU": {"note": "named on SMU award pages", "urls": [], "programmes": ["Software Engineering"]},
+    "SMU": {"note": "named on SMU award pages", "urls": [], "programmes": ["Software Engineering", "Integrative Studies"]},
+    "NTU": {"note": "named on NTU scholarship pages", "urls": [], "programmes": ["Renaissance Engineering Programme", "Philosophy, Politics and Economics"]},
+    "SUSS": {"note": "named on the SUSS financial aid page", "urls": [], "programmes": ["Chinese Studies"]},
     "SIT": {
         "note": "SIT undergraduate programmes page (current intake); older names kept for students already enrolled",
         "urls": ["https://www.singaporetech.edu.sg/undergraduate-programmes",

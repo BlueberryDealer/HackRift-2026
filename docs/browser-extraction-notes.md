@@ -52,3 +52,25 @@ The script only adds new ids; it never overwrites existing records
 - Skipped: Opportunity Enhancement Grant (overseas page) is the same S$10,000 grant as the
   existing `nus-opportunity-enhancement-grant`; Work Study Assistance Scheme is part-time
   work, not money; the overseas "Bursaries" page only links to a list.
+
+## 9 Dec: more NUS, NTU, SMU, SUSS awards (+399)
+Merged with `python scripts/merge_browser_awards.py smu_extra nus_extra ntu_extra suss_extra`
+(the `*_extra_awards_browser.json` files), then `awards.db` rebuilt from all seven
+`*_awards.json` files with `extract_awards.py --load`.
+- SMU +300: every bursary, study award, grant and scholarship in the Financial Aid Finder
+  (its JSON feed lists 508 items) that wasn't already in the data. Skipped: awards & prizes
+  (no application), loans, PSEA, international-only items, 2 discontinued, HECB/HEB and LKY-STEP
+  (national/cross-uni records exist). Each award page was read for income and GPA rules:
+  "prevailing guidelines for government bursaries" = MOE Tier 4 (PCI <= 3,000 or GHI <= 12,000);
+  "HECB/HEB Tier N" = MOE Tier N; "special consideration / preference" for need = no income rule.
+  Records whose finder amount isn't on the page, or that name nationality, minority or
+  female limits, are needs_review. This was a bulk pass, so it was not hand-checked line by line.
+- NUS +39: named scholarships for current undergraduates (one list page; no amounts or dates).
+  The 126 named donor bursaries stay under `nus-nus-donated-faculty-bursary` (warning names the list).
+- NTU +35: every NTU-administered scholarship in the scholarship listing (UES, LKY-STEP and
+  external-organisation pages skipped). The 248 donated bursaries stay under
+  `ntu-ntu-administered-donated-bursaries`.
+- SUSS +25: study awards with criteria, Education Access Initiative, Pay It Forward awards,
+  Overseas Experience Grant, Learning Exploration and Sohmen-Pao Global Learning awards.
+- Form programmes added (build_programmes.py): SMU Integrative Studies, NTU Renaissance
+  Engineering Programme and Philosophy, Politics and Economics, SUSS Chinese Studies.

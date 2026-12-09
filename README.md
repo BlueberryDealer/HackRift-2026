@@ -2,7 +2,9 @@
 
 > Find the financial aid you actually qualify for, across Singapore's autonomous universities, in one page and under two minutes.
 
-**Demo video:** _add link_ · **Live demo:** _add link if hosted_ · **Docs:** [docs/DOCS.md](docs/DOCS.md) · **Spec:** [docs/spec.md](docs/spec.md)
+**Demo video:** _add link_ · **Live demo:** [scholaria-sg.vercel.app](https://scholaria-sg.vercel.app/) · **Docs:** [docs/DOCS.md](docs/DOCS.md) · **Spec:** [docs/spec.md](docs/spec.md)
+
+**Try it in 30 seconds:** open [the checker with the demo student](https://scholaria-sg.vercel.app/check?demo=1), click **Fill demo student**, then **Show my matches**.
 
 Built for HackRift 2026, Singapore. Submission: Thu 10 Dec 2026.
 

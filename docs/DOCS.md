@@ -13,10 +13,10 @@ What our own data shows (collected 8 Oct to 7 Dec 2026):
 - Only **130** give a dollar amount and only **16** publish an application deadline.
 - 296 bursaries state no income limit, and most scholarships are judged on merit, so a student can't tell from the page whether to apply.
 
-Survey (5 students so far; details in section 8):
-- 3 of 5 aren't sure they got every award they qualified for; one found out about a scholarship they met only after it closed.
-- 2 of 5 found at least one award only through a link a senior or coursemate sent them.
-- One gave up after 40 minutes because they couldn't work out how to count household income.
+Survey (20 students; details in section 8):
+- 8 of 20 missed an award or aren't sure they got every award they qualified for; 3 found out about one they met only after it closed.
+- 8 of 20 found at least one award only because someone told them (a friend, parent, adviser or lecturer).
+- 3 of 20 got stuck on household income; one gave up after 40 minutes.
 
 ## 2. Existing solutions
 
@@ -126,22 +126,31 @@ flowchart LR
 
 ## 8. Impact evidence
 
-- **Survey (5 students, Dec 2026; small sample, add more if responses come in):**
+- **Survey (20 students, Dec 2026):**
   - Questions: Have you applied? How did you find them? Roughly how long did it take? Did you later find out you'd qualified for one you missed? Would a one-page checker help?
-  - **Applied:** 3 of 5. One looked but never applied; one never looked ("I assumed scholarships were mainly for people with very high grades").
-  - **How they found awards:** 2 of 5 found at least one award only through a link a senior or coursemate sent; the others through school emails or searching online. One scrolls past school financial aid emails.
-  - **Time:** from under 10 minutes (with a direct link) to about two hours over several evenings comparing requirements and deadlines. One gave up after 40 minutes, unsure how to count household income.
-  - **Missed awards:** 1 of 5 found out after the deadline that they qualified for a scholarship; 2 don't know whether they qualified.
-  - **Would a one-page checker help:** 3 yes, 1 maybe ("without creating an account or entering my exact family income"), 1 probably not unless it showed other awards too.
+  - **Applied:** 12 of 20. 6 looked but didn't apply: one gave up over household income, one stopped when they couldn't get the documents in time, one couldn't tell which awards were still running, one was put off by bond terms, and two have only just started. 2 never looked ("I assumed scholarships were mainly for people with very high grades").
+  - **How they found awards:** 8 of 20 found at least one award only because someone told them: a friend, coursemate or parent (4), or an adviser, lecturer or student services (4). The rest found them through school channels (emails, the student or fees portal, the admissions page, orientation slides, the school's Instagram), searching online, or an open-house brochure.
+  - **Time:** from under 10 minutes (with a direct link or after asking student services) to about two hours over several evenings comparing requirements and deadlines. What took the time:
+    - household income: one gave up after 40 minutes; one read the FAQs twice to work out income per person; one wasn't sure which period of income to use
+    - bond terms: two spent most of 30 to 60 minutes reading them
+    - comparing criteria across tabs
+    - old links that led to closed application pages
+  - **Missed awards:** 3 of 20 found out after the deadline that they qualified for one, two of them awards for their own course or programme. 5 don't know whether they qualified. One found a scholarship that closes before their results come out.
+  - **Would a one-page checker help:** 11 yes, 6 maybe or a little, 3 probably not. Of the 3, two had a clear school page already; one of those would still use it to see awards outside school.
   - **What they asked for, and where Scholaria stands:**
 
     | Asked for | In Scholaria |
     |---|---|
-    | Which awards are still open, and when they close | Deadline badges and a "When to apply" line; only 16 of 514 awards publish a deadline |
+    | Which awards are still open, and when the next window opens | Deadline badges and a "When to apply" line; only 16 of 514 awards publish a deadline |
     | What documents to prepare before starting | Document checklist on every award page |
-    | What counts as household income, in plain English | Hint on the form ("Gross, before CPF, everyone in the household combined") |
+    | What counts as household income, with an example | Hint on the form ("Gross, before CPF, everyone in the household combined"), and per capita income worked out as they type |
+    | Bond terms easy to spot; compare awards with and without a bond | Bond badge on every card and a Bond row on the award page; ranking shows the bond ("2-year bond −10") |
+    | Filter by course and year; show programme-specific awards | The form takes programme and year; awards only for their programme rank higher ("Only for your programme +12") |
+    | Current dates and a link back to the official page | Every award page links to its official page; data is a snapshot from 8 Oct to 7 Dec 2026 |
     | No account, no exact income | No account and nothing stored; income is needed for need-based awards but never saved or put in a URL |
-    | Other awards I could apply for too | Top 5 per tab plus the full list of other matches |
+    | Other awards I could apply for too, including outside school | Top 5 per tab plus the full list of other matches, including national schemes |
+    | Someone to ask if my situation doesn't fit | Not built; award pages link to the official page. Ask Scholaria answers questions but doesn't replace the financial aid office |
+    | Help with the personal statement | Partly: the Application Coach gives an application plan, not essay feedback |
 - **User tries:** 3-5 students use the app. _Add: awards found that they didn't know about, time taken vs. searching manually, feedback._
 - **Extraction quality:** 96.5% of 4,620 fields at or above the 0.6 confidence gate; 297 records checked by the team. Tests: 63 backend + 60 frontend, plus a parity test (TypeScript and Python agree on 514 awards × 80 profiles).
 - **Accuracy spot check (8 Dec 2026):** 20 random awards checked by hand against their official pages ([spot_check.md](spot_check.md)). 105 of 116 checkable fields match (91%). 1 was wrong (the page had changed since collection), 7 were left blank where the page states a value (shown to students as "needs more info"), and 3 SIT citizenships were inferred. The wrong value and the blanks are fixed (`data/patches/spot_check_fixes_2026-12-08.json`), and because the blanks pointed to a SUTD-wide gap, every SUTD page was re-read: 54 amounts and 32 income limits filled.
@@ -165,7 +174,7 @@ Before you start: run the frontend (and the backend with an API key if you want 
 | Time | Scene | Click / show | Say |
 |---|---|---|---|
 | 0:00-0:20 | Hook | Landing page hero | "514 bursaries, grants and scholarships across six universities. SIT alone has 316. Only 16 publish a deadline. Most students check two." |
-| 0:20-0:35 | Problem | Survey slide (or an SIT award page) | "In our survey, 3 of 5 students weren't sure they got every award they qualified for. One found out about a scholarship after it closed. Two found an award only because a friend sent the link." |
+| 0:20-0:35 | Problem | Survey slide (or an SIT award page) | "We asked 20 students. 8 missed an award or aren't sure they got everything they qualified for; 3 found out only after it closed. 8 found an award only because someone told them about it." |
 | 0:35-1:00 | The form | Open **/check?demo=1** → **Fill demo student** → point at the PCI line → **Show my matches** | "One page, no sign-up. We work out per capita income and your government bursary tier for you." |
 | 1:00-1:30 | Top 5 | Summary box (likely, possible, highest award) → #1 card: the "✦ Scholaria Advisor · AI" line → **Why it fits** | "Rules decide who's eligible; the AI Advisor only explains why each pick fits you." |
 | 1:30-1:50 | Honesty | **Scholarships** toggle → Sang Nila Utama: "Possible match" + "Check first" | "S$15,000, but SIT picks 'deserving' students, so we never call it a sure match." |

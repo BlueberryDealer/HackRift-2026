@@ -24,10 +24,11 @@ What we found while collecting the data (`data/`, collected 8 Oct to 7 Dec 2026)
 
 The students who need aid most are the least likely to have time to read 300 pages.
 
-From our student survey (5 students so far, Dec 2026):
-- **3 of 5 aren't sure they got everything they qualified for.** One found out about a scholarship they met the criteria for only after it closed; two still don't know.
-- **2 of 5 found at least one award only because a senior or coursemate sent them the link.** One gave up after 40 minutes because they couldn't work out how to count household income.
-- **3 of 5 said a one-page checker would help**, especially one that shows which awards are still open, what documents to prepare, and needs no account.
+From our student survey (20 students, Dec 2026):
+- **8 of 20 missed an award or aren't sure they got everything they qualified for.** 3 found out about one they met only after it closed, two of them awards for their own course or programme; 5 still don't know.
+- **8 of 20 found at least one award only because someone told them**: a friend, coursemate or parent (4), or an adviser, lecturer or student services (4).
+- **3 of 20 got stuck on household income.** One gave up after 40 minutes; one read the FAQs twice to work out income per person.
+- **11 of 20 said a one-page checker would help**, and 6 more said maybe. They asked for which awards are open now, what documents to prepare, income explained, bond terms easy to spot, and a filter by course and year.
 
 ## What it does
 

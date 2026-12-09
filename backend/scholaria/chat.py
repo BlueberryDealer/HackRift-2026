@@ -185,6 +185,9 @@ class ChatService:
             and profile.university
             and not uni
             and not profile.programme
+            and profile.monthly_household_income_sgd is not None
+            and profile.household_size is not None
+            and not re.fullmatch(r"\s*\$?\s*[\d,]+(?:\.\d+)?\s*(?:sgd)?\s*", original, re.IGNORECASE)
             and not any(w in message for w in _TOPIC_WORDS)
             and not message.startswith(("what ", "how ", "why ", "can ", "do "))
         ):
@@ -330,16 +333,44 @@ class ChatService:
             )
 
         # 5. Profile details given: ask for what's missing, then match
-        if uni or programme:
+        if uni or programme or income is not None or household_size is not None:
+
             if not profile.university:
-                return answer("Which university are you studying at?", suggestions=[f"I'm studying at {u}" for u in UNIS])
+                return answer(
+                    "Which university are you studying at?",
+                    suggestions=[f"I'm studying at {u}" for u in UNIS],
+                )
+
+            if profile.monthly_household_income_sgd is None:
+                return answer(
+                    f"Great! You're studying at {profile.university}. "
+                    "What is your total monthly household income in SGD?"
+                )
+
+            if profile.household_size is None:
+                return answer(
+                    "How many people are there in your household, including yourself?"
+                )
+
             if not profile.programme:
-                return answer(f"Great! You're studying at {profile.university}. What programme are you enrolled in?")
+                pci = profile.monthly_household_income_sgd / profile.household_size
+                return answer(
+                    f"Thanks! Your monthly household income is "
+                    f"S${profile.monthly_household_income_sgd:,.2f} and your "
+                    f"household size is {profile.household_size}. "
+                    f"Your monthly household per capita income (PCI) is "
+                    f"S${pci:,.2f}. "
+                    "What programme are you enrolled in?"
+                )
+
             schemes, pci = self._top_five(profile)
+
             return answer(
-                "Thanks! Here are the schemes that fit you best so far.",
-                schemes=schemes, pci_monthly_sgd=pci,
-                suggestions=["What documents do I need?", "Explain why I qualify", "Show me bursaries"],
+                f"I found {len(schemes)} relevant schemes based on your current profile. "
+                "Here are your results.",
+                schemes=schemes,
+                pci_monthly_sgd=pci,
+                suggestions=AFTER,
             )
 
         # 6. Financial assistance question

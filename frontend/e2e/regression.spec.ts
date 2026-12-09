@@ -1,6 +1,7 @@
 // Regression tests for the crashes and dead ends fixed in the 8 Dec hardening pass.
 // Desktop only. Each test names the case it guards.
 import { expect, test } from "@playwright/test";
+import { CHAT_ENABLED } from "../lib/features";
 import { DEMO_PROFILE, choose, expectResults, failOnPageErrors, seedStorage } from "./helpers";
 
 test.describe("direct navigation and storage", () => {
@@ -113,7 +114,18 @@ test.describe("API failures", () => {
   });
 });
 
+// The chat is hidden for now (lib/features.ts): /chat is a 404 and nothing links to it.
+test("the hidden chat page answers 404 and no page links to it", async ({ page }) => {
+  test.skip(CHAT_ENABLED, "the chat is switched on");
+  expect((await page.goto("/chat"))?.status()).toBe(404);
+  for (const path of ["/check", "/awards", "/results"]) {
+    await page.goto(path);
+    await expect(page.locator('a[href="/chat"]')).toHaveCount(0);
+  }
+});
+
 test.describe("chat", () => {
+  test.skip(!CHAT_ENABLED, "the chat is hidden (lib/features.ts)");
   test("answers, ignores blank messages and shows a friendly error when the API fails", async ({ page }) => {
     const noErrors = failOnPageErrors(page);
     await page.goto("/chat");

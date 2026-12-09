@@ -256,6 +256,8 @@ export interface ChatScheme {
   required_documents: string[];
   source_url: string | null;
   application_url: string | null;
+  institution: string | null;
+  institutions: string[];
 }
 
 export interface ChatResponse {

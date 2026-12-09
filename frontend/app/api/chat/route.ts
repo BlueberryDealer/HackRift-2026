@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getAwards, getMoeTiers, getProgrammeClusters, getRankingRules } from "@/lib/awards";
+import { getAwards, getMoeTiers, getProgrammeClusters, getProgrammeGroups, getRankingRules } from "@/lib/awards";
 import { forwardToBackend } from "@/lib/backend";
 import { CHAT_MAX_MESSAGE, chatReply } from "@/lib/chat";
 import { sanitiseProfile } from "@/lib/profile";
@@ -33,6 +33,9 @@ export async function POST(req: Request) {
       clusters: getProgrammeClusters(),
       tiers: getMoeTiers(),
       rules: getRankingRules(),
+      programmes: Object.fromEntries(
+        Object.entries(getProgrammeGroups()).map(([u, groups]) => [u, groups.flatMap((g) => g.programmes)]),
+      ),
     }),
   );
 }

@@ -50,8 +50,10 @@ _IGNORED = {
     "grant", "grants", "scheme", "schemes",
 }
 
-def find_programme_clusters(university, programme):
-    data = programme_clusters() or {}
+def find_programme_clusters(university, programme, data=None):
+    """Clusters for a programme name: None = no rules for this university, [] = not recognised.
+    Same as findProgrammeClusters in frontend/lib/chat.ts."""
+    data = (programme_clusters() if data is None else data) or {}
 
     university = getattr(university, "value", university)
     university = str(university).upper()
@@ -72,6 +74,38 @@ def find_programme_clusters(university, programme):
 
     # University has cluster rules, but programme wasn't recognised
     return []
+
+
+_STOP = {"and", "of", "the", "in", "with", "for", "a", "an", "bsc", "beng", "ba", "hons", "degree", "programme", "program"}
+MAX_CHOICES = 6
+
+
+def _norm(s: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", s.lower().replace("&", " and ")))
+
+
+def resolve_programme(university, text: str, programmes: dict) -> tuple[str, list[str]]:
+    """Match what the student typed to the university's programme names (data/programmes.json).
+    ("one", [name]) | ("many", names) | ("none", []). Case and punctuation don't matter; a short name
+    such as "Software Engineering" finds "Information and Communications Technology (Software Engineering)".
+    Same as resolveProgramme in frontend/lib/chat.ts."""
+    university = str(getattr(university, "value", university) or "").upper()
+    names = programmes.get(university) or []
+    q = _norm(text)
+    if not names or not q:
+        return "none", []
+    exact = [n for n in names if _norm(n) == q]
+    if exact:
+        return "one", exact[:1]
+    q_words = [w for w in q.split() if w not in _STOP]
+    found = []
+    for n in names:
+        nn = _norm(n)
+        if f" {q} " in f" {nn} " or f" {nn} " in f" {q} " or (q_words and set(q_words) <= set(nn.split())):
+            found.append(n)
+    if len(found) == 1:
+        return "one", found
+    return ("many", found) if found else ("none", [])
 
 
 def award_facts(a: dict) -> list[str]:
@@ -187,7 +221,7 @@ class ChatService:
             and not profile.programme
             and profile.monthly_household_income_sgd is not None
             and profile.household_size is not None
-            and not re.fullmatch(r"\s*\$?\s*[\d,]+(?:\.\d+)?\s*(?:sgd)?\s*", original, re.IGNORECASE)
+            and not re.fullmatch(r"\s*\$?\s*\d[\d,]*(?:\.\d+)?\s*(?:sgd)?\s*", original, re.IGNORECASE)
             and not any(w in message for w in _TOPIC_WORDS)
             and not message.startswith(("what ", "how ", "why ", "can ", "do "))
         ):
@@ -202,9 +236,23 @@ class ChatService:
                     "Please enter your full programme name."
                 )
 
-            # Validate against available university programme-cluster rules
-            if profile.university:
-                clusters = find_programme_clusters(profile.university, programme)
+            # Match it to the university's programme list (short or partial names are fine)
+            kind, names = resolve_programme(profile.university, programme, self.repo.programmes)
+            if kind == "many":
+                more = (
+                    f" Here are the first {MAX_CHOICES}; type more of the name to narrow it down."
+                    if len(names) > MAX_CHOICES else ""
+                )
+                return answer(
+                    f"A few {profile.university} programmes match '{programme}'. Which one do you mean?{more}",
+                    suggestions=[f"I'm taking {n}" for n in names[:MAX_CHOICES]],
+                )
+            if kind == "one":
+                programme = names[0]
+
+            # Not in the list: validate against the university's programme-cluster rules
+            elif profile.university:
+                clusters = find_programme_clusters(profile.university, programme, self.repo.programme_clusters or {})
 
                 if clusters == []:
                     return answer(
@@ -214,7 +262,8 @@ class ChatService:
                     )
 
             profile = profile.model_copy(update={"programme": programme[:200]})
-                # 2. Monthly household income
+
+        # 3. Monthly household income
         income = None
         if (
             profile.university
@@ -224,7 +273,7 @@ class ChatService:
             and not is_detail
         ):
             # Accept answers like 4000, $4,000, or 4000 SGD
-            m = re.search(r"^\s*\$?\s*([\d,]+(?:\.\d+)?)\s*(?:sgd)?\s*$", original, re.IGNORECASE)
+            m = re.search(r"^\s*\$?\s*(\d[\d,]*(?:\.\d+)?)\s*(?:sgd)?\s*$", original, re.IGNORECASE)
             if m:
                 income = float(m.group(1).replace(",", ""))
                 if income >= 0:
@@ -232,7 +281,7 @@ class ChatService:
                         update={"monthly_household_income_sgd": income}
                     )
 
-        # 3. Household size
+        # 4. Household size
         household_size = None
 
         if (
@@ -252,15 +301,16 @@ class ChatService:
                     profile = profile.model_copy(
                         update={"household_size": household_size}
                     )
-                # 3. Greeting
-                if any(w in message.split() for w in ["hello", "hi", "hey", "start"]):
-                    return answer(
-                        "Hello! I'm Scholaria, your financial assistance assistant. "
-                        "I can help you discover suitable scholarships, bursaries and grants.",
-                        suggestions=START,
-                    )
 
-        # 4. Explain why the student matches
+        # 5. Greeting
+        if any(w in message.split() for w in ["hello", "hi", "hey", "start"]):
+            return answer(
+                "Hello! I'm Scholaria, your financial assistance assistant. "
+                "I can help you discover suitable scholarships, bursaries and grants.",
+                suggestions=START,
+            )
+
+        # 6. Explain why the student matches
         is_explain = any(
             phrase in message
             for phrase in [
@@ -316,8 +366,7 @@ class ChatService:
                 suggestions=AFTER,
             )
 
-
-        # 4. One award by name
+        # 7. One award by name
         if is_detail:
             best = self._best_award(message)
             if best is None:
@@ -332,7 +381,7 @@ class ChatService:
                 suggestions=["What documents do I need?", "Show me other scholarships", "Find bursaries for me"],
             )
 
-        # 5. Profile details given: ask for what's missing, then match
+        # 8. Profile details given: ask for what's missing, then match
         if uni or programme or income is not None or household_size is not None:
 
             if not profile.university:
@@ -373,7 +422,7 @@ class ChatService:
                 suggestions=AFTER,
             )
 
-        # 6. Financial assistance question
+        # 9. Financial assistance question
         if any(k in message for k in _MONEY_WORDS):
             if not profile.university:
                 return answer(
@@ -385,8 +434,8 @@ class ChatService:
                 f"I found {len(schemes)} relevant schemes based on your current profile. Here are your results.",
                 schemes=schemes, pci_monthly_sgd=pci, suggestions=AFTER,
             )
-        
-        # 7. Documents question
+
+        # 10. Documents question
         document_keywords = [
             "what documents",
             "which documents",
@@ -449,8 +498,7 @@ class ChatService:
                 suggestions=AFTER,
             )
 
-
-        # 7. Fallback
+        # 11. Fallback
         return answer(
             "I can help you find scholarships, bursaries and grants. "
             "Try asking me about financial assistance or available schemes.",

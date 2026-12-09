@@ -21,7 +21,7 @@ from .normalise import normalise_award
 
 log = logging.getLogger("scholaria.data")
 
-# sit_sample.json is skipped on purpose: sit_awards.json holds newer copies of the same ids.
+# The award files, in load order (same list as AWARD_FILES in frontend/lib/awards.ts).
 FILES = [
     "cross_uni_awards.json",
     "nus_awards.json",
@@ -95,6 +95,15 @@ class AwardRepository:
     def _table(self, name: str) -> Optional[dict[str, Any]]:
         t = _read_json(self.data_dir / name) if (self.data_dir / name).exists() else None
         return t if isinstance(t, dict) else None
+
+    @cached_property
+    def programmes(self) -> dict[str, list[str]]:
+        """data/programmes.json: each university's programme names, in the form's order."""
+        unis = (self._table("programmes.json") or {}).get("universities") or {}
+        return {
+            u: [p for g in groups if isinstance(g, dict) for p in (g.get("programmes") or []) if isinstance(p, str)]
+            for u, groups in unis.items() if isinstance(groups, list)
+        }
 
     @cached_property
     def programme_clusters(self) -> Optional[dict[str, Any]]:

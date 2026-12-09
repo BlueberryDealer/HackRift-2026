@@ -59,4 +59,4 @@ The response shapes are defined in `lib/types.ts` (`AwardRecord`, `StudentProfil
 ## Not built yet
 
 - Advisor and Coach panels (`components/AgentPanels.tsx`) show template text marked "Preview". Replace the body with Claude responses from the backend.
-- The real rules engine and `tests/cases/` belong to the backend. The mock matcher has Vitest tests in `lib/mockMatch.test.ts` (`npm test`).
+- The real rules engine and its tests (`backend/tests/`) belong to the backend. The mock matcher has Vitest tests in `lib/mockMatch.test.ts` (`npm test`).

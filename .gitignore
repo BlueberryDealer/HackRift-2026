@@ -29,6 +29,10 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Patch zips and notes unzipped at the repo root
+*.zip
+*.patch
+
 # Logs / caches
 *.log
 .cache/

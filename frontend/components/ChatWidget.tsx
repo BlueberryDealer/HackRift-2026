@@ -40,6 +40,25 @@ const CLOSE = "M6 6l12 12M18 6 6 18";
 const RESTART = "M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4";
 const SEND = "M5 12h13M13 6l6 6-6 6";
 
+function formatMessage(text: string) {
+  return text.split("\n").map((line, i) => {
+    // Convert **bold** text
+    const parts = line.split(/(\*\*.*?\*\*)/g);
+
+    return (
+      <p key={i}>
+        {parts.map((part, j) =>
+          part.startsWith("**") && part.endsWith("**") ? (
+            <strong key={j}>{part.slice(2, -2)}</strong>
+          ) : (
+            part
+          )
+        )}
+      </p>
+    );
+  });
+}
+
 function SchemeCard({ s, linkTarget }: { s: ChatScheme; linkTarget?: "_top" }) {
   const checks = s.missing.map(plainMissing);
   const official = s.application_url ?? s.source_url;
@@ -252,7 +271,9 @@ export function ChatWidget({ embedded = false }: { embedded?: boolean }) {
                 </div>
               ) : (
                 <div key={i} className="space-y-3">
-                  <p className="max-w-[92%] whitespace-pre-line rounded-2xl rounded-bl-md bg-surface-2 px-3.5 py-2.5 text-sm leading-relaxed text-ink">{m.text}</p>
+                  <div className="max-w-[92%] rounded-2xl rounded-bl-md bg-surface-2 px-3.5 py-2.5 text-sm leading-relaxed text-ink [&_p]:my-1">
+                    {formatMessage(m.text)}
+                  </div>
                   {m.schemes && m.schemes.length > 0 && (
                     <div className="space-y-2">
                       {m.schemes.map((s) => (

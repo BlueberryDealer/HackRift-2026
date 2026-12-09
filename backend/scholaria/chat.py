@@ -17,6 +17,7 @@ from .profile import UNIVERSITIES as _ALL_UNIS
 from .rules.evaluator import compute_pci, evaluate, match
 from .rules.moe import student_tier
 from .rules.ranking import merge_rules
+from .data import programme_clusters
 
 UNIS = ["NUS", "NTU", "SMU", "SIT", "SUTD", "SUSS"]  # order the chat checks and suggests them in
 assert set(UNIS) == set(_ALL_UNIS)
@@ -49,6 +50,29 @@ _IGNORED = {
     "details", "explain", "what", "is", "are", "scholarship", "scholarships", "bursary", "bursaries",
     "grant", "grants", "scheme", "schemes",
 }
+
+def find_programme_clusters(university, programme):
+    data = programme_clusters() or {}
+
+    university = getattr(university, "value", university)
+    university = str(university).upper()
+
+    university_rules = (data.get("universities") or {}).get(university)
+
+    # No cluster rules available for this university
+    if university_rules is None:
+        return None
+
+    programme = programme.strip().lower()
+
+    # Follow the JSON rule: first matching keyword wins
+    for rule in university_rules:
+        for keyword in rule.get("keywords", []):
+            if keyword.lower() in programme:
+                return rule.get("clusters", [])
+
+    # University has cluster rules, but programme wasn't recognised
+    return []
 
 
 def award_facts(a: dict) -> list[str]:
@@ -88,6 +112,8 @@ def scheme(a: dict, r: Optional[MatchResult]) -> dict[str, Any]:
         "required_documents": a.get("required_documents") or [],
         "source_url": a.get("source_url"),
         "application_url": a.get("application_url"),
+        "institution": a.get("institution"),
+        "institutions": a.get("institutions") or [],
     }
 
 
@@ -178,8 +204,27 @@ class ChatService:
             programme = _strip(original)
 
         if programme and not is_detail:
-            profile = profile.model_copy(update={"programme": programme[:200]})
+            programme = programme.strip()
 
+            # Reject answers that are too short to be a meaningful programme name
+            if len(programme) < 3:
+                return answer(
+                    "That doesn't look like a complete programme name. "
+                    "Please enter your full programme name."
+                )
+
+            # Validate against available university programme-cluster rules
+            if profile.university:
+                clusters = find_programme_clusters(profile.university, programme)
+
+                if clusters == []:
+                    return answer(
+                        f"I couldn't recognise '{programme}' as a programme "
+                        f"under {profile.university}. "
+                        "Please enter your full programme name."
+                    )
+
+            profile = profile.model_copy(update={"programme": programme[:200]})
                 # 2. Monthly household income
         income = None
         if (
@@ -225,6 +270,63 @@ class ChatService:
                         "I can help you discover suitable scholarships, bursaries and grants.",
                         suggestions=START,
                     )
+
+        # 4. Explain why the student matches
+        is_explain = any(
+            phrase in message
+            for phrase in [
+                "explain why i qualify",
+                "why do i qualify",
+                "why am i eligible",
+                "explain my results",
+                "why was i matched",
+            ]
+        )
+
+        if is_explain:
+            schemes, pci = self._top_five(profile)
+
+            if not schemes:
+                return answer(
+                    "I couldn't find matching schemes based on your current profile. "
+                    "You may want to review your profile details."
+                )
+
+            explanations = []
+
+            for s in schemes:
+                explanations.append(f"**{s['name']}**")
+
+                # Explain university eligibility
+                award_school = s.get("institution")
+                award_schools = s.get("institutions") or []
+
+                if (
+                    award_school == profile.university
+                    or profile.university in award_schools
+                ):
+                    explanations.append(
+                        f"- This scholarship is applicable to you because "
+                        f"you are studying at {profile.university}, "
+                        f"which is an eligible university for this scholarship."
+                    )
+                elif award_school == "ANY":
+                    explanations.append(
+                        f"- This scholarship is open to students from "
+                        f"all autonomous universities, including {profile.university}."
+                    )
+                if s["reasons"]:
+                    for reason in s["reasons"]:
+                        explanations.append(f"- {reason}")
+
+            return answer(
+                "Here's a breakdown of why each scheme matched your profile:\n\n"
+                + "\n\n".join(explanations),
+                schemes=schemes,
+                pci_monthly_sgd=pci,
+                suggestions=AFTER,
+            )
+
 
         # 4. One award by name
         if is_detail:
@@ -307,6 +409,70 @@ class ChatService:
                 f"I found {len(schemes)} relevant schemes based on your current profile. Here are your results.",
                 schemes=schemes, pci_monthly_sgd=pci, suggestions=AFTER,
             )
+        
+        # 7. Documents question
+        document_keywords = [
+            "what documents",
+            "which documents",
+            "documents do i need",
+            "required documents",
+            "what do i need to submit",
+        ]
+
+        if any(k in message for k in document_keywords):
+
+            if not profile.university:
+                return answer(
+                    "Which university are you studying at?",
+                    suggestions=[f"I'm studying at {u}" for u in UNIS],
+                )
+
+            if profile.monthly_household_income_sgd is None:
+                return answer(
+                    "What is your total monthly household income in SGD?"
+                )
+
+            if profile.household_size is None:
+                return answer(
+                    "How many people are there in your household, including yourself?"
+                )
+
+            if not profile.programme:
+                return answer(
+                    "What programme are you enrolled in?"
+                )
+
+            schemes, pci = self._top_five(profile)
+
+            if not schemes:
+                return answer(
+                    "I couldn't find matching schemes for your current profile.",
+                    pci_monthly_sgd=pci,
+                )
+
+            document_replies = []
+
+            for s in schemes:
+                docs = s.get("required_documents") or []
+
+                document_list = (
+                    "\n".join(f"  • {doc}" for doc in docs)
+                    if docs
+                    else "  • Documents not specified. Please check the official page."
+                )
+
+                document_replies.append(
+                    f"**{s['name']}**\n{document_list}"
+                )
+
+            return answer(
+                "Here are the required documents for your matched schemes:\n\n"
+                + "\n\n".join(document_replies),
+                schemes=schemes,
+                pci_monthly_sgd=pci,
+                suggestions=AFTER,
+            )
+
 
         # 7. Fallback
         return answer(

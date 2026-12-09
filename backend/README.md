@@ -1,6 +1,6 @@
 # Scholaria backend (FastAPI)
 
-Rules decide eligibility. Claude only reranks and explains.
+Rules decide eligibility and order. Claude only explains (Advisor reasons + Application Coach plans, one call).
 
 ```
 POST /api/match?ai=true   profile JSON (frontend/lib/types.ts StudentProfile)
@@ -40,7 +40,7 @@ pytest backend/tests                                  # no key or network needed
 | `scholaria/ai/reranker.py` | Prompt, Pydantic structured output, id validation, quote check, cache, fallback |
 | `scholaria/ai/guardrail.py` | Jev (TypeSafe AI) guardrail: input screening + output check, fail-open with a disclaimer |
 | `scholaria/api.py` | FastAPI routes |
-| `tests/` | Evaluator rules, parity with the TS matcher on 80 profiles, MOE tiers, mocked Claude, API |
+| `tests/` | Evaluator rules, parity with the TS matcher on 120 profiles, MOE tiers, mocked Claude, API |
 
 Shared data files: `data/*_awards.json`, `data/programme_clusters.json`, `data/moe_bursary_tiers.json`.
 

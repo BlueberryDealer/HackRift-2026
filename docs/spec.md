@@ -48,7 +48,7 @@ Observed edge cases: OCBC award detail page still references July 2022; central 
 
 **App:** Next.js single page → FastAPI → PCI calculator → deterministic rules → weighted scoring → top 5 award IDs → Claude Advisor and Coach (Pydantic structured outputs) → award ID validation → results page. Stretch: NetworkX graph built from SQLite for the Stacking advisor.
 
-**Stack:** Python, requests, BeautifulSoup, Pydantic, FastAPI, SQLite, Next.js, Claude API (`claude-sonnet-5-5`), TypeSafe AI Jev API, NetworkX (stretch). No vector DB, no hosted DB, no LangGraph needed for the fixed flow. Keys in environment variables (`ANTHROPIC_API_KEY`, `TYPESAFE_API_KEY`); never commit them.
+**Stack:** Python, requests, BeautifulSoup, Pydantic, FastAPI, SQLite, Next.js, Claude API (`claude-sonnet-5-5`), TypeSafe AI Jev API, NetworkX (stretch). No vector DB, no hosted DB. Keys in environment variables (`ANTHROPIC_API_KEY`, `TYPESAFE_API_KEY`); never commit them.
 
 **"AI picks, code validates IDs":** agents receive only award IDs and records from code, return Pydantic-typed output, and every award ID they mention is checked against the DB before display. Anything that fails validation is dropped, not shown.
 

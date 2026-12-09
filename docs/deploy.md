@@ -50,7 +50,7 @@ redeploys both projects.
 
 ## Checks after a deploy
 
-- `https://<api>.vercel.app/health` shows `"awards": 514` (or the current count), `"ai": true`,
+- `https://<api>.vercel.app/health` shows `"awards": 916` (or the current count), `"ai": true`,
   `"ai_provider": "anthropic"` and `"guardrail": "checked"`.
 - On the site, results show the AI explanations without the "Demo mode" or "AI unavailable" note.
 

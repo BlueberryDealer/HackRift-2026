@@ -194,6 +194,7 @@
     "required_documents": null,
     "review_status": "needs_review",
     "warnings": [
+      "one application covers 248 named donor bursaries listed at https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/financial-aid/bursaries/list-of-donated-bursaries (e.g. Absolute Kinetics Consultancy (AKC) Endowed Bursary, Koufu Bursary, Lee Foundation Bursary, Tan Ean Kiam Bursary); students are matched to them by the university, not one by one",
       "umbrella record: 248 named donated bursaries, names only, criteria follow each donor's terms",
       "mostly Singaporeans; a limited number open to PRs and subsidised international students",
       "NIE trainee teachers drawing salary/stipend not eligible",
@@ -219,6 +220,1904 @@
       "duration_years": 0.7,
       "citizenship": 0.6,
       "programmes": 0.7
+    }
+  },
+  {
+    "id": "ntu-ntu-president-award",
+    "name": "NTU President Award",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-president-award",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "one-off $10,000 study allowance plus fully subsidised hostel for 4 years"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities ... outstanding 'A' level, Diploma ... Excellent co-curricular records"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-cn-yang-scholars-programme-scholarship",
+    "name": "CN Yang Scholars Programme Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/cn-yang-scholars-programme-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer + up to $8,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "must be on the CN Yang Scholars Programme (science/engineering)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Successful awardees should be on the CN Yang Scholars Programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-nbs-global-leaders",
+    "name": "NBS Global Leaders Programme Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/nbs-global-leaders",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Accountancy",
+      "Accountancy and Business",
+      "Business"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "must be in the NBS Global Leaders programme (4-year Business or Accountancy)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "enrolled in a 4-year Business or Accountancy programme at Nanyang Business School"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ntu-university-scholars-programme-ntu-usp-scholarship",
+    "name": "NTU-University Scholars Programme (NTU-USP) Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-university-scholars-programme-(ntu-usp)-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer + up to $8,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "must be on the NTU-University Scholars Programme",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Successful awardees should be on the NTU-University Scholars Programme (NTU-USP)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-renaissance-engineering-programme-scholarship-reps",
+    "name": "Renaissance Engineering Programme Scholarship (REPS)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/renaissance-engineering-programme-scholarship-(reps)",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer + up to $8,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Renaissance Engineering Programme"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens or Singapore Permanent Residents ... Renaissance Engineering Programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-marina-and-david-su-rep-scholarship",
+    "name": "Marina and David Su REP Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/marina-and-david-su-rep-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer + up to $8,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Renaissance Engineering Programme"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens or Singapore Permanent Residents ... Renaissance Engineering Programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ng-bok-eng-renaissance-scholarship",
+    "name": "Ng Bok Eng Renaissance Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ng-bok-eng-renaissance-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $10,000/yr living + up to $2,000/yr hostel + up to $10,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Renaissance Engineering Programme"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "offered the Renaissance Engineering Programme (REP) ... Preference will be given to students from lower income families"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-vocalbeats-ai-turing-ai-scholarship",
+    "name": "Vocalbeats.AI-Turing AI Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/vocalbeats.ai-turing-ai-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Computer Science",
+      "Data Science and Artificial Intelligence"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "Singapore Citizens preferred",
+      "must be in the Turing AI Scholars Programme (CS, DSAI or AI & Society)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Citizens preferred ... Computer Science programme or Data Science & AI programme or AI & Society programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-turing-ai-scholars-programme-scholarship",
+    "name": "Turing AI Scholars Programme Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/turing-ai-scholars-programme-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Computer Science",
+      "Data Science and Artificial Intelligence"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "must be in the Turing AI Scholars Programme (CS, DSAI or AI & Society)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities ... Turing AI Scholars Programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-marina-and-david-su-turing-ai-scholarship",
+    "name": "Marina and David Su Turing AI Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/marina-and-david-su-turing-ai-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + $2,000 computer"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "Computer Science",
+      "Data Science and Artificial Intelligence"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "must be in the Turing AI Scholars Programme (CS, DSAI or AI & Society)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities ... Turing AI Scholars Programme"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ntu-talent-scholarship",
+    "name": "NTU Talent Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-talent-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "for excellent talent achievements (arts, sports, entrepreneurship etc.), not only grades",
+      "Medicine applicants: mid-term only",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Excellent talent achievements and passion to contribute to NTU's campus life and/or strategic sectors"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ntu-talent-scholarship-mid-term",
+    "name": "NTU Talent Scholarship (Mid-term)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-talent-scholarship-(mid-term)",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "covers remaining semesters: full subsidised tuition (after Tuition Grant) + living allowance"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      2,
+      3,
+      4
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "for current students after at least one semester; PRs and international students must be on the MOE Tuition Grant",
+      "read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "currently full-time undergraduate students that have at least completed one semester of study in NTU"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ntu-science-and-technology-undergraduate-scholarship",
+    "name": "NTU Science and Technology Undergraduate Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-science-and-technology-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,000/yr living + accommodation allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "citizens of Asian countries or regions except Singapore; Computing, Engineering or Science (not REP or Medicine)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Citizens from Asian countries or regions (except Singapore) ... Computing or Engineering or Science"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-deans-award",
+    "name": "NTU Dean's Award",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/deans-award",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "one-off $10,000 study allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "student ambassador duties",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens and Singapore Permanent Residents ... outstanding academic achievements"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-e-w-barker-scholarship",
+    "name": "E. W. Barker Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/e.-w.-barker-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant)"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Sport Science and Management"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Sport Science & Management Programme in NTU"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-asean-undergraduate-scholarship",
+    "name": "NTU ASEAN Undergraduate Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $5,800/yr living + accommodation"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Permanent Resident",
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "for SPRs or citizens of ASEAN countries (except Singapore); not REP",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Singapore Permanent Residents or Citizens from the ASEAN countries (except Singapore)"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-asian-future-leaders-scholarship-program",
+    "name": "Asian Future Leaders Scholarship Program (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asian-future-leaders-scholarship-program",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "USD 25,000 per year for 2 years (half tuition offset, half allowance)"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "International Student"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": null,
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "non-local students from Asia; by NTU invitation; must join the BXAI Summer Programme in August",
+      "read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all non-local students from Asia ... Selected students will be invited by NTU to apply"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-hiew-yoon-khong-and-lee-su-chin-scholarship",
+    "name": "Hiew Yoon Khong and Lee Su Chin Scholarship (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/hiew-yoon-khong-and-lee-su-chin-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 16000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "International Student (Malaysian citizen)",
+      "Singapore Permanent Resident (Malaysian)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "Malaysian students; keep CGPA 3.5/5.0",
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Malaysian Students ... Preference will be given to students from lower income families ... S$16,000 per academic year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-kewalram-chanrai-group-scholarship",
+    "name": "Kewalram Chanrai Group Scholarship (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/kewalram-chanrai-group-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 15000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Accountancy",
+      "Accountancy and Business",
+      "Business"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "female students only",
+      "keep CGPA 3.5/5.0",
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Female Singapore Citizens, Singapore Permanent Residents ... Nanyang Business School ... $15000 per academic year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-nanyang-scholarship",
+    "name": "Nanyang Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/nanyang-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel + up to $8,000 travel"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities ... outstanding academic achievements"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ntu-dr-tahir-scholarship",
+    "name": "NTU Dr Tahir Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-dr-tahir-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + up to $2,000/yr hostel"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "International Student (Indonesian citizen)"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "Indonesian students; preference for School of Humanities",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Indonesian Students"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-temasek-foundation-scholarships",
+    "name": "Temasek Foundation Scholarship (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/temasek-foundation-scholarships",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 5000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "$5,000/yr living allowance + $2,000/yr family recognition award"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": {
+      "all": [
+        {
+          "field": "pci_monthly_sgd",
+          "op": "<=",
+          "value": 1875
+        }
+      ],
+      "any": null
+    },
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "mature students welcome",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens ... Applicant's per capita income should not be more than S$1,875"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-college-scholarship",
+    "name": "Nanyang Merit Scholarship (College Scholarship)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/college-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $5,000/yr living + $4,000 travel grant"
+    },
+    "duration_years": null,
+    "citizenship": null,
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to all nationalities ... Good co-curricular records"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ong-hok-tien-scholarship",
+    "name": "Ong Hok Tien Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ong-hok-tien-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,000/yr living + $500/yr books + $1,500 computer"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "full-time undergraduate Medicine programme in NTU"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-wee-kim-wee-scholarship",
+    "name": "Wee Kim Wee Scholarship (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/wee-kim-wee-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 15000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Communication Studies"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "Wee Kim Wee School of Communication and Information",
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "full-time undergraduate programme at the NTU Wee Kim Wee School of Communication and Information ... Preference will be given to students from lower income families"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-toh-kian-chui-scholarship",
+    "name": "Toh Kian Chui Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/toh-kian-chui-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens ... Medicine ... Preference will be given to students from lower income families"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-mr-and-mrs-goh-chan-boo-scholarship",
+    "name": "Mr and Mrs Goh Chan Boo Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/mr-and-mrs-goh-chan-boo-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 15000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Philosophy, Politics and Economics"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "Bachelor of Social Sciences in Philosophy, Politics and Economics as first choice (not in the form programme list)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Bachelor of Social Sciences in Philosophy, Politics and Economics ... S$15,000 per Academic Year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-lee-han-shih-uplift-award",
+    "name": "Lee Han Shih Uplift Award",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/lee-han-shih-uplift-award",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $5,000/yr living"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "needs_review",
+    "warnings": [
+      "for ITE diploma holders, or age 25+ at matriculation, or 4+ years' work experience; not Medicine, REP or NIE; must not already hold a degree",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Possess diploma from the Institute of Technical Education; or be at least 25 years of age ... or possess at least 4 years of working experience"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-wee-kim-wee-legacy-fund-undergraduate-scholarship",
+    "name": "Wee Kim Wee Legacy Fund Undergraduate Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/wee-kim-wee-legacy-fund-undergraduate-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,000/yr living"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Communication Studies"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "full-time undergraduate Communication Studies Programme in NTU"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-tan-seow-chiap-powers-scholarship",
+    "name": "Tan Seow Chiap - POWERS Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/tan-seow-chiap---powers-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 10000.0,
+      "currency": "SGD",
+      "basis": "one_off",
+      "note": "up to $10,000 one-time for first year"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "College of Engineering, Science or Computing and Data Science only; teacher recommendation and STEM CCA record needed",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "admission to ... NTU's College of Engineering, College of Science or College of Computing and Data Science"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-lkcmedicine-scholarship",
+    "name": "LKCMedicine Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/lkcmedicine-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $6,500/yr living + $2,000 computer + overseas elective support"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens ... Medicine programme in NTU"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-sim-yung-chong-medical-scholarship",
+    "name": "Sim Yung Chong Medical Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/sim-yung-chong-medical-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 15000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": null
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for financial need and Mandarin speakers",
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Medicine ... Preference will be given to students who demonstrate financial need and who are able to speak Mandarin ... S$15,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-ng-ghit-cheong-foundation-scholarship",
+    "name": "Ng Ghit Cheong Foundation Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ng-ghit-cheong-foundation-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 40000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "up to"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Medicine ... Preference will be given to students from lower income families ... Up to S$40,000 per Academic Year"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-irene-tan-liang-kheng-scholarship",
+    "name": "Irene Tan Liang Kheng Scholarship",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/irene-tan-liang-kheng-scholarship",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": 30000.0,
+      "currency": "SGD",
+      "basis": "per_year",
+      "note": "up to"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen"
+    ],
+    "programmes": [
+      "Medicine"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens ... Medicine ... Preference will be given to students from lower income families ... Up to S$30,000"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
+    }
+  },
+  {
+    "id": "ntu-wee-cho-yaw-future-leaders-award",
+    "name": "Wee Cho Yaw Future Leaders Award (NTU)",
+    "institution": "NTU",
+    "institutions": null,
+    "provider": "NTU Office of Admissions",
+    "type": "scholarship",
+    "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/wee-cho-yaw-future-leaders-award",
+    "source_retrieved_at": "2026-12-09",
+    "conditions_url": null,
+    "academic_year": null,
+    "application_open": null,
+    "application_deadline": null,
+    "application_url": null,
+    "amount": {
+      "value": null,
+      "currency": "SGD",
+      "basis": "tuition_based",
+      "note": "full subsidised tuition (after Tuition Grant) + $12,000/yr living + $16,000 overseas allowance"
+    },
+    "duration_years": null,
+    "citizenship": [
+      "Singapore Citizen",
+      "Singapore Permanent Resident"
+    ],
+    "programmes": [
+      "ANY"
+    ],
+    "course_clusters": null,
+    "study_year": [
+      1
+    ],
+    "enrolment_status": "full-time",
+    "race": null,
+    "gender": null,
+    "eligibility": null,
+    "merit_requirements": [
+      "outstanding A-level / diploma / IB results",
+      "co-curricular record and leadership potential"
+    ],
+    "bond_years": null,
+    "stacking": null,
+    "required_documents": null,
+    "review_status": "approved",
+    "warnings": [
+      "preference for students from lower-income families (not a requirement; no income rule encoded)",
+      "apply through the NTU freshman scholarship application (selection interview); read from the official NTU page in a browser on 2026-12-09"
+    ],
+    "evidence_by_field": {
+      "eligibility": "Open to Singapore Citizens or Singapore Permanent Residents ... Preference will be given to students from lower income families"
+    },
+    "confidence_by_field": {
+      "eligibility": 0.9
     }
   }
 ]

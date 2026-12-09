@@ -23,7 +23,23 @@
       "note": "named on SMU award pages",
       "urls": [],
       "programmes": [
-        "Software Engineering"
+        "Software Engineering",
+        "Integrative Studies"
+      ]
+    },
+    "NTU": {
+      "note": "named on NTU scholarship pages",
+      "urls": [],
+      "programmes": [
+        "Renaissance Engineering Programme",
+        "Philosophy, Politics and Economics"
+      ]
+    },
+    "SUSS": {
+      "note": "named on the SUSS financial aid page",
+      "urls": [],
+      "programmes": [
+        "Chinese Studies"
       ]
     },
     "SIT": {
@@ -176,7 +192,8 @@
           "Information Engineering and Media",
           "Maritime Studies",
           "Materials Engineering",
-          "Mechanical Engineering"
+          "Mechanical Engineering",
+          "Renaissance Engineering Programme"
         ]
       },
       {
@@ -191,6 +208,7 @@
           "Interdisciplinary Double Major",
           "Linguistics and Multilingual Studies",
           "Philosophy",
+          "Philosophy, Politics and Economics",
           "Psychology",
           "Public Policy and Global Affairs",
           "Sociology"
@@ -261,6 +279,12 @@
         "group": "Social Sciences",
         "programmes": [
           "Social Sciences"
+        ]
+      },
+      {
+        "group": "Integrative Studies",
+        "programmes": [
+          "Integrative Studies"
         ]
       }
     ],
@@ -379,6 +403,12 @@
           "Early Childhood Education",
           "Human Resource Management",
           "Social Work"
+        ]
+      },
+      {
+        "group": "Humanities and Behavioural Sciences",
+        "programmes": [
+          "Chinese Studies"
         ]
       },
       {

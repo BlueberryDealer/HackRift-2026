@@ -6,7 +6,7 @@ Rules:
   Pass --replace-unapproved to replace existing needs_review records instead.
 - Every record is validated with AwardRecord before anything is written.
 
-Batch files such as data/sit_bursaries_1_awards_browser.json merge into the
+Batch files such as data/sit_bursaries_1_awards_browser.json or data/smu_extra_awards_browser.json merge into the
 university's main file (data/sit_awards.json), so they can be merged one by one.
 
 - Ids in REMOVED_IDS are deleted from every data/*_awards.json and from data/awards.db
@@ -19,6 +19,7 @@ Usage (from the repo root):
 """
 import argparse
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -68,7 +69,7 @@ def prune(dry_run: bool) -> None:
 
 def merge(uni: str, replace_unapproved: bool, dry_run: bool) -> None:
     src = DATA / f"{uni}_awards_browser.json"
-    dst = DATA / f"{uni.split('_bursaries')[0]}_awards.json"
+    dst = DATA / f"{re.split(r'_(?:bursaries|extra)', uni)[0]}_awards.json"
     if not src.exists():
         print(f"{uni}: no {src.name}, skipped")
         return

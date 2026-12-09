@@ -67,3 +67,12 @@ body {
 }
 
 h1, h2, h3, .font-serif { font-weight: 500; letter-spacing: -0.035em; }
+
+/* The site's one content width: the landing page's .wrap (1280px, 24/48/80px gutters), so the navbar,
+   every page and the footer share the same left and right edges. */
+@utility site-wrap {
+  width: min(100% - 48px, 1280px);
+  margin-inline: auto;
+  @media (min-width: 640px) { width: min(100% - 96px, 1280px); }
+  @media (min-width: 1024px) { width: min(100% - 160px, 1280px); }
+}

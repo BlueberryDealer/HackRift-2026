@@ -41,7 +41,7 @@ def ts_results(tmp_path):
         [npx, "vitest", "run", "lib/parity.dump.test.ts"], cwd=FRONTEND, env=env, capture_output=True, text=True, timeout=180
     )
     assert r.returncode == 0 and out.exists(), r.stdout[-2000:] + r.stderr[-2000:]
-    return json.loads(out.read_text())
+    return json.loads(out.read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="module")
@@ -68,7 +68,7 @@ def _match(raw, awards):
 
 
 def test_parity_with_frontend_matcher(ts):
-    profiles = json.loads((FX / "parity_profiles.json").read_text())
+    profiles = json.loads((FX / "parity_profiles.json").read_text(encoding="utf-8"))
     awards = load_awards()  # fresh read, same files and order as the TS side
     assert len(profiles) == len(ts["main"]) == 120
     for i, (p, exp) in enumerate(zip(profiles, ts["main"])):
@@ -77,7 +77,7 @@ def test_parity_with_frontend_matcher(ts):
 
 def test_parity_on_odd_profiles(ts):
     """Negative income, household of 0, GPA above its scale, wrong types...: cleaned the same way, same results."""
-    odd = json.loads((FX / "parity_odd_profiles.json").read_text())
+    odd = json.loads((FX / "parity_odd_profiles.json").read_text(encoding="utf-8"))
     awards = load_awards()
     assert len(odd) == len(ts["odd_profiles"])
     for i, (raw, exp) in enumerate(zip(odd, ts["odd_profiles"])):
@@ -86,7 +86,7 @@ def test_parity_on_odd_profiles(ts):
 
 
 def test_parity_on_malformed_awards(ts):
-    raw = json.loads((FX / "odd_awards.json").read_text())
+    raw = json.loads((FX / "odd_awards.json").read_text(encoding="utf-8"))
     by_id: dict = {}
     dropped = 0
     for r in raw:
@@ -103,13 +103,13 @@ def test_parity_on_malformed_awards(ts):
     assert list(ts_by_id) == list(by_id)
     for k, a in by_id.items():
         assert a == ts_by_id[k], k
-    profiles = json.loads((FX / "parity_profiles.json").read_text())[:20]
+    profiles = json.loads((FX / "parity_profiles.json").read_text(encoding="utf-8"))[:20]
     for i, (p, e) in enumerate(zip(profiles, exp["results"])):
         _same(i, _match(p, py_awards), e)
 
 
 def test_parity_of_chat_replies(ts):
-    chats = json.loads((FX / "parity_chat.json").read_text())
+    chats = json.loads((FX / "parity_chat.json").read_text(encoding="utf-8"))
     svc = ChatService(AwardRepository())
     assert len(chats) == len(ts["chat"])
     for i, (c, exp) in enumerate(zip(chats, ts["chat"])):

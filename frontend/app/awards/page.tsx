@@ -29,7 +29,7 @@ export default async function AwardsPage({ searchParams }: { searchParams: Promi
       .toLowerCase(),
   }));
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10 sm:py-14 space-y-8">
+    <div className="site-wrap py-10 sm:py-14 space-y-8">
       <div className="space-y-3">
         <p className="font-mono text-xs uppercase tracking-wide text-muted">Scholaria · every award we track</p>
         <h1 className="font-serif text-4xl sm:text-5xl">Browse scholarships, bursaries and grants</h1>

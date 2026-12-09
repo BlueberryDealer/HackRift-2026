@@ -58,7 +58,7 @@ export default async function AwardPage({ params }: { params: Promise<{ id: stri
   const retrieved = formatDate(a.source_retrieved_at);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 space-y-6">
+    <div className="site-wrap py-8 space-y-6">
       <Link href="/results" className="text-sm text-brand hover:underline">← Back to your matches</Link>
 
       <header className="space-y-3">

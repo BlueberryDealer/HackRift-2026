@@ -305,7 +305,7 @@ function AiStatus({ state }: { state: AiState }) {
 
 function Shell({ children, print = false }: { children: React.ReactNode; print?: boolean }) {
   // `print`: this page has a print-only plan (PrintPlan), so the screen version is hidden when printing.
-  return <div className={`mx-auto max-w-6xl px-4 py-8 space-y-6 ${print ? "print:hidden" : ""}`}>{children}</div>;
+  return <div className={`site-wrap py-8 space-y-6 ${print ? "print:hidden" : ""}`}>{children}</div>;
 }
 
 const PAGE = 10;

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import Link from "next/link";
+import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 
 // Manrope / JetBrains Mono, the landing page's type (public/home.html). Self-hosted (latin, variable weight,
@@ -30,35 +30,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${text.variable} ${mono.variable} font-sans antialiased min-h-screen flex flex-col`}>
-        <header className="border-b border-line bg-bg sticky top-0 z-10 print:hidden">
-          <div className="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between">
-            {/* a plain <a>: "/" is the static landing page, outside the Next router */}
-            <a href="/" className="flex items-center gap-2.5 font-serif text-xl tracking-[-0.03em] text-ink">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/scholaria-icon.png" alt="" width={32} height={32} className="size-8" />
-              Scholaria
-            </a>
-            <nav className="flex items-center gap-3 text-sm sm:gap-5">
-              <a href="/#how" className="text-muted hover:text-ink hidden sm:inline">How it works</a>
-              <a href="/#faq" className="text-muted hover:text-ink hidden sm:inline">FAQ</a>
-              <Link href="/awards" className="text-muted hover:text-ink whitespace-nowrap">
-                <span className="sm:hidden">Awards</span>
-                <span className="hidden sm:inline">Browse awards</span>
-              </Link>
-              <Link href="/chat" className="text-muted hover:text-ink whitespace-nowrap">
-                <span className="sm:hidden">Chat</span>
-                <span className="hidden sm:inline">Ask Scholaria</span>
-              </Link>
-              <Link href="/check" className="rounded-full bg-brand text-brand-ink px-3 py-2 font-medium whitespace-nowrap transition hover:-translate-y-px sm:px-4">
-                <span className="sm:hidden">Check</span>
-                <span className="hidden sm:inline">Check my eligibility</span>
-              </Link>
-            </nav>
-          </div>
-        </header>
+        <SiteNav />
         <main className="flex-1">{children}</main>
         <footer className="bg-[#232323] text-[#a4a4a4] text-xs print:hidden">
-          <div className="mx-auto max-w-6xl px-4 py-8 space-y-1">
+          <div className="site-wrap py-8 space-y-1">
             <p>
               Scholaria checks your answers against each award&apos;s published criteria. The award provider makes the
               final decision, so always check the official page before you apply.

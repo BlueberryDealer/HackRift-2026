@@ -138,6 +138,7 @@ export interface RankingRules {
   not_reviewed: number;
   government_bursary: { points: number; ids: string[] };
   baseline_subsidy: { points: number; ids: string[] };
+  special_case: { pathway_only: number; emergency_fund: number; overseas_programme: number };
 }
 
 export interface MatchResult {

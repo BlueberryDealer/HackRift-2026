@@ -6,7 +6,6 @@ AwardRepository, so tests can give it any data.
 """
 from __future__ import annotations
 
-from email.mime import message
 import re
 from typing import Any, Optional
 
@@ -103,7 +102,8 @@ class ChatService:
     def _top_five(self, profile: StudentProfile) -> tuple[list[dict], Optional[float]]:
         r = self.repo
         res = match(profile, r.awards, r.programme_clusters, r.moe_tiers, r.ranking_rules)
-        schemes = [scheme(r.by_id[x.award_id], x) for x in res["results"][:5] if x.award_id in r.by_id]
+        awards = {**r.by_id, **res["awards"]}  # with this student's amounts (HECB/HEB tier)
+        schemes = [scheme(awards[x.award_id], x) for x in res["results"][:5] if x.award_id in awards]
         return schemes, res["pci_monthly_sgd"]
 
     def _best_award(self, message: str) -> Optional[dict]:
@@ -131,8 +131,6 @@ class ChatService:
         original = raw_message.strip()[:MAX_MESSAGE]
         message = original.lower()
         profile = given or StudentProfile()
-        income = None
-        household_size = None
 
         def answer(text: str, **extra: Any) -> dict[str, Any]:
             return {"reply": text, "profile": profile.model_dump(), "schemes": [], "pci_monthly_sgd": None,
@@ -156,75 +154,25 @@ class ChatService:
                 programme = _strip(m.group(1))
                 break
         # Waiting for a programme and the student just typed its name.
-        is_numeric_answer = bool(
-            re.fullmatch(
-                r"\s*\$?\s*[\d,]+(?:\.\d+)?\s*(?:sgd)?\s*",
-                original,
-                re.IGNORECASE,
-            )
-        )
-
         if (
             not programme
             and profile.university
             and not uni
             and not profile.programme
-            and profile.monthly_household_income_sgd is not None
-            and profile.household_size is not None
-            and not is_numeric_answer
             and not any(w in message for w in _TOPIC_WORDS)
             and not message.startswith(("what ", "how ", "why ", "can ", "do "))
         ):
             programme = _strip(original)
-
         if programme and not is_detail:
             profile = profile.model_copy(update={"programme": programme[:200]})
 
-                # 2. Monthly household income
-        income = None
-        if (
-            profile.university
-            and profile.monthly_household_income_sgd is None
-            and income is None
-            and not uni
-            and not is_detail
-        ):
-            # Accept answers like 4000, $4,000, or 4000 SGD
-            m = re.search(r"^\s*\$?\s*([\d,]+(?:\.\d+)?)\s*(?:sgd)?\s*$", original, re.IGNORECASE)
-            if m:
-                income = float(m.group(1).replace(",", ""))
-                if income >= 0:
-                    profile = profile.model_copy(
-                        update={"monthly_household_income_sgd": income}
-                    )
-
-        # 3. Household size
-        household_size = None
-
-        if (
-            profile.university
-            and profile.monthly_household_income_sgd is not None
-            and profile.household_size is None
-            and income is None
-            and not uni
-            and not is_detail
-        ):
-            m = re.search(r"^\s*(\d+)\s*$", original)
-
-            if m:
-                household_size = int(m.group(1))
-
-                if household_size > 0:
-                    profile = profile.model_copy(
-                        update={"household_size": household_size}
-                    )
-                # 3. Greeting
-                if any(w in message.split() for w in ["hello", "hi", "hey", "start"]):
-                    return answer(
-                        "Hello! I'm Scholaria, your financial assistance assistant. "
-                        "I can help you discover suitable scholarships, bursaries and grants.",
-                        suggestions=START,
-                    )
+        # 3. Greeting
+        if any(w in message.split() for w in ["hello", "hi", "hey", "start"]):
+            return answer(
+                "Hello! I'm Scholaria, your financial assistance assistant. "
+                "I can help you discover suitable scholarships, bursaries and grants.",
+                suggestions=START,
+            )
 
         # 4. One award by name
         if is_detail:
@@ -242,43 +190,16 @@ class ChatService:
             )
 
         # 5. Profile details given: ask for what's missing, then match
-        if uni or programme or income is not None or household_size is not None:
-
+        if uni or programme:
             if not profile.university:
-                return answer(
-                    "Which university are you studying at?",
-                    suggestions=[f"I'm studying at {u}" for u in UNIS],
-                )
-
-            if profile.monthly_household_income_sgd is None:
-                return answer(
-                    f"Great! You're studying at {profile.university}. "
-                    "What is your total monthly household income in SGD?"
-                )
-
-            if profile.household_size is None:
-                return answer(
-                    "How many people are there in your household, including yourself?"
-                )
-
+                return answer("Which university are you studying at?", suggestions=[f"I'm studying at {u}" for u in UNIS])
             if not profile.programme:
-                return answer(
-                    f"Thanks! Your monthly household income is "
-                    f"S${profile.monthly_household_income_sgd:,.2f} and your "
-                    f"household size is {profile.household_size}. "
-                    f"Your monthly household per capita income (PCI) is "
-                    f"S${profile.monthly_household_income_sgd / profile.household_size:,.2f}. "
-                    "What programme are you enrolled in?"
-                )
-
+                return answer(f"Great! You're studying at {profile.university}. What programme are you enrolled in?")
             schemes, pci = self._top_five(profile)
-
             return answer(
-                f"I found {len(schemes)} relevant schemes based on your current profile. "
-                "Here are your results.",
-                schemes=schemes,
-                pci_monthly_sgd=pci,
-                suggestions=AFTER,
+                "Thanks! Here are the schemes that fit you best so far.",
+                schemes=schemes, pci_monthly_sgd=pci,
+                suggestions=["What documents do I need?", "Explain why I qualify", "Show me bursaries"],
             )
 
         # 6. Financial assistance question
@@ -287,20 +208,6 @@ class ChatService:
                 return answer(
                     "I'd be happy to help! First, which university are you studying at?",
                     suggestions=[f"I'm studying at {u}" for u in UNIS],
-                )
-            if profile.monthly_household_income_sgd is None:
-                return answer(
-                    "What is your total monthly household income in SGD?"
-                )
-
-            if profile.household_size is None:
-                return answer(
-                    "How many people are there in your household, including yourself?"
-                )
-
-            if not profile.programme:
-                return answer(
-                    f"What programme are you enrolled in at {profile.university}?"
                 )
             schemes, pci = self._top_five(profile)
             return answer(

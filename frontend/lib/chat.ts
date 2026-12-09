@@ -75,7 +75,8 @@ function scheme(a: AwardRecord, r?: { status: ChatScheme["status"]; reasons: str
 
 function topFive(profile: StudentProfile, d: ChatData) {
   const res = mockMatch(profile, d.awards, d.clusters, d.tiers, d.rules);
-  const byId = new Map(d.awards.map((a) => [a.id, a]));
+  // res.awards has this student's amounts (HECB/HEB tier), same as the backend's chat.
+  const byId = new Map([...d.awards.map((a) => [a.id, a] as const), ...Object.entries(res.awards)]);
   const schemes = res.results
     .slice(0, 5)
     .flatMap((r) => (byId.has(r.award_id) ? [scheme(byId.get(r.award_id)!, r)] : []));

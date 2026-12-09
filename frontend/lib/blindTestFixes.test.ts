@@ -82,3 +82,36 @@ describe("blind test fixes (9 Dec)", () => {
   });
 });
 
+
+describe("demo-profile check (9 Dec)", () => {
+  const demo = (over: Partial<StudentProfile> = {}) =>
+    sc({ university: "SIT", programme: "Applied Computing (Fintech)", study_year: 2, monthly_household_income_sgd: 4800, household_size: 4, housing_type: "HDB 4 room", gpa: 4.2, gpa_scale: 5, ...over });
+
+  it("keeps pathway-only, emergency funds and MOE Tuition Grant out of the bursaries top 5", () => {
+    const res = run(demo());
+    const bursaries = res.results.filter((r) => res.awards[r.award_id].type !== "scholarship");
+    const top5 = bursaries.slice(0, 5).map((r) => r.award_id);
+    expect(top5[0]).toBe(HECB);
+    expect(res.awards[HECB].amount?.value).toBe(5100);
+    for (const bad of ["sit-dassault-systemes-study-grant", "sit-gsk-edb-hrd-support-grant", "sit-emergency-funds-and-grants", "any-moe-tuition-grant"])
+      expect(top5).not.toContain(bad);
+    expect(bursaries.at(-1)?.award_id).toBe("any-moe-tuition-grant");
+    expect(statusOf(res, "sit-dassault-systemes-study-grant")).toBe("needs_info");
+    expect(statusOf(res, "sit-gsk-edb-hrd-support-grant")).toBe("needs_info");
+  });
+
+  it("finds the SIT Bursary and checks finexis's PCI cap", () => {
+    expect(statusOf(run(demo()), "sit-sit-bursary")).toBe("needs_info");
+    expect(statusOf(run(demo()), "sit-finexis-advisory-bursary")).toBe("does_not_meet");
+    expect(statusOf(run(demo({ monthly_household_income_sgd: 3600 })), "sit-finexis-advisory-bursary")).toBe("likely_meets");
+  });
+});
+
+describe("overseas programme grants", () => {
+  it("are never likely (only useful once you have a place)", () => {
+    const res = run(sc({ university: "SMU", programme: "Economics", study_year: 2, monthly_household_income_sgd: 18000, household_size: 3 }));
+    const trips = res.results.filter((r) => /exchange|overseas|internship|immersion/i.test(res.awards[r.award_id].name));
+    expect(trips.length).toBeGreaterThan(0);
+    expect(trips.every((r) => r.status === "needs_info")).toBe(true);
+  });
+});

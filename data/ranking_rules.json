@@ -43,11 +43,17 @@
       "any-higher-education-bursary"
     ]
   },
-  "baseline_subsidy_about": "MOE Tuition Grant is a baseline subsidy almost every eligible student already has, so it shouldn't take a top-5 slot from aid they need to apply for. It still shows, lower down.",
+  "baseline_subsidy_about": "MOE Tuition Grant is a baseline subsidy almost every eligible student already has. It still shows, but after every other result, so it never takes a top-5 slot.",
   "baseline_subsidy": {
     "points": -30,
     "ids": [
       "any-moe-tuition-grant"
     ]
+  },
+  "special_case_about": "Restrictions the form can't check: Work-Study Degree pathway only, an emergency fund for a sudden crisis, or a grant for an overseas exchange/internship/immersion (only once the student has a place). These are needs info (never likely) and get these points so they sit below ordinary fits.",
+  "special_case": {
+    "pathway_only": -20,
+    "emergency_fund": -40,
+    "overseas_programme": -20
   }
 }

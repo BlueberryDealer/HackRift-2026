@@ -43,7 +43,7 @@ flowchart LR
     FE --> API[FastAPI /api/match]
     FE -. backend down .-> MM[Built-in matcher<br/>same rules]
     API --> PCI[PCI + MOE tier]
-    PCI --> R[Eligibility rules<br/>likely / needs info / doesn't meet]
+    PCI --> R[Eligibility rules<br/>likely / possible match / left out]
     D --> R
     R --> RK[Rule-based ranking<br/>data/ranking_rules.json]
     RK --> T5[Top 5 per tab + rank factors]

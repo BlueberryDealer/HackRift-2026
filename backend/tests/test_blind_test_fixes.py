@@ -128,3 +128,54 @@ def test_ai_demotion_keeps_the_award_in_place():
     out, info = reranker.rerank(p, res["pci_monthly_sgd"], res["results"], by_id, call=call, guardrail=NoGuardrail())
     assert info.demoted == 1
     assert [r.award_id for r in out] == ["sit-a1", "sit-a2"] and out[0].status == "needs_info"
+
+
+# ---------- demo-profile check (9 Dec, SIT Applied Computing (Fintech), Year 2, PCI 1,200) ----------
+def demo(**kw):
+    base = dict(university="SIT", programme="Applied Computing (Fintech)", study_year=2, monthly_household_income_sgd=4800,
+                household_size=4, housing_type="HDB 4 room", gpa=4.2, gpa_scale=5)
+    base.update(kw)
+    return sc(**base)
+
+
+def test_pathway_only_and_emergency_funds_are_never_likely():
+    path = award(id="sit-ws", warnings=["Only for the Work-Study Degree pathway."])
+    emerg = award(id="sit-em", name="Student Emergency Grant")
+    plain = award(id="sit-ok")
+    res = match(student(), [path, emerg, plain])
+    by = {r.award_id: r for r in res["results"]}
+    assert by["sit-ws"].status == "needs_info" and by["sit-em"].status == "needs_info"
+    assert [r.award_id for r in res["results"]] == ["sit-ok", "sit-ws", "sit-em"]
+    labels = {f.label for f in by["sit-em"].rank_factors}
+    assert "Emergency fund, for a sudden crisis" in labels
+
+
+def test_demo_profile_bursaries():
+    res = run(demo())
+    bursaries = [r for r in res["results"] if res["awards"][r.award_id]["type"] != "scholarship"]
+    top5 = [r.award_id for r in bursaries[:5]]
+    assert top5[0] == HECB and res["awards"][HECB]["amount"]["value"] == 5100  # Tier 2
+    for bad in ("sit-dassault-systemes-study-grant", "sit-gsk-edb-hrd-support-grant", "sit-emergency-funds-and-grants",
+                "any-moe-tuition-grant"):
+        assert bad not in top5
+    assert bursaries[-1].award_id == "any-moe-tuition-grant"  # baseline subsidy: shown, but last
+    assert status(res, "sit-sit-bursary") == "needs_info"
+    assert status(res, "sit-finexis-advisory-bursary") == "does_not_meet"  # PCI 1,200 > 1,000
+    assert status(run(demo(monthly_household_income_sgd=3600)), "sit-finexis-advisory-bursary") == "likely_meets"
+
+
+def test_ai_sees_the_tier_amount_not_the_page_quote():
+    res = run(demo())
+    awards = {**REPO.by_id, **res["awards"]}
+    r = next(x for x in res["results"] if x.award_id == HECB)
+    brief = reranker.award_brief(awards[HECB], r)
+    assert brief["amount"] == "S$5,100 per year"
+    assert "amount" not in brief["evidence"]  # the page quote lists every tier (S$6,300 first)
+
+
+def test_overseas_programme_grants_are_never_likely():
+    trip = award(id="sit-trip", name="Global Exchange Grant")
+    noted = award(id="sit-noted", warnings=["for an overseas programme (Internship); only useful once the student has a place on one"])
+    res = match(student(), [trip, noted, award(id="sit-ok")])
+    st = {r.award_id: r.status for r in res["results"]}
+    assert res["results"][0].award_id == "sit-ok" and st == {"sit-ok": "likely_meets", "sit-noted": "needs_info", "sit-trip": "needs_info"}

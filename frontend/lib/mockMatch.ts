@@ -459,6 +459,21 @@ export function staleWindow(a: AwardRecord, today: string): boolean {
 export const closedForIntake = (a: AwardRecord, today: string): boolean =>
   !!a.application_deadline && a.application_deadline < today && a.study_year?.length === 1 && a.study_year[0] === 1;
 
+// ---------- special cases a profile can't settle (same patterns as backend/scholaria/rules/evaluator.py) ----------
+const PATHWAY_RX = /work-study (degree|pathway)/i;
+const EMERGENCY_RX = /emergenc|unforeseen|sudden (financial|hardship|difficult)|relief (fund|grant)|\bcrisis\b|hardship grant/i;
+const OVERSEAS_NAME_RX = /\b(exchange|overseas|immersion|internship|global mobility|study mission|study trip)\b/i;
+export const OVERSEAS_MISSING = "For an overseas programme (exchange, internship or immersion): apply once you have a place on one";
+export const PATHWAY_MISSING = "Only for the Work-Study Degree pathway: check that your programme is on it";
+export const EMERGENCY_MISSING =
+  "Emergency fund for a sudden financial crisis (such as a parent losing their job): apply if that happens";
+const awardTexts = (a: AwardRecord) => [a.name ?? "", ...(a.warnings ?? []), ...Object.values(a.evidence_by_field ?? {})];
+export const pathwayOnly = (a: AwardRecord) => awardTexts(a).some((t) => PATHWAY_RX.test(t));
+export const emergencyFund = (a: AwardRecord) => awardTexts(a).some((t) => EMERGENCY_RX.test(t));
+/** Funds an exchange, overseas internship or immersion trip: only useful once the student has a place. */
+export const overseasProgramme = (a: AwardRecord) =>
+  OVERSEAS_NAME_RX.test(a.name ?? "") || (a.warnings ?? []).some((w) => w.toLowerCase().includes("for an overseas programme"));
+
 const needBonus = (tier: MoeTier | null, moe?: MoeTiers | null) =>
   tier?.tier && moe ? (moe.need_score_by_tier[String(tier.tier)] ?? 0) : 0;
 
@@ -606,6 +621,21 @@ export function evaluate(
     checks.push(null);
   }
 
+  // 5c. Restrictions the form can't check: a study pathway (Work-Study Degree), or an emergency fund
+  //     meant for a sudden crisis. Never "likely" for an ordinary profile; ranked low (ranking.ts).
+  if (pathwayOnly(a)) {
+    t.missing.push(PATHWAY_MISSING);
+    checks.push(null);
+  }
+  if (emergencyFund(a)) {
+    t.missing.push(EMERGENCY_MISSING);
+    checks.push(null);
+  }
+  if (overseasProgramme(a)) {
+    t.missing.push(OVERSEAS_MISSING);
+    checks.push(null);
+  }
+
   // 6. Subjective merit: always decided by the provider.
   if (a.merit_requirements?.length) {
     t.missing.push(`Merit-based (${a.merit_requirements.join(", ")}), assessed by the provider`);
@@ -633,13 +663,15 @@ const TIER: Record<MatchStatus, number> = { likely_meets: 0, needs_info: 1, does
 const cmp = (x: string, y: string) => (x < y ? -1 : x > y ? 1 : 0);
 
 /** Every likely_meets before every needs_info, then points (data/ranking_rules.json), then yearly amount, then name.
- *  Year-1-only awards whose window has closed go after everything else (the student can't apply now). */
-export function rank(results: MatchResult[], awards: Map<string, AwardRecord>): MatchResult[] {
+ *  Go after everything else: Year-1-only awards whose window has closed (the student can't apply now) and
+ *  `lastIds` (baseline subsidies such as MOE Tuition Grant, which almost every student already gets). */
+export function rank(results: MatchResult[], awards: Map<string, AwardRecord>, lastIds: string[] = []): MatchResult[] {
+  const last = (a: AwardRecord) => Number(closedForIntake(a, TODAY) || lastIds.includes(a.id));
   return [...results].sort((x, y) => {
     const a = awards.get(x.award_id)!;
     const b = awards.get(y.award_id)!;
     return (
-      Number(closedForIntake(a, TODAY)) - Number(closedForIntake(b, TODAY)) ||
+      last(a) - last(b) ||
       TIER[x.status] - TIER[y.status] ||
       y.score - x.score ||
       (yearlyAmount(b) ?? 0) - (yearlyAmount(a) ?? 0) ||
@@ -669,7 +701,7 @@ export function mockMatch(
   const hidden_by_field: Partial<Record<OptionalField, number>> = {};
   for (const e of hidden) for (const f of e.hiddenBy) hidden_by_field[f] = (hidden_by_field[f] ?? 0) + 1;
   const byId = new Map(awards.map((a) => [a.id, a]));
-  const results = rank(shown.filter((r) => r.status !== "does_not_meet"), byId);
+  const results = rank(shown.filter((r) => r.status !== "does_not_meet"), byId, rules.baseline_subsidy.ids);
   return {
     pci_monthly_sgd: pci,
     moe_tier: tier,

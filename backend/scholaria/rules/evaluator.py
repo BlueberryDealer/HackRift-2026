@@ -93,6 +93,37 @@ def closed_for_intake(a: Award, today: str) -> bool:
     return bool(dl) and dl < today and a.get("study_year") == [1]
 
 
+# ---------- special cases a profile can't settle ----------
+# Read from the award's name, warnings and evidence quotes. Same patterns in frontend/lib/mockMatch.ts.
+PATHWAY_RX = re.compile(r"work-study (degree|pathway)", re.I)
+EMERGENCY_RX = re.compile(
+    r"emergenc|unforeseen|sudden (financial|hardship|difficult)|relief (fund|grant)|\bcrisis\b|hardship grant", re.I
+)
+OVERSEAS_NAME_RX = re.compile(r"\b(exchange|overseas|immersion|internship|global mobility|study mission|study trip)\b", re.I)
+OVERSEAS_MISSING = "For an overseas programme (exchange, internship or immersion): apply once you have a place on one"
+PATHWAY_MISSING = "Only for the Work-Study Degree pathway: check that your programme is on it"
+EMERGENCY_MISSING = "Emergency fund for a sudden financial crisis (such as a parent losing their job): apply if that happens"
+
+
+def _award_texts(a: Award) -> list[str]:
+    return [a.get("name") or "", *(a.get("warnings") or []), *(a.get("evidence_by_field") or {}).values()]
+
+
+def pathway_only(a: Award) -> bool:
+    return any(PATHWAY_RX.search(t) for t in _award_texts(a))
+
+
+def emergency_fund(a: Award) -> bool:
+    return any(EMERGENCY_RX.search(t) for t in _award_texts(a))
+
+
+def overseas_programme(a: Award) -> bool:
+    """Funds an exchange, overseas internship or immersion trip: only useful once the student has a place."""
+    return bool(OVERSEAS_NAME_RX.search(a.get("name") or "")) or any(
+        "for an overseas programme" in w.lower() for w in a.get("warnings") or []
+    )
+
+
 # ---------- trace ----------
 @dataclass
 class Trace:
@@ -443,6 +474,18 @@ def evaluate(
         t.missing.append("Income limit not published on the official page")
         checks.append(None)
 
+    # 5c. Restrictions the form can't check: a study pathway (Work-Study Degree), or an emergency fund
+    #     meant for a sudden crisis. Never "likely" for an ordinary profile; ranked low (ranking.py).
+    if pathway_only(a):
+        t.missing.append(PATHWAY_MISSING)
+        checks.append(None)
+    if emergency_fund(a):
+        t.missing.append(EMERGENCY_MISSING)
+        checks.append(None)
+    if overseas_programme(a):
+        t.missing.append(OVERSEAS_MISSING)
+        checks.append(None)
+
     # 6. Subjective merit: decided by the provider. The AI step judges how well the student
     #    seems to fit, but that only affects ranking and explanation, never this status.
     if a.get("merit_requirements"):
@@ -471,13 +514,14 @@ def evaluate(
 TIER = {"likely_meets": 0, "needs_info": 1, "does_not_meet": 2}
 
 
-def rank(results: list[MatchResult], awards: dict[str, Award]) -> list[MatchResult]:
+def rank(results: list[MatchResult], awards: dict[str, Award], last_ids: tuple[str, ...] | list[str] = ()) -> list[MatchResult]:
     """Every likely_meets before every needs_info, then points, then yearly amount, then name.
-    Year-1-only awards whose window has closed go after everything else (the student can't apply now)."""
+    Go after everything else: Year-1-only awards whose window has closed (the student can't apply now)
+    and `last_ids` (baseline subsidies such as MOE Tuition Grant, which almost every student already gets)."""
 
     def key(r: MatchResult):
         a = awards[r.award_id]
-        return (closed_for_intake(a, config.TODAY), TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
+        return (closed_for_intake(a, config.TODAY) or a["id"] in last_ids, TIER[r.status], -r.score, -(yearly_amount(a) or 0), a["name"], r.award_id)
 
     return sorted(results, key=key)
 
@@ -508,7 +552,7 @@ def match(
         for f in e.hidden_by:
             hidden_by_field[f] = hidden_by_field.get(f, 0) + 1
     by_id = {a["id"]: a for a in awards}
-    results = rank([r for r in shown if r.status != "does_not_meet"], by_id)
+    results = rank([r for r in shown if r.status != "does_not_meet"], by_id, rules["baseline_subsidy"]["ids"])
     return {
         "pci_monthly_sgd": pci,
         "moe_tier": tier,

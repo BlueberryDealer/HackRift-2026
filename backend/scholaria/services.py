@@ -21,7 +21,9 @@ class MatchService:
         res = match(profile, r.awards, r.programme_clusters, r.moe_tiers, r.ranking_rules)
         info = None
         if ai:
-            results, info = self.advisor.review(profile, res["pci_monthly_sgd"], res["results"], r.by_id)
+            # res["awards"] has the amounts worked out for this student (e.g. HECB's tier amount), so the
+            # AI quotes the same figure as the card.
+            results, info = self.advisor.review(profile, res["pci_monthly_sgd"], res["results"], {**r.by_id, **res["awards"]})
             if info.demoted:
                 res["counts"]["likely_meets"] -= info.demoted
                 res["counts"]["needs_info"] += info.demoted

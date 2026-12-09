@@ -29,6 +29,8 @@ DEFAULT_RULES: dict[str, Any] = {
         "ids": ["any-higher-education-community-bursary", "any-higher-education-bursary"],
     },
     "baseline_subsidy": {"points": -30, "ids": ["any-moe-tuition-grant"]},
+    # Restrictions the form can't check (evaluator.py 5c): ranked well below ordinary fits.
+    "special_case": {"pathway_only": -20, "emergency_fund": -40, "overseas_programme": -20},
 }
 
 
@@ -130,6 +132,12 @@ def rank_factors(
         add("Government bursary for your income tier", rules["government_bursary"]["points"])
     if a["id"] in rules["baseline_subsidy"]["ids"]:
         add("Baseline subsidy most students already get", rules["baseline_subsidy"]["points"])
+    if any(m.startswith("Only for the Work-Study Degree pathway") for m in missing):
+        add("Only for one study pathway", rules["special_case"]["pathway_only"])
+    if any(m.startswith("Emergency fund for a sudden financial crisis") for m in missing):
+        add("Emergency fund, for a sudden crisis", rules["special_case"]["emergency_fund"])
+    if any(m.startswith("For an overseas programme") for m in missing):
+        add("Only for an overseas programme", rules["special_case"]["overseas_programme"])
 
     # Costs and timing
     if a.get("bond_years"):
